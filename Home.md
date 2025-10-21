@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/4ebf3837-677a-4372-ac50-2b5f5bc1ec5d" width="350" />
+<img width="485" height="104" alt="download" src="https://github.com/user-attachments/assets/d75eb02e-0a91-4699-9406-4791be489841" />
+
+  
 </p>
 
 <p align="center">
@@ -15,7 +17,7 @@ This wiki is where we organize, document, and showcase everything about our jour
 
 ## 👥 Team Members
 
-### 🧭 Coordinator and Secretary
+###  Coordinator and Secretary
 
 | Francisco Javier Yébenes Cazallas | Mohamed Amin El Harradji Aoury |
 |:---------------------------------:|:------------------------------:|
@@ -25,7 +27,7 @@ This wiki is where we organize, document, and showcase everything about our jour
 
 ---
 
-### 💻 Experts in GitHub
+###  Experts in GitHub
 
 | Name | Photo | Role | Email |
 |:----:|:------:|:----:|:------:|
@@ -34,7 +36,7 @@ This wiki is where we organize, document, and showcase everything about our jour
 
 ---
 
-### ☕ Experts in Maven
+###  Experts in Maven
 
 | Name | Photo | Role | Email |
 |:----:|:------:|:----:|:------:|
