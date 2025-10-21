@@ -27,14 +27,20 @@ This wiki is where we organize, document, and showcase everything about our jour
 
 ---
 
+
 ###  Experts in GitHub
 
-| Name | Photo | Role | Email |
-|:----:|:------:|:----:|:------:|
-|  |  |  |  |
-|  |  |  |  |
+### Leader and Secretary
 
----
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/063094f4-2081-45a8-b24e-b29dfbef29ef" width="160" height="160" />
+</p>
+
+<p align="center">
+  <strong>Alejandro Ortega Moreno</strong><br/>
+  **Leader & Secretary**<br/>
+  📧 *Alejandro.Ortega5@alu.uclm.es*
+</p>
 
 ###  Experts in Maven
 
@@ -44,4 +50,5 @@ This wiki is where we organize, document, and showcase everything about our jour
 |  |  |  |  |
 
 ---
+
 
