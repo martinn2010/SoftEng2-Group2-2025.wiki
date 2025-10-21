@@ -19,7 +19,7 @@ This wiki is where we organize, document, and showcase everything about our jour
 
 ###  Coordinator and Secretary
 
-| Francisco Javier Yébenes Cazallas | Mohamed Amin El Harradji Aoury |
+|FRANCISCO JAVIER YÉBENES CAZALLAS | MOHAMED AMIN EL HARRADJI AOURY|
 |:---------------------------------:|:------------------------------:|
 | <img src="https://github.com/user-attachments/assets/placeholder-image.png" width="160" height="160" /> | <img src="https://github.com/user-attachments/assets/cf8ee566-e1ca-4243-82a3-ebe41fa85b82" width="160" height="160" /> |
 | **Coordinator** | **Secretary** |
@@ -31,7 +31,7 @@ This wiki is where we organize, document, and showcase everything about our jour
 ###  Experts in GitHub
 
 
-| Alejandro Ortega Moreno   |   Ece Mina Örenler   |
+| ALEJANDO ORTEGA MORENO     |   ECE MINA ÖRENLER  |
 |:---------------------------------:|:------------------------------:|
  <img src="https://github.com/user-attachments/assets/063094f4-2081-45a8-b24e-b29dfbef29ef" width="160" height="160" />
 </p>
