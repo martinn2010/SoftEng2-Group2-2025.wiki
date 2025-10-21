@@ -1,9 +1,27 @@
-Title:first meeting of our group is about 
+Title:
 
-Date:21/10/2025
+First Meeting – UCLM Library Management System
 
-Absences:
-............
+Date:
+
+21/10/2025
+
+Attendees:
+
+
+Francisco Javier Yébenes Cazallas
+Mohamed Amin El Harradji Aoury
+Martín García Nieto Rodríguez
+Alejandro Ortega Moreno
+Javier Sobrino Ocaña
+Inci Öcal
+Ece Mina Örenler
 
 Meeting Details:
-................
+
+We held an online meeting with all team members present. At the beginning we reviewed the project statement and the functional and non-functional requirements that have already been prepared.
+
+During the discussion, everyone agreed that the requirements look complete, and we decided to make some small improvements together if necessary. We also talked about how to organize the next steps and how to divide the work among the team members according to our skills and interests.
+
+Finally, we agreed to hold weekly meetings to stay on the same rhythm and keep making progress on the project.
+
