@@ -36,7 +36,7 @@ This wiki is where we organize, document, and showcase everything about our jour
  <img src="https://github.com/user-attachments/assets/063094f4-2081-45a8-b24e-b29dfbef29ef" width="160" height="160" />
 </p>
 
-  📧 *Alejandro.Ortega5@alu.uclm.es*
+  | 📧 *Alejandro.Ortega5@alu.uclm.es* | 📧 *EceMina.Orenler1@alu.uclm.es* |
 </p>
   📧 *EceMina.Orenler1@alu.uclm.es*
 ###  Experts in Maven
