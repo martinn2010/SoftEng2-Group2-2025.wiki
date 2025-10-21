@@ -40,11 +40,14 @@ This wiki is where we organize, document, and showcase everything about our jour
 </p>
   
 ###  Experts in Maven
+| MARTÍN GARCÍA NIETO RODRÍGUEZ   |   JAVIER SOBRINO OCAÑA   |   INCI ÖCAL   |
+|:---------------------------------:|:-------------------------:|:-------------:|
 
-| Name | Photo | Role | Email |
-|:----:|:------:|:----:|:------:|
-|  |  |  |  |
-|  |  |  |  |
+
+
+
+| 📧 *martin.garcia2@alu.uclm.es* | 📧 *javier.sobrino1@alu.uclm.es* | |
+
 
 ---
 
