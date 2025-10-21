@@ -15,6 +15,8 @@ This wiki is where we organize, document, and showcase everything about our jour
 **Coordinator**:FRANCISCO JAVIER YÉBENES CAZALLAS
 
 **Secretary**: MOHAMED AMIN EL HARRADJI AOURY 
+![WhatsApp Image 2025-10-21 at 15 50 14_691b8bd4](https://github.com/user-attachments/assets/1e776d22-e26f-4cdb-a7b1-5c40182d1dca)
+
 
 **Experts in Github**:
 
