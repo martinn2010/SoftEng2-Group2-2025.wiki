@@ -8,9 +8,14 @@ This wiki will contain all the documents and meeting notes related to our work f
 TEAM MEMBERS:
 Coordinator and Secretary
 Coordinator: FRANCISCO JAVIER YÉBENES CAZALLAS
+
 Secretary: MOHAMED AMIN EL HARRADJI AOURY 
+
 Experts in Github:
+
 ......
+
 Experts in Maven:
+
 ......
 
