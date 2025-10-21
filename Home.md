@@ -1,16 +1,17 @@
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4ebf3837-677a-4372-ac50-2b5f5bc1ec5d" width="350" />
+</p>
 
-
-
-<img width="355" height="142" alt="download" src="https://github.com/user-attachments/assets/4ebf3837-677a-4372-ac50-2b5f5bc1ec5d" />
-
-
-![software-engineering-chart-with-keywords-and-icons-sketch-G2NGCM](https://github.com/user-attachments/assets/c30f3339-20ca-439f-9067-9711af3a05a7)
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c30f3339-20ca-439f-9067-9711af3a05a7" width="550" />
+</p>
 
 ### 🚀 Welcome to the SoftEng2-Group-2025 Wiki!
 
-Hey there 👋 and welcome to our project space for Software Engineering II at the Escuela Superior de Informática.
-This wiki is where we organize, document, and showcase everything about our journey through the Unified Development Process (UDP) — from the very first idea 💡 to the final line of tested code ✅.
+Hey there 👋 and welcome to our project space for **Software Engineering II** at the *Escuela Superior de Informática*.  
+This wiki is where we organize, document, and showcase everything about our journey through the **Unified Development Process (UDP)** — from the very first idea 💡 to the final line of tested code ✅.
+
+---
 
 ## 👥 Team Members
 
@@ -22,18 +23,23 @@ This wiki is where we organize, document, and showcase everything about our jour
 | **Coordinator** | **Secretary** |
 | 📧 *FcoJavier.Yebenes1@alu.uclm.es* | 📧 *Mohamed.Amin.Elharradji@alu.uclm.es* |
 
+---
 
+### 💻 Experts in GitHub
 
+| Name | Photo | Role | Email |
+|:----:|:------:|:----:|:------:|
+|  |  |  |  |
+|  |  |  |  |
 
-**Experts in Github**:
+---
 
-......
-***
+### ☕ Experts in Maven
 
+| Name | Photo | Role | Email |
+|:----:|:------:|:----:|:------:|
+|  |  |  |  |
+|  |  |  |  |
 
-**Experts in Maven**:
+---
 
-......
-
-
-***
