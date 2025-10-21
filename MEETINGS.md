@@ -1,13 +1,12 @@
-Title:
+# Title:
 
 First Meeting – UCLM Library Management System
 
-Date:
+# Date:
 
 21/10/2025
 
-Attendees:
-
+# Attendees:
 
 Francisco Javier Yébenes Cazallas
 
@@ -23,11 +22,20 @@ Inci Öcal
 
 Ece Mina Örenler
 
-Meeting Details:
+# Meeting Details:
 
-We held an online meeting with all team members present. At the beginning we reviewed the project statement and the functional and non-functional requirements that have already been prepared.
+We held an online meeting with all team members present. At the beginning, we reviewed the project statement and the functional and non-functional requirements that had already been prepared.
 
-During the discussion, everyone agreed that the requirements look complete, and we decided to make some small improvements together if necessary. We also talked about how to organize the next steps and how to divide the work among the team members according to our skills and interests.
+During the discussion, everyone agreed that the requirements look complete, and we decided to make some small improvements together if necessary. We also talked about how to organize the next steps and how to divide the work among team members according to our skills and interests.
 
 Finally, we agreed to hold weekly meetings to stay on the same rhythm and keep making progress on the project.
 
+# Role Distribution:
+
+GitHub Experts: Alejandro Ortega Moreno, Ece Mina Örenler
+
+Maven Experts: Martín García Nieto Rodríguez, Javier Sobrino Ocaña, Inci Öcal
+
+Secretary: Mohamed Amin El Harradji Aoury
+
+Coordinator: Francisco Javier Yébenes Cazallas
