@@ -10,11 +10,17 @@ Attendees:
 
 
 Francisco Javier Yébenes Cazallas
+
 Mohamed Amin El Harradji Aoury
+
 Martín García Nieto Rodríguez
+
 Alejandro Ortega Moreno
+
 Javier Sobrino Ocaña
+
 Inci Öcal
+
 Ece Mina Örenler
 
 Meeting Details:
