@@ -10,19 +10,26 @@ This wiki is where we organize, document, and showcase everything about our jour
 
  **TEAM MEMBERS**:
 
-**Coordinator and Secretary**
+# 👥 TEAM MEMBERS
 
-**Coordinator**:FRANCISCO JAVIER YÉBENES CAZALLAS
+## 🧭 COORDINATOR AND SECRETARY
 
-**Secretary**: MOHAMED AMIN EL HARRADJI AOURY 
-![alt](url)
+| Francisco Javier Yébenes Cazallas | Mohamed Amin El Harradji Aoury |
+|:---------------------------------:|:------------------------------:|
+| <img src="https://github.com/user-attachments/assets/cf8ee566-e1ca-4243-82a3-ebe41fa85b82" width="180" height="180" /> | <img src="https://github.com/user-attachments/assets/your-second-image-link-here" width="180" height="180" /> |
+| **Coordinator** | **Secretary** |
 
 
 **Experts in Github**:
 
 ......
+***
+
 
 **Experts in Maven**:
 
 ......
 
+
+***
+[text](url)
