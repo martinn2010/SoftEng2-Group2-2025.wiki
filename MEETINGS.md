@@ -32,10 +32,12 @@ Finally, we agreed to hold weekly meetings to stay on the same rhythm and keep m
 
 # Role Distribution:
 
+Coordinator: Francisco Javier Yébenes Cazallas
+
+Secretary: Mohamed Amin El Harradji Aoury
+
 GitHub Experts: Alejandro Ortega Moreno, Ece Mina Örenler
 
 Maven Experts: Martín García Nieto Rodríguez, Javier Sobrino Ocaña, Inci Öcal
 
-Secretary: Mohamed Amin El Harradji Aoury
 
-Coordinator: Francisco Javier Yébenes Cazallas
