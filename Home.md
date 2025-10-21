@@ -1,7 +1,9 @@
 
 
 
-       <img width="355" height="142" alt="download" src="https://github.com/user-attachments/assets/4ebf3837-677a-4372-ac50-2b5f5bc1ec5d" />
+<img width="355" height="142" alt="download" src="https://github.com/user-attachments/assets/4ebf3837-677a-4372-ac50-2b5f5bc1ec5d" />
+![software-engineering-chart-with-keywords-and-icons-sketch-G2NGCM](https://github.com/user-attachments/assets/c30f3339-20ca-439f-9067-9711af3a05a7)
+
 
 ### 🚀 Welcome to the SoftEng2-Group-2025 Wiki!
 
