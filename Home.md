@@ -8,7 +8,6 @@
 Hey there 👋 and welcome to our project space for Software Engineering II at the Escuela Superior de Informática.
 This wiki is where we organize, document, and showcase everything about our journey through the Unified Development Process (UDP) — from the very first idea 💡 to the final line of tested code ✅.
 
-
 ## 👥 Team Members
 
 ### 🧭 Coordinator and Secretary
@@ -17,7 +16,8 @@ This wiki is where we organize, document, and showcase everything about our jour
 |:---------------------------------:|:------------------------------:|
 | <img src="https://github.com/user-attachments/assets/placeholder-image.png" width="160" height="160" /> | <img src="https://github.com/user-attachments/assets/cf8ee566-e1ca-4243-82a3-ebe41fa85b82" width="160" height="160" /> |
 | **Coordinator** | **Secretary** |
-|  | 📧 *Mohamed.Amin.Elharradji@alu.uclm.es* |
+| 📧 *FcoJavier.Yebenes1@alu.uclm.es* | 📧 *Mohamed.Amin.Elharradji@alu.uclm.es* |
+
 
 
 
