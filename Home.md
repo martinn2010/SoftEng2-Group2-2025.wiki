@@ -27,9 +27,7 @@ This wiki is where we organize, document, and showcase everything about our jour
 
 ---
 
-
 ###  Experts in GitHub
-
 
 | ALEJANDO ORTEGA MORENO     |   ECE MINA ÖRENLER  |
 |:---------------------------------:|:------------------------------:|
@@ -43,10 +41,5 @@ This wiki is where we organize, document, and showcase everything about our jour
 
 | MARTÍN GARCÍA NIETO RODRÍGUEZ   |   JAVIER SOBRINO OCAÑA   |   INCI ÖCAL   |
 |:---------------------------------:|:-------------------------:|:-------------:|
-| <img src="https://github.com/user-attachments/assets/65ac93d6-7508-452e-9d9b-662f18ab7b9f" width="160" height="160" /> | 
-| 📧 *martin.garcia2@alu.uclm.es* | 📧 *javier.sobrino1@alu.uclm.es* | 📧 *Inci.Ocal1@alu.uclm.es*
- |
-
----
-
-
+| <img src="https://github.com/user-attachments/assets/65ac93d6-7508-452e-9d9b-662f18ab7b9f" width="160" height="160" /> | <img src="https://github.com/user-attachments/assets/placeholder-image.png" width="160" height="160" /> | <img src="https://github.com/user-attachments/assets/5747c04e-7ade-4f04-a26a-26266b63e146" width="160" height="160" /> |
+| 📧 *martin.garcia2@alu.uclm.es* | 📧 *javier.sobrino1@alu.uclm.es* | 📧 *Inci.Ocal1@alu.uclm.es* |
