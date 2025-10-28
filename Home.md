@@ -8,14 +8,14 @@
   <img src="https://github.com/user-attachments/assets/c30f3339-20ca-439f-9067-9711af3a05a7" width="550" />
 </p>
 
-### 🚀 Welcome to the SoftEng2-Group-2025 Wiki!
+### 🚀 Welcome to the SoftEng2-GA.1.2-2025 Wiki!
 
 Hey there 👋 and welcome to our project space for **Software Engineering II** at the *Escuela Superior de Informática*.  
 This wiki is where we organize, document, and showcase everything about our journey through the **Unified Development Process (UDP)** — from the very first idea 💡 to the final line of tested code ✅.
 
 ---
 
-## 👥 Team Members
+## 👥 Team Members GA.1.2
 
 ###  Coordinator and Secretary
 
