@@ -21,7 +21,7 @@ This wiki is where we organize, document, and showcase everything about our jour
 
 |FRANCISCO JAVIER YÉBENES CAZALLAS | MOHAMED AMIN EL HARRADJI AOURY|
 |:---------------------------------:|:------------------------------:|
-| <img src="https://github.com/user-attachments/assets/placeholder-image.png" width="160" height="160" /> | <img src="https://github.com/user-attachments/assets/cf8ee566-e1ca-4243-82a3-ebe41fa85b82" width="160" height="160" /> |
+| <img src="https://github.com/user-attachments/assets/6cf686d2-cf4d-4f35-8f73-510de00a27de" width="160" height="160" /> | <img src="https://github.com/user-attachments/assets/cf8ee566-e1ca-4243-82a3-ebe41fa85b82" width="160" height="160" /> |
 | **Coordinator** | **Secretary** |
 | 📧 *FcoJavier.Yebenes1@alu.uclm.es* | 📧 *Mohamed.Amin.Elharradji@alu.uclm.es* |
 
