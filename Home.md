@@ -45,10 +45,4 @@ This wiki is where we organize, document, and showcase everything about our jour
 
 ---
 
-<p align="center">
-  <img width="485" height="104" alt="download" src="https://github.com/user-attachments/assets/d75eb02e-0a91-4699-9406-4791be489841" />
-</p>
 
-<p align="center">
-  <img alt="WhatsApp Image 2025-10-29" src="https://github.com/user-attachments/assets/03d280e6-fed0-48cf-b288-37fdef678105" width="500" />
-</p>
