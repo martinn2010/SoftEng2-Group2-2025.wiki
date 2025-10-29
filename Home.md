@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/c30f3339-20ca-439f-9067-9711af3a05a7" width="550" />
+  <![WhatsApp Image 2025-10-29 at 12 56 20_02f89da4](https://github.com/user-attachments/assets/03d280e6-fed0-48cf-b288-37fdef678105) />
 </p>
 
 ### 🚀 Welcome to the SoftEng2-GA.1.2-2025 Wiki!
