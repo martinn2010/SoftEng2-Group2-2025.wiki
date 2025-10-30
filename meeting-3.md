@@ -32,13 +32,22 @@ During this session, we worked together to review the use case diagram and ensur
 Below are the estimated values for each project phase, including the number of workers involved, the estimated hours, and the corresponding costs in euros.
 
 Requirements 
+
 – Number of workers: 2 | Estimation (hours): 10 | Cost (€): 100 | P. cost (€): 1000
+
  Analysis
+
  – Number of workers: 2 | Estimation (hours): 25 | Cost (€): 60 | P. cost (€): 1500
- Design  
+
+ Design 
+ 
 – Number of workers: 3 | Estimation (hours): 60 | Cost (€): 50 | P. cost (€): 3000
+
 Implementation
+
  – Number of workers: 3 | Estimation (hours): 100 | Cost (€): 25 | P. cost (€): 2500
+
 Testing 
+
 – Number of workers: 2 | Estimation (hours): 150 | Cost (€): 15 | P. cost (€): 2250
 
