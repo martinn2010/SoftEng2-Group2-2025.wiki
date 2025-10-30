@@ -1,10 +1,10 @@
-Schedule
+# Schedule
 
 Date: 27/10/2025
 Start time: 11:00
 End time: 12:30
 
-Attendance
+# Attendance
 
 Francisco Javier Yébenes Cazallas
 
@@ -16,11 +16,11 @@ Alejandro Ortega Moreno
 
 Javier Sobrino Ocaña
 
-Review of Commitments
+# Review of Commitments
 
-We began the meeting by confirming whether we had completed the tasks assigned during the meeting on 6/10:
+We began the meeting by confirming whether we had completed the tasks assigned during the meeting on 21/10:
 
-The GitHub experts explained how to link Eclipse with GitHub.
+The GitHub experts explained how to link Eclipse with GitHub.(It was Explained by Alejandro Ortega Moreno )
 
 The requirements and constraints were recorded in a text document.
 
