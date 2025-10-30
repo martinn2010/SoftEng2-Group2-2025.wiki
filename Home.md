@@ -5,7 +5,7 @@
 <p align="center">
   <img alt="WhatsApp Image 2025-10-29" src="https://github.com/user-attachments/assets/03d280e6-fed0-48cf-b288-37fdef678105" width="500" />
 </p>
-![WhatsApp Image 2025-10-30 at 23 48 55_185f76f0](https://github.com/user-attachments/assets/8796eef4-9fd3-43fc-bf17-b64947ac3956)
+
 
 ---
 
