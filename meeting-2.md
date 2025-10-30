@@ -24,6 +24,10 @@ The GitHub experts explained how to link Eclipse with GitHub.(this process was E
 
 The requirements and constraints were recorded in a text document.
 
-Meeting Details
+# Meeting Details
 
 First, we analyzed the gathered requirements in order to start forming an idea of what the use cases would be. Then, the GitHub experts assisted all team members with the errors encountered until everyone successfully linked Eclipse with GitHub.
+
+# New Commitments
+
+For the next meeting, we commit to having the use case diagram  completed before the meeting on 30/10, in order to prepare the client’s schedule and clearly define the project timelines.
