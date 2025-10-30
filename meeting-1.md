@@ -5,6 +5,8 @@ First Meeting – UCLM Library Management System
 # Date:
 
 21/10/2025
+Start time: 19:00
+End time: 19:30
 
 # Attendees:
 
