@@ -2,7 +2,7 @@
 
 Date: 27/10/2025
 Start time: 11:00
-End time: 12:30
+End time: 12:00
 
 # Attendance
 
@@ -20,7 +20,7 @@ Javier Sobrino Ocaña
 
 We began the meeting by confirming whether we had completed the tasks assigned during the meeting on 21/10:
 
-The GitHub experts explained how to link Eclipse with GitHub.(It was Explained by Alejandro Ortega Moreno )
+The GitHub experts explained how to link Eclipse with GitHub.(this process was Explained by Alejandro Ortega Moreno )
 
 The requirements and constraints were recorded in a text document.
 
