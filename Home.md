@@ -32,7 +32,7 @@ This wiki is where we organize, document, and showcase everything about our jour
 
 | ALEJANDO ORTEGA MORENO | ECE MINA ÖRENLER |
 |:-----------------------:|:----------------:|
-| <img src="https://github.com/user-attachments/assets/063094f4-2081-45a8-b24e-b29dfbef29ef" width="160" height="160" /> | <img src="https://github.com/user-attachments/assets/placeholder-image.png" width="160" height="160" /> |
+| <img src="https://github.com/user-attachments/assets/063094f4-2081-45a8-b24e-b29dfbef29ef" width="160" height="160" /> | <img src="https://github.com/user-attachments/assets/577cb9ee-b41a-4e04-a6d2-65600a397e49" width="160" height="160" /> |
 | 📧 *Alejandro.Ortega5@alu.uclm.es* | 📧 *EceMina.Orenler1@alu.uclm.es* |
 
 ---
@@ -45,5 +45,4 @@ This wiki is where we organize, document, and showcase everything about our jour
 | 📧 *martin.garcia2@alu.uclm.es* | 📧 *javier.sobrino1@alu.uclm.es* | 📧 *Inci.Ocal1@alu.uclm.es* |
 
 ---
-
 
