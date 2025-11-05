@@ -72,7 +72,9 @@ We began the meeting by confirming whether we had completed the tasks assigned d
 
 The GitHub experts explained how to link Eclipse with GitHub.(this process was Explained by Alejandro Ortega Moreno )
 
-The requirements and constraints were recorded in a text document.
+The requirements and constraints were recorded in a text document.  
+→ Requirements Document: [View the file](https://github.com/user-attachments/files/23373886/Requirements.docx)
+
 
 # Meeting Details
 
