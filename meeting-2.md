@@ -16,6 +16,9 @@ Alejandro Ortega Moreno
 
 Javier Sobrino Ocaña
 
+Inci Öcal
+
+Ece Mina Örenler
 # Review of Commitments
 
 We began the meeting by confirming whether we had completed the tasks assigned during the meeting on 21/10:
