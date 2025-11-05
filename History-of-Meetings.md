@@ -109,6 +109,10 @@ We began the meeting by reviewing the tasks we committed to completing during th
 We confirmed that the use case diagram had already been started before today’s meeting.  
 → Use Case Diagram: [View the file](https://github.com/martinn2010/SoftEng2-Group2-2025/blob/main/doc/ISO2_use_case_diagram.vpp)
 
+We also confirmed that the project schedule (planning) had been completed before today’s meeting.  
+→ Project Schedule (Planning): [View the file](https://github.com/user-attachments/files/23373902/Schedule.GA.1.xlsx)
+
+
 # Meeting Details
 
 During this session, we worked together to review the use case diagram and ensure consistency. After that, we began calculating the project duration, the expected completion date, and the total project cost.
