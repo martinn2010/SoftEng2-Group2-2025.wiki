@@ -60,7 +60,7 @@ NFR-07: Notifications for loans, reservations, and availability
 
 ---
 
-### Mapping Functional Requirements to Use Cases
+**Mapping Functional Requirements to Use Cases**
 
 Each functional requirement has a corresponding use case. Since the system includes both a client application and a server application, each use case is implemented on both sides.  
 Use cases were also assigned a priority level (1 = High, 2 = Medium, 3 = Low). Priority decisions followed a CRUD-based logic, giving higher importance to operations necessary for creation or modification of data.
