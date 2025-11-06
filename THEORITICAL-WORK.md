@@ -2,9 +2,9 @@
 
 
 
-# 1-Requirements: 
+** 1-Requirements: **
 
-# Functional Requirements – Students 
+** Functional Requirements – Students **
 
  FR-EST-01: Search and browse the bibliographic catalog (books, journals, theses, digital resources) in general  
 
@@ -29,7 +29,7 @@
 
  
 
-# Functional Requirements - Faculty and Researchers 
+** Functional Requirements - Faculty and Researchers **
 
  FR-FAC-01: Extended access to restricted resources funded by research projects 
 
@@ -45,7 +45,7 @@
 
 
 
-# Functional Requirements – Library Staff 
+** Functional Requirements – Library Staff **
 
  FR-LIB-01: Control reservations and renewals 
 
@@ -61,7 +61,7 @@
 
 
 
-# Functional Requirements – System Administrators 
+**  Functional Requirements – System Administrators **
   
  FR-ADM-01: Generate global statistics and usage reports 
 
@@ -76,7 +76,7 @@
 
 
 
-# 2-Non-Functional Requirements – Library System 
+** 2-Non-Functional Requirements – Library System ** 
 
 NFR-01: The system shall provide access via web, desktop (Windows, Linux, macOS), and mobile (Android, iOS, iPadOS) applications. 
 
@@ -92,8 +92,7 @@ NFR-06: The system shall deliver fast performance, with search results and pages
 
 NFR-07: The system shall provide clear notifications for loans, reservations, and resource availability. 
 
-# Use Cases :
-We have done 2 use cases diagrams one for Server and other for Client:
+** We have done 2 use cases diagrams one for Server and other for Client:**
 
 
-# Mapping functional requirements into use cases
+** Mapping functional requirements into use cases **
