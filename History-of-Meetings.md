@@ -84,64 +84,55 @@ First, we analyzed the gathered requirements in order to start forming an idea o
 
 For the next meeting, we commit to having the use case diagram  completed before the meeting on 30/10, in order to prepare the client’s schedule and clearly define the project timelines.
 
-# meeting 3 
+# Meeting 3 
 
 # Schedule
 
-Date: 30/10/2025
-Start time: 10:00
-End time: 12:00
+Date: 30/10/2025  
+Start time: 10:00  
+End time: 12:00  
 
 # Attendance
 
-Francisco Javier Yébenes Cazallas
-
-Mohamed Amin El Harradji Aoury
-
-Martín García Nieto Rodríguez
-
-Alejandro Ortega Moreno
-
-Javier Sobrino Ocaña
+Francisco Javier Yébenes Cazallas  
+Mohamed Amin El Harradji Aoury  
+Martín García Nieto Rodríguez  
+Alejandro Ortega Moreno  
+Javier Sobrino Ocaña  
 
 # Review of Commitments
 
 We began the meeting by reviewing the tasks we committed to completing during the previous meeting on 27/10.
 
 We confirmed that the use case diagram had already been started before today’s meeting.  
-→ Use Case Diagram: [View the file](https://github.com/martinn2010/SoftEng2-Group2-2025/blob/main/doc/ISO2_use_case_diagram.vpp)
+→ Use Case Diagram: [View the file](https://github.com/martinn2010/SoftEng2-Group2-2025/blob/Feature/UseCaseDiagrams%20(UCD)/ISO2_use_case_diagram_v1.1.0.vpp)
+
+We also confirmed that the requirements document had been updated.  
+→ Requirements Document: [View the file](https://github.com/user-attachments/files/23401665/Requirements.2.docx)
 
 We also confirmed that the project schedule (planning) had been completed before today’s meeting.  
 → Project Schedule (Planning): [View the file](https://github.com/user-attachments/files/23373902/Schedule.GA.1.xlsx)
-
 
 # Meeting Details
 
 During this session, we worked together to review the use case diagram and ensure consistency. After that, we began calculating the project duration, the expected completion date, and the total project cost.
 
-
-
 # Restrictions
 
 Below are the estimated values for each project phase, including the number of workers involved, the estimated hours, and the corresponding costs in euros.
 
-Requirements:
-
+**Requirements:**  
 – Number of workers: 2 | Estimation (hours): 15 | Cost (€): 100 | P. cost (€): 1000
 
- Analysis:
+**Analysis:**  
+– Number of workers: 2 | Estimation (hours): 25 | Cost (€): 60 | P. cost (€): 1500
 
- – Number of workers: 2 | Estimation (hours): 25 | Cost (€): 60 | P. cost (€): 1500
-
- Design:
- 
+**Design:**  
 – Number of workers: 3 | Estimation (hours): 60 | Cost (€): 50 | P. cost (€): 3000
 
-Implementation:
+**Implementation:**  
+– Number of workers: 3 | Estimation (hours): 100 | Cost (€): 25 | P. cost (€): 2500
 
- – Number of workers: 3 | Estimation (hours): 100 | Cost (€): 25 | P. cost (€): 2500
-
-Testing: 
-
+**Testing:**  
 – Number of workers: 2 | Estimation (hours): 150 | Cost (€): 15 | P. cost (€): 2250
 
