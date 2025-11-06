@@ -1,8 +1,10 @@
 # Exercice 1
 
-Requirements: 
 
-Functional Requirements – Students 
+
+# 1-Requirements: 
+
+# Functional Requirements – Students 
 
  FR-EST-01: Search and browse the bibliographic catalog (books, journals, theses, digital resources) in general 
 
@@ -30,7 +32,7 @@ Functional Requirements – Students
 
  
 
-Functional Requirements - Faculty and Researchers 
+# Functional Requirements - Faculty and Researchers 
 
  FR-FAC-01: Manage recommended reading lists for courses 
 
@@ -44,7 +46,7 @@ Functional Requirements - Faculty and Researchers
 
  FR-FAC-06: Request bibliometric studies of R&D activity for specific calls (e.g., applications for Research Assessment Exercises or ANECA accreditations) 
 
-Functional Requirements – Library Staff 
+# Functional Requirements – Library Staff 
 
  FR-LIB-01: Create update and delete library user accounts 
 
@@ -58,7 +60,7 @@ Functional Requirements – Library Staff
 
  FR-LIB-06: Generate operational reports on the use of hardware and electronic resources 
 
-Functional Requirements – System Administrators 
+# Functional Requirements – System Administrators 
 
  FR-ADM-01: Configure system parameters (loan policies, schedules, etc) 
 
@@ -71,3 +73,20 @@ Functional Requirements – System Administrators
  FR-ADM-05: Generate global statistics and usage reports 
 
  FR-ADM-06: Manage system updates 
+
+
+# 2-Non-Functional Requirements – Library System 
+
+NFR-01: The system shall provide access via web, desktop (Windows, Linux, macOS), and mobile (Android, iOS, iPadOS) applications. 
+
+NFR-02: The system shall follow a client-server architecture. 
+
+NFR-03: All data (users, loans, bibliographic resources) shall be stored in a centralized database. 
+
+NFR-04: The system shall enforce role-based access control for students, faculty, library staff, and administrators. 
+
+NFR-05: The system shall provide secure integration with the university and other academic systems for user and course synchronization. 
+
+NFR-06: The system shall deliver fast performance, with search results and pages loading in the fatest time possible  under normal conditions. 
+
+NFR-07: The system shall provide clear notifications for loans, reservations, and resource availability. 
