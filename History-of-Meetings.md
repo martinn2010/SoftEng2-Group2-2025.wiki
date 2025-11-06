@@ -1,4 +1,4 @@
-# Meeting 1
+# * Meeting 1
 
 **Title:**  
 First Meeting – UCLM Library Management System
@@ -32,7 +32,7 @@ Maven Experts: Martín García Nieto Rodríguez, Javier Sobrino Ocaña, Inci Öc
 
 ---
 
-# Meeting 2
+# * Meeting 2
 
 **Schedule:**  
 Date: 27/10/2025  
@@ -56,7 +56,7 @@ The **use case diagram** must be completed before the next meeting on 30/10 to b
 
 ---
 
-# Meeting 3
+# * Meeting 3
 
 **Schedule:**  
 Date: 30/10/2025  
@@ -93,7 +93,7 @@ Then we calculated project duration, estimated completion date, and total projec
 
 ---
 
-# Meeting 4
+# * Meeting 4
 
 **Schedule:**  
 Date: 06/11/2025  
