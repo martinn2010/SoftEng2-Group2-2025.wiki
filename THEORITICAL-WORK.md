@@ -4,7 +4,7 @@
 
 ** 1-Requirements: **
 
-** Functional Requirements – Students **
+**Functional Requirements – Students**
 
  FR-EST-01: Search and browse the bibliographic catalog (books, journals, theses, digital resources) in general  
 
