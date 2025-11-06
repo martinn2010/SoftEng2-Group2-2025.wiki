@@ -127,7 +127,7 @@ Below are the estimated values for each project phase, including the number of w
 
 Requirements:
 
-– Number of workers: 2 | Estimation (hours): 10 | Cost (€): 100 | P. cost (€): 1000
+– Number of workers: 2 | Estimation (hours): 15 | Cost (€): 100 | P. cost (€): 1000
 
  Analysis:
 
