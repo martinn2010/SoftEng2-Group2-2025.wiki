@@ -68,7 +68,7 @@ Use cases were also assigned a priority level (1 = High, 2 = Medium, 3 = Low). P
 
 ---
 
-### **Estimation Table – Client Application**
+**Estimation Table – Client Application**
 
 | REQ | UC | Priority | R | A | D | I | T |
 |----|----|----------|----|----|----|----|----|
@@ -103,7 +103,7 @@ Use cases were also assigned a priority level (1 = High, 2 = Medium, 3 = Low). P
 
 ---
 
-### **Estimation Table – Server Application**
+ **Estimation Table – Server Application**
 
 | REQ | UC | Priority | R | A | D | I | T |
 |----|----|----------|----|----|----|----|----|
@@ -134,3 +134,5 @@ Use cases were also assigned a priority level (1 = High, 2 = Medium, 3 = Low). P
 | FR25 | SUC25 | 2 | 1 | 1 | 4 | 6 | 6 |
 | FR26 | SUC26 | 2 | 1 | 1 | 4 | 9 | 7 |
 | FR27 | SUC27 | 1 | 1 | 1 | 5 | 10 | 7 |
+
+Those tables can be seen on Excel:
