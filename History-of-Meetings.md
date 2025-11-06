@@ -1,139 +1,147 @@
-# meeting 1 
-**Title:**
+# Meeting 1
 
+**Title:**  
 First Meeting – UCLM Library Management System
 
-**Schedule:**
+**Schedule:**  
+Date: 21/10/2025  
+Start time: 19:00  
+End time: 19:30  
 
-21/10/2025
-Start time: 19:00
-End time: 19:30
+**Attendees:**  
+- Francisco Javier Yébenes Cazallas  
+- Mohamed Amin El Harradji Aoury  
+- Martín García Nieto Rodríguez  
+- Alejandro Ortega Moreno  
+- Javier Sobrino Ocaña  
+- Inci Öcal  
+- Ece Mina Örenler  
 
-**Attendees:**
+**Meeting Details:**  
+We held an online meeting with all team members present. We reviewed the project statement and the functional and non-functional requirements drafted earlier.  
+The team agreed the requirements were mostly complete but may require small adjustments.  
+We also discussed workflow organization and task distribution.  
+Finally, we agreed to hold weekly meetings to maintain progress.
 
-Francisco Javier Yébenes Cazallas
+**Role Distribution:**  
+- Coordinator: Francisco Javier Yébenes Cazallas  
+- Secretary: Mohamed Amin El Harradji Aoury  
+- GitHub Experts: Alejandro Ortega Moreno, Ece Mina Örenler  
+- Maven Experts: Martín García Nieto Rodríguez, Javier Sobrino Ocaña, Inci Öcal  
 
-Mohamed Amin El Harradji Aoury
+---
 
-Martín García Nieto Rodríguez
+# Meeting 2
 
-Alejandro Ortega Moreno
+**Schedule:**  
+Date: 27/10/2025  
+Start time: 11:00  
+End time: 12:00  
 
-Javier Sobrino Ocaña
+**Attendance:**  
+- Francisco Javier Yébenes Cazallas  
+- Mohamed Amin El Harradji Aoury  
+- Martín García Nieto Rodríguez  
+- Alejandro Ortega Moreno  
+- Javier Sobrino Ocaña  
+- Inci Öcal  
+- Ece Mina Örenler  
 
-Inci Öcal
+**Review of Commitments:**  
+- GitHub experts explained how to link Eclipse with GitHub (explained by Alejandro Ortega Moreno).
+- Requirements were documented.  
+→ Requirements Document: https://github.com/user-attachments/files/23373886/Requirements.docx
 
-Ece Mina Örenler
+**Meeting Details:**  
+We analyzed the gathered requirements to start defining use cases.  
+GitHub experts assisted teammates with synchronization issues until everyone was correctly linked.
 
-**Meeting Details:**
+**New Commitments:**  
+For the next meeting, the use case diagram must be completed to prepare the project schedule.
 
-We held an online meeting with all team members present. At the beginning, we reviewed the project statement and the functional and non-functional requirements that had already been prepared.
+---
 
-During the discussion, everyone agreed that the requirements look complete, and we decided to make some small improvements together if necessary. We also talked about how to organize the next steps and how to divide the work among team members according to our skills and interests.
+# Meeting 3
 
-Finally, we agreed to hold weekly meetings to stay on the same rhythm and keep making progress on the project.
-
-**Role Distribution:**
-
-Coordinator: Francisco Javier Yébenes Cazallas
-
-Secretary: Mohamed Amin El Harradji Aoury
-
-GitHub Experts: Alejandro Ortega Moreno, Ece Mina Örenler
-
-Maven Experts: Martín García Nieto Rodríguez, Javier Sobrino Ocaña, Inci Öcal
-
-# meeting 2
-
-**Schedule**
-
-Date: 27/10/2025
-Start time: 11:00
-End time: 12:00
-
-**Attendance**
-
-Francisco Javier Yébenes Cazallas
-
-Mohamed Amin El Harradji Aoury
-
-Martín García Nieto Rodríguez
-
-Alejandro Ortega Moreno
-
-Javier Sobrino Ocaña
-
-Inci Öcal
-
-Ece Mina Örenler
-
-**Review of Commitments**
-
-We began the meeting by confirming whether we had completed the tasks assigned during the meeting on 21/10:
-
-The GitHub experts explained how to link Eclipse with GitHub.(this process was Explained by Alejandro Ortega Moreno )
-
-The requirements and constraints were recorded in a text document.  
-→ Requirements Document: [View the file](https://github.com/user-attachments/files/23373886/Requirements.docx)
-
-
-**Meeting Details**
-
-First, we analyzed the gathered requirements in order to start forming an idea of what the use cases would be. Then, the GitHub experts assisted all team members with the errors encountered until everyone successfully linked Eclipse with GitHub.
-
-**New Commitments**
-
-For the next meeting, we commit to having the use case diagram  completed before the meeting on 30/10, in order to prepare the client’s schedule and clearly define the project timelines.
-
-# Meeting 3 
-
-**Schedule**
-
+**Schedule:**  
 Date: 30/10/2025  
 Start time: 10:00  
 End time: 12:00  
 
-**Attendance**
+**Attendance:**  
+- Francisco Javier Yébenes Cazallas  
+- Mohamed Amin El Harradji Aoury  
+- Martín García Nieto Rodríguez  
+- Alejandro Ortega Moreno  
+- Javier Sobrino Ocaña  
 
-Francisco Javier Yébenes Cazallas  
-Mohamed Amin El Harradji Aoury  
-Martín García Nieto Rodríguez  
-Alejandro Ortega Moreno  
-Javier Sobrino Ocaña  
+**Review of Commitments:**  
+- Updated Requirements Document: https://github.com/user-attachments/files/23401665/Requirements.2.docx  
+- Use Case Diagram (updated version): https://github.com/martinn2010/SoftEng2-Group2-2025/blob/Feature/UseCaseDiagrams%20(UCD)/ISO2_use_case_diagram_v1.1.0.vpp  
+- Project Schedule completed: https://github.com/user-attachments/files/23373902/Schedule.GA.1.xlsx  
 
-**Review of Commitments**
+**Meeting Details:**  
+We reviewed the use case diagram for consistency and began calculating project duration, completion date, and cost estimation.
 
-We began the meeting by reviewing the tasks we committed to completing during the previous meeting on 27/10.
+**Restrictions (Estimation Summary):**
+| Phase | Workers | Hours | Cost/Hour (€) | Total (€) |
+|------|---------|-------|--------------|-----------|
+| Requirements | 2 | 15 | 100 | 1000 |
+| Analysis | 2 | 25 | 60 | 1500 |
+| Design | 3 | 60 | 50 | 3000 |
+| Implementation | 3 | 100 | 25 | 2500 |
+| Testing | 2 | 150 | 15 | 2250 |
 
-We confirmed that the use case diagram had already been started before today’s meeting.  
-→ Use Case Diagram: [View the file](https://github.com/martinn2010/SoftEng2-Group2-2025/blob/Feature/UseCaseDiagrams%20(UCD)/ISO2_use_case_diagram_v1.1.0.vpp)
+---
 
-We also confirmed that the requirements document had been updated.  
-→ Requirements Document: [View the file](https://github.com/user-attachments/files/23401665/Requirements.2.docx)
+# Meeting 4
 
-We also confirmed that the project schedule (planning) had been completed before today’s meeting.  
-→ Project Schedule (Planning): [View the file](https://github.com/user-attachments/files/23373902/Schedule.GA.1.xlsx)
+**Schedule:**  
+Date: 06/11/2025  
+Start time: 17:00  
+End time: 19:30  
+
+**Attendance:**  
+- Francisco Javier Yébenes Cazallas  
+- Mohamed Amin El Harradji Aoury  
+- Martín García Nieto Rodríguez  
+- Alejandro Ortega Moreno  
+- Javier Sobrino Ocaña  
+- Inci Öcal  
+- Ece Mina Örenler  
 
 **Meeting Details**
 
-During this session, we worked together to review the use case diagram and ensure consistency. After that, we began calculating the project duration, the expected completion date, and the total project cost.
+### 1. Numbering of Functional Requirements
+The team identified the need to number functional requirements for easier traceability.  
+**Decision:** Requirements were reorganized and numbered by actor.
 
-**Restrictions**
+### 2. Client–Server Architecture Confirmation
+The system will require both a **client application** and a **server application**.  
+Each functional requirement maps to **two use cases**:
+- One in the client system  
+- One in the server system  
 
-Below are the estimated values for each project phase, including the number of workers involved, the estimated hours, and the corresponding costs in euros.
+Daniel is responsible for maintaining and updating the use case diagrams.
 
-**Requirements:**  
-– Number of workers: 2 | Estimation (hours): 15 | Cost (€): 100 | P. cost (€): 1000
+**Use Case Diagrams:**  
+Client Use Case Diagram → *(link will be added when finalized)*  
+Server Use Case Diagram → *(link will be added when finalized)*  
 
-**Analysis:**  
-– Number of workers: 2 | Estimation (hours): 25 | Cost (€): 60 | P. cost (€): 1500
+### 3. Simplification of Requirement-to-Use Case Mapping
+The team agreed to replace long text descriptions with **two tables**:
+- One for Client use cases  
+- One for Server use cases  
+Each mapping will show: Requirement → Use Case → Priority → Effort  
 
-**Design:**  
-– Number of workers: 3 | Estimation (hours): 60 | Cost (€): 50 | P. cost (€): 3000
+This task is assigned to **Mónica** for **Iteration #0**.
 
-**Implementation:**  
-– Number of workers: 3 | Estimation (hours): 100 | Cost (€): 25 | P. cost (€): 2500
+---
 
-**Testing:**  
-– Number of workers: 2 | Estimation (hours): 150 | Cost (€): 15 | P. cost (€): 2250
+### Visual Reference (Work Session Images)
 
+Client (Draft):  
+![WhatsApp Image 2025-11-06 at 21 25 22_dfc17b94](https://github.com/user-attachments/assets/d3978ccd-f663-41fa-b175-563071bcf2ad)
+
+Server (Draft):  
+![WhatsApp Image 2025-11-06 at 21 32 38_471ddb9e](https://github.com/user-attachments/assets/14e225f3-0898-40f7-88de-d4f19664f304)
