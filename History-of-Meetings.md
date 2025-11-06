@@ -1,15 +1,15 @@
 # meeting 1 
-# Title:
+**Title:**
 
 First Meeting – UCLM Library Management System
 
-# Schedule:
+**Schedule:**
 
 21/10/2025
 Start time: 19:00
 End time: 19:30
 
-# Attendees:
+**Attendees:**
 
 Francisco Javier Yébenes Cazallas
 
@@ -25,7 +25,7 @@ Inci Öcal
 
 Ece Mina Örenler
 
-# Meeting Details:
+**Meeting Details:**
 
 We held an online meeting with all team members present. At the beginning, we reviewed the project statement and the functional and non-functional requirements that had already been prepared.
 
@@ -33,7 +33,7 @@ During the discussion, everyone agreed that the requirements look complete, and 
 
 Finally, we agreed to hold weekly meetings to stay on the same rhythm and keep making progress on the project.
 
-# Role Distribution:
+**Role Distribution:**
 
 Coordinator: Francisco Javier Yébenes Cazallas
 
@@ -45,13 +45,13 @@ Maven Experts: Martín García Nieto Rodríguez, Javier Sobrino Ocaña, Inci Öc
 
 # meeting 2
 
-# Schedule
+**Schedule**
 
 Date: 27/10/2025
 Start time: 11:00
 End time: 12:00
 
-# Attendance
+**Attendance**
 
 Francisco Javier Yébenes Cazallas
 
@@ -66,7 +66,8 @@ Javier Sobrino Ocaña
 Inci Öcal
 
 Ece Mina Örenler
-# Review of Commitments
+
+**Review of Commitments**
 
 We began the meeting by confirming whether we had completed the tasks assigned during the meeting on 21/10:
 
@@ -76,23 +77,23 @@ The requirements and constraints were recorded in a text document.
 → Requirements Document: [View the file](https://github.com/user-attachments/files/23373886/Requirements.docx)
 
 
-# Meeting Details
+**Meeting Details**
 
 First, we analyzed the gathered requirements in order to start forming an idea of what the use cases would be. Then, the GitHub experts assisted all team members with the errors encountered until everyone successfully linked Eclipse with GitHub.
 
-# New Commitments
+**New Commitments**
 
 For the next meeting, we commit to having the use case diagram  completed before the meeting on 30/10, in order to prepare the client’s schedule and clearly define the project timelines.
 
 # Meeting 3 
 
-# Schedule
+**Schedule**
 
 Date: 30/10/2025  
 Start time: 10:00  
 End time: 12:00  
 
-# Attendance
+**Attendance**
 
 Francisco Javier Yébenes Cazallas  
 Mohamed Amin El Harradji Aoury  
@@ -100,7 +101,7 @@ Martín García Nieto Rodríguez
 Alejandro Ortega Moreno  
 Javier Sobrino Ocaña  
 
-# Review of Commitments
+**Review of Commitments**
 
 We began the meeting by reviewing the tasks we committed to completing during the previous meeting on 27/10.
 
@@ -113,11 +114,11 @@ We also confirmed that the requirements document had been updated.
 We also confirmed that the project schedule (planning) had been completed before today’s meeting.  
 → Project Schedule (Planning): [View the file](https://github.com/user-attachments/files/23373902/Schedule.GA.1.xlsx)
 
-# Meeting Details
+**Meeting Details**
 
 During this session, we worked together to review the use case diagram and ensure consistency. After that, we began calculating the project duration, the expected completion date, and the total project cost.
 
-# Restrictions
+**Restrictions**
 
 Below are the estimated values for each project phase, including the number of workers involved, the estimated hours, and the corresponding costs in euros.
 
