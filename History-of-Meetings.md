@@ -112,36 +112,28 @@ End time: 19:30
 **Meeting Details:**
 
 ### 1. Numbering of Functional Requirements  
-We recognized that functional requirements were not numbered, making references difficult.  
-**Decision:** Requirements were reorganized and numbered by actor, improving clarity.
+The team noticed the functional requirements lacked numbering, which made referencing and tracking difficult.  
+**Decision:** Requirements were reorganised and clearly numbered by actor to improve clarity.
 
-### 2. Client–Server Architecture Confirmation  
-It was agreed that the system must support multiple devices and therefore follow a **Client–Server architecture**.  
-This means **each functional requirement produces two use cases**:
-- One for the client application
-- One for the server application
+### 2. Client–Server Architecture Definition  
+We confirmed the system must operate using a **Client–Server architecture** suited for multiple devices, maintainability, and scalability.  
+As a result, each functional requirement maps to two use cases—one for the client side and one for the server side.  
+Two separate use case diagrams have been developed:  
+→ Client Use Case Diagram: **View File (link to be added when finalised)**  
+→ Server Use Case Diagram: **View File (link to be added when finalised)**  
+Draft versions of both diagrams are attached below.
 
-→ Client Use Case Diagram: **View File (link will be inserted when ready)**  
-→ Server Use Case Diagram: **View File (link will be inserted when ready)**  
-
-**We created two separate diagrams** (draft versions shown below):
-
-Client Draft:  
-![WhatsApp Image 2025-11-06 at 21 25 22_dfc17b94](https://github.com/user-attachments/assets/d3978ccd-f663-41fa-b175-563071bcf2ad)
-
-Server Draft:  
-![WhatsApp Image 2025-11-06 at 21 32 38_471ddb9e](https://github.com/user-attachments/assets/14e225f3-0898-40f7-88de-d4f19664f304)
-
-### 3. Simplifying Requirement–Use Case Mapping  
-The team agreed the previous mapping list was too text-heavy.  
-**Decision:** Create two tables (one for client, one for server) in Iteration #0:
-
-| Application | Content |
-|------------|---------|
-| Client App | Requirement → Use Case → Priority → Effort |
-| Server App | Requirement → Use Case → Priority → Effort |
-
-**Task Assigned:** Mónica  
+### 3. Assignment of Priorities and Estimations  
+The entire team reviewed all functional requirements and assigned a **priority level** (1 = High, 2 = Medium, 3 = Low).  
+We also determined the **estimated effort** for each use-case (client and server versions).  
+You can view the complete mapping tables at: [THEORITICAL-WORK → Exercice 1](https://github.com/martinn2010/SoftEng2-Group2-2025/wiki/THEORITICAL-WORK#exercice-1)
 
 ---
+
+### Visual Reference (Draft Diagrams)
+
+Client Draft:  
+![WhatsApp Image 2025-11-06 at 21 25 22_dfc17b94](https://github.com/user-attachments/assets/d3978ccd-f663-41fa-b175-563071bcf2ad)  
+Server Draft:  
+![WhatsApp Image 2025-11-06 at 21 32 38_471ddb9e](https://github.com/user-attachments/assets/14e225f3-0898-40f7-88de-d4f19664f304)
 
