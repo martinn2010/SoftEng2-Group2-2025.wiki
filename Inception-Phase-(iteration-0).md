@@ -1,16 +1,32 @@
 # iteration 0
-The purpose of this iteration is to define the project schedule, estimate the overall duration, establish the final delivery date, and determine the projected cost.
-To accomplish this, we will perform the following activities:
 
-Identify the functional requirements.
+The Library of the University of Castilla-La Mancha requires the development of an integrated management platform that will support the organization and coordination of its collections, services, and daily workflows. The goal is to ensure smooth interaction between various user roles, reduce manual work through process automation, and provide monitoring and evaluation tools to improve service delivery over time. The system must:
 
-Translate the functional requirements into use cases.
+Handle the administration of library resources, offered services, and routine operations.
 
-Assign priority levels to the use cases.
+Enable communication and interaction among distinct user groups.
 
-Plan the sequence of iterations, ensuring high-priority functions are addressed first.
+Automate essential operational processes.
 
-Estimate the overall project cost, timeline, and expected completion date.
+Include reporting, analysis, and tracking features to facilitate continuous improvement.
+
+Integrate with existing university systems (e.g., Single Sign-On, academic and administrative systems).
+
+Be built using a client–server model, providing access through desktop, web, and mobile applications.
+
+Support multiple user roles, each with specific permissions and tasks: students, teaching and research staff, library personnel, and system administrators.
+
+The project will follow the Unified Development Process (UDP), which structures the work into iterative cycles that allow ongoing refinement and proactive risk control. The main project steps are:
+
+Identify and define the functional requirements.
+
+Translate those requirements into use cases.
+
+Prioritize the use cases based on importance and impact.
+
+Plan development iterations accordingly.
+
+Estimate project cost, establish a detailed schedule, and determine the projected completion date.
 
 # Requirements: 
 
