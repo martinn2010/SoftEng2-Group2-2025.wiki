@@ -1,98 +1,54 @@
-# Meeting 1
+# Meeting 3 
 
-**Title:**  
-First Meeting – UCLM Library Management System
+# Schedule
 
-**Schedule:**  
-Date: 21/10/2025  
-Start time: 19:00  
-End time: 19:30  
-
-**Attendees:**  
-- Francisco Javier Yébenes Cazallas  
-- Mohamed Amin El Harradji Aoury  
-- Martín García Nieto Rodríguez  
-- Alejandro Ortega Moreno  
-- Javier Sobrino Ocaña  
-- Inci Öcal  
-- Ece Mina Örenler  
-
-**Meeting Details:**  
-We held an online meeting with all team members present. We reviewed the project statement and the functional and non-functional requirements drafted earlier.  
-The team agreed the requirements were mostly complete but may require small adjustments.  
-We also discussed workflow organization and task distribution.  
-Finally, we agreed to hold weekly meetings to maintain progress.
-
-**Role Distribution:**  
-- Coordinator: Francisco Javier Yébenes Cazallas  
-- Secretary: Mohamed Amin El Harradji Aoury  
-- GitHub Experts: Alejandro Ortega Moreno, Ece Mina Örenler  
-- Maven Experts: Martín García Nieto Rodríguez, Javier Sobrino Ocaña, Inci Öcal  
-
----
-
-# Meeting 2
-
-**Schedule:**  
-Date: 27/10/2025  
-Start time: 11:00  
-End time: 12:00  
-
-**Attendance:**  
-- Francisco Javier Yébenes Cazallas  
-- Mohamed Amin El Harradji Aoury  
-- Martín García Nieto Rodríguez  
-- Alejandro Ortega Moreno  
-- Javier Sobrino Ocaña  
-- Inci Öcal  
-- Ece Mina Örenler  
-
-**Review of Commitments:**  
-- GitHub experts explained how to link Eclipse with GitHub (explained by Alejandro Ortega Moreno).
-- Requirements were documented.  
-→ Requirements Document: https://github.com/user-attachments/files/23373886/Requirements.docx
-
-**Meeting Details:**  
-We analyzed the gathered requirements to start defining use cases.  
-GitHub experts assisted teammates with synchronization issues until everyone was correctly linked.
-
-**New Commitments:**  
-For the next meeting, the use case diagram must be completed to prepare the project schedule.
-
----
-
-# Meeting 3
-
-**Schedule:**  
 Date: 30/10/2025  
 Start time: 10:00  
 End time: 12:00  
 
-**Attendance:**  
-- Francisco Javier Yébenes Cazallas  
-- Mohamed Amin El Harradji Aoury  
-- Martín García Nieto Rodríguez  
-- Alejandro Ortega Moreno  
-- Javier Sobrino Ocaña  
+# Attendance
 
-**Review of Commitments:**  
-- Updated Requirements Document: https://github.com/user-attachments/files/23401665/Requirements.2.docx  
-- Use Case Diagram (updated version): https://github.com/martinn2010/SoftEng2-Group2-2025/blob/Feature/UseCaseDiagrams%20(UCD)/ISO2_use_case_diagram_v1.1.0.vpp  
-- Project Schedule completed: https://github.com/user-attachments/files/23373902/Schedule.GA.1.xlsx  
+Francisco Javier Yébenes Cazallas  
+Mohamed Amin El Harradji Aoury  
+Martín García Nieto Rodríguez  
+Alejandro Ortega Moreno  
+Javier Sobrino Ocaña  
 
-**Meeting Details:**  
-We reviewed the use case diagram for consistency and began calculating project duration, completion date, and cost estimation.
+# Review of Commitments
 
-**Restrictions (Estimation Summary):**
-| Phase | Workers | Hours | Cost/Hour (€) | Total (€) |
-|------|---------|-------|--------------|-----------|
-| Requirements | 2 | 15 | 100 | 1000 |
-| Analysis | 2 | 25 | 60 | 1500 |
-| Design | 3 | 60 | 50 | 3000 |
-| Implementation | 3 | 100 | 25 | 2500 |
-| Testing | 2 | 150 | 15 | 2250 |
+We began the meeting by reviewing the tasks we committed to completing during the previous meeting on 27/10.
 
----
+We confirmed that the use case diagram had already been started before today’s meeting.  
+→ Use Case Diagram: [View the file](https://github.com/martinn2010/SoftEng2-Group2-2025/blob/Feature/UseCaseDiagrams%20(UCD)/ISO2_use_case_diagram_v1.1.0.vpp)
+
+We also confirmed that the requirements document had been updated.  
+→ Requirements Document: [View the file](https://github.com/user-attachments/files/23401665/Requirements.2.docx)
+
+We also confirmed that the project schedule (planning) had been completed before today’s meeting.  
+→ Project Schedule (Planning): [View the file](https://github.com/user-attachments/files/23373902/Schedule.GA.1.xlsx)
+
+# Meeting Details
+
+During this session, we worked together to review the use case diagram and ensure consistency. After that, we began calculating the project duration, the expected completion date, and the total project cost.
+
+# Restrictions
+
+Below are the estimated values for each project phase, including the number of workers involved, the estimated hours, and the corresponding costs in euros.
+
+**Requirements:**  
+– Number of workers: 2 | Estimation (hours): 15 | Cost (€): 100 | P. cost (€): 1000
+
+**Analysis:**  
+– Number of workers: 2 | Estimation (hours): 25 | Cost (€): 60 | P. cost (€): 1500
+
+**Design:**  
+– Number of workers: 3 | Estimation (hours): 60 | Cost (€): 50 | P. cost (€): 3000
+
+**Implementation:**  
+– Number of workers: 3 | Estimation (hours): 100 | Cost (€): 25 | P. cost (€): 2500
+
+**Testing:**  
+– Number of workers: 2 | Estimation (hours): 150 | Cost (€): 15 | P. cost (€): 2250
 
 # Meeting 4
 
