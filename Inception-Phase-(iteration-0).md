@@ -92,6 +92,8 @@ The project will follow the Unified Development Process (UDP), which structures 
 
  FR-ADM-02: Manage roles and permissions 
 
+# Mapping functional requirements into use cases
+
  FR-ADM-03: Audit activities 
 
  FR-ADM-04: Integrate with other university systems (e.g., academic system)  
