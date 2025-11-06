@@ -1,98 +1,136 @@
 # Exercice 1
 
-
-
-**1-Requirements:**
+**1-Requirements**
 
 **Functional Requirements – Students**
 
- FR-EST-01: Search and browse the bibliographic catalog (books, journals, theses, digital resources) in general  
-
- FR-EST-02: Reserve library materials 
-
- FR-EST-03: Renew loans of library materials 
-
- FR-EST-04: Access general and specialized reading clubs 
-
- FR-EST-05: Access electronic resources (databases, e-books, etc) with appropriate rights management 
-
- FR-EST-06: view and manage loan history 
-
- FR-EST-07: Request the use and loan of specific hardware (e.g., laptops, desktop computers, tablets) 
-
- FR-EST-08: Search and browse bibliographic materials relevant to each enrolled course  
-
- FR-EST-09 Request the use of physical spaces such as meeting rooms or study areas  
-
- FR-EST-10: Access study groups organized by course or by topic of interest 
+FR-EST-01: Search and browse the bibliographic catalog (books, journals, theses, digital resources) in general  
+FR-EST-02: Reserve library materials  
+FR-EST-03: Renew loans of library materials  
+FR-EST-04: Access general and specialized reading clubs  
+FR-EST-05: Access electronic resources (databases, e-books, etc.) with appropriate rights management  
+FR-EST-06: View and manage loan history  
+FR-EST-07: Request the use and loan of specific hardware (e.g., laptops, desktop computers, tablets)  
+FR-EST-08: Search and browse bibliographic materials relevant to each enrolled course  
+FR-EST-09: Request the use of physical spaces such as meeting rooms or study areas  
+FR-EST-10: Access study groups organized by course or topic  
 
 
- 
+**Functional Requirements – Faculty and Researchers**
 
-**Functional Requirements - Faculty and Researchers**
-
- FR-FAC-01: Extended access to restricted resources funded by research projects 
-
- FR-FAC-02: Request bibliometric studies of R&D activity for specific calls (e.g., applications for Research Assessment Exercises or ANECA 
-
- FR-FAC-03: Manage recommended reading lists for courses 
-
- FR-FAC-04: Manage bibliographic resources and subscriptions for research projects 
-
- FR-FAC-05: Create and manage study groups 
-
- FR-FAC-06: Access usage statistics for student resources or research group members  
+FR-FAC-01: Extended access to restricted resources funded by research projects  
+FR-FAC-02: Request bibliometric studies of R&D activity for specific calls  
+FR-FAC-03: Manage recommended reading lists for courses  
+FR-FAC-04: Manage bibliographic resources and subscriptions for research projects  
+FR-FAC-05: Create and manage study groups  
+FR-FAC-06: Access usage statistics for student resources or research group members  
 
 
+**Functional Requirements – Library Staff**
 
-** Functional Requirements – Library Staff **
-
- FR-LIB-01: Control reservations and renewals 
-
- FR-LIB-02: Generate operational reports on the use of hardware and electronic resources 
-
- FR-LIB-03: Create update and delete library user accounts 
-
- FR-LIB-04: Create update and delete bibliographic records 
-
- FR-LIB-05: Manage loans and returns 
-
- FR-LIB-06: Maintain inventory and track physical materials  
-
+FR-LIB-01: Control reservations and renewals  
+FR-LIB-02: Generate operational reports on hardware and electronic resources usage  
+FR-LIB-03: Create, update, and delete library user accounts  
+FR-LIB-04: Create, update, and delete bibliographic records  
+FR-LIB-05: Manage loans and returns  
+FR-LIB-06: Maintain inventory and track physical materials  
 
 
 **Functional Requirements – System Administrators**
-  
- FR-ADM-01: Generate global statistics and usage reports 
 
- FR-ADM-02: Manage system updates 
-
- FR-ADM-03: Configure system parameters (loan policies, schedules, etc) 
-
- FR-ADM-04: Manage roles and permissions 
-
- FR-ADM-05: Integrate with other university systems (e.g., academic system)  
+FR-ADM-01: Generate global statistics and usage reports  
+FR-ADM-02: Manage system updates  
+FR-ADM-03: Configure system parameters (loan policies, schedules, etc.)  
+FR-ADM-04: Manage roles and permissions  
+FR-ADM-05: Integrate with other university systems  
 
 
+---
+
+**2-Non-Functional Requirements – Library System**
+
+NFR-01: Multi-platform access (web, desktop, mobile)  
+NFR-02: Client-server architecture  
+NFR-03: Centralized database  
+NFR-04: Role-based access control  
+NFR-05: Secure integration with university systems  
+NFR-06: Fast performance under normal conditions  
+NFR-07: Notifications for loans, reservations, and availability  
 
 
-**2-Non-Functional Requirements – Library System** 
+---
 
-NFR-01: The system shall provide access via web, desktop (Windows, Linux, macOS), and mobile (Android, iOS, iPadOS) applications. 
+### Mapping Functional Requirements to Use Cases
 
-NFR-02: The system shall follow a client-server architecture. 
-
-NFR-03: All data (users, loans, bibliographic resources) shall be stored in a centralized database. 
-
-NFR-04: The system shall enforce role-based access control for students, faculty, library staff, and administrators. 
-
-NFR-05: The system shall provide secure integration with the university and other academic systems for user and course synchronization. 
-
-NFR-06: The system shall deliver fast performance, with search results and pages loading in the fatest time possible  under normal conditions. 
-
-NFR-07: The system shall provide clear notifications for loans, reservations, and resource availability. 
-
-**We have done 2 use cases diagrams one for Server and other for Client:**
+Each functional requirement has a corresponding use case. Since the system includes both a client application and a server application, each use case is implemented on both sides.  
+Use cases were also assigned a priority level (1 = High, 2 = Medium, 3 = Low). Priority decisions followed a CRUD-based logic, giving higher importance to operations necessary for creation or modification of data.
 
 
-**Mapping functional requirements into use cases**
+---
+
+### **Estimation Table – Client Application**
+
+| REQ | UC | Priority | R | A | D | I | T |
+|----|----|----------|----|----|----|----|----|
+| FR1 | CUC1 | 1 | 1 | 1 | 5 | 7 | 7 |
+| FR2 | CUC2 | 2 | 15’ | 30’ | 1 | 6 | 3 |
+| FR3 | CUC3 | 2 | 30’ | 1 | 4 | 4 | 4 |
+| FR4 | CUC4 | 3 | 15’ | 1 | 2 | 6 | 5 |
+| FR5 | CUC5 | 2 | 30’ | 30’ | 4 | 10 | 4 |
+| FR6 | CUC6 | 3 | 15’ | 1 | 3 | 6 | 7 |
+| FR7 | CUC7 | 3 | 30’ | 1 | 4 | 7 | 7 |
+| FR8 | CUC8 | 1 | 45’ | 1 | 3 | 9 | 4 |
+| FR9 | CUC9 | 2 | 30’ | 1 | 2 | 6 | 3 |
+| FR10 | CUC10 | 2 | 15’ | 1 | 2 | 6 | 5 |
+| FR11 | CUC11 | 3 | 15’ | 30’ | 3 | 9 | 7 |
+| FR12 | CUC12 | 3 | 15’ | 1 | 2 | 9 | 5 |
+| FR13 | CUC13 | 2 | 30’ | 1 | 3 | 6 | 8 |
+| FR14 | CUC14 | 2 | 30’ | 1 | 3 | 10 | 7 |
+| FR15 | CUC15 | 1 | 30’ | 1 | 3 | 7 | 4 |
+| FR16 | CUC16 | 3 | 15’ | 30’ | 3 | 9 | 5 |
+| FR17 | CUC17 | 2 | 30’ | 1 | 4 | 7 | 6 |
+| FR18 | CUC18 | 3 | 30’ | 1 | 3 | 7 | 4 |
+| FR19 | CUC19 | 1 | 1 | 2 | 3 | 10 | 9 |
+| FR20 | CUC20 | 1 | 1 | 2 | 3 | 10 | 9 |
+| FR21 | CUC21 | 2 | 15’ | 1 | 3 | 9 | 6 |
+| FR22 | CUC22 | 2 | 30’ | 30’ | 3 | 9 | 3 |
+| FR23 | UC23 | 2 | 1 | 30’ | 5 | 9 | 4 |
+| FR24 | CUC24 | 2 | 30’ | 30’ | 4 | 6 | 4 |
+| FR25 | CUC25 | 2 | 1 | 1 | 5 | 6 | 6 |
+| FR26 | CUC26 | 2 | 1 | 1 | 4 | 9 | 7 |
+| FR27 | CUC27 | 1 | 1 | 30’ | 5 | 10 | 7 |
+
+
+---
+
+### **Estimation Table – Server Application**
+
+| REQ | UC | Priority | R | A | D | I | T |
+|----|----|----------|----|----|----|----|----|
+| FR1 | SUC1 | 1 | 1 | 1 | 5 | 7 | 7 |
+| FR2 | SUC2 | 2 | 15’ | 1 | 1 | 6 | 3 |
+| FR3 | SUC3 | 2 | 30’ | 1 | 4 | 4 | 4 |
+| FR4 | SUC4 | 3 | 15’ | 30’ | 2 | 6 | 5 |
+| FR5 | SUC5 | 2 | 30’ | 1 | 4 | 10 | 4 |
+| FR6 | SUC6 | 3 | 15’ | 30’ | 3 | 6 | 7 |
+| FR7 | SUC7 | 3 | 30’ | 1 | 4 | 7 | 7 |
+| FR8 | SUC8 | 1 | 45’ | 1 | 3 | 9 | 4 |
+| FR9 | SUC9 | 2 | 30’ | 1 | 2 | 6 | 3 |
+| FR10 | SUC10 | 2 | 15’ | 30’ | 2 | 6 | 5 |
+| FR11 | SUC11 | 3 | 15’ | 1 | 3 | 9 | 7 |
+| FR12 | SUC12 | 3 | 15’ | 1 | 2 | 9 | 5 |
+| FR13 | SUC13 | 2 | 30’ | 1 | 3 | 6 | 8 |
+| FR14 | SUC14 | 2 | 30’ | 1 | 3 | 10 | 7 |
+| FR15 | SUC15 | 1 | 30’ | 1 | 4 | 7 | 4 |
+| FR16 | SUC16 | 3 | 15’ | 1 | 3 | 9 | 5 |
+| FR17 | SUC17 | 2 | 30’ | 1 | 4 | 7 | 6 |
+| FR18 | SUC18 | 3 | 30’ | 1 | 3 | 7 | 4 |
+| FR19 | SUC19 | 1 | 1 | 1 | 3 | 10 | 9 |
+| FR20 | SUC20 | 1 | 1 | 1 | 5 | 10 | 9 |
+| FR21 | SUC21 | 2 | 15’ | 1 | 3 | 9 | 6 |
+| FR22 | SUC22 | 2 | 30’ | 1 | 3 | 9 | 3 |
+| FR23 | SUC23 | 2 | 1 | 1 | 5 | 9 | 4 |
+| FR24 | SUC24 | 2 | 30’ | 30’ | 4 | 6 | 4 |
+| FR25 | SUC25 | 2 | 1 | 1 | 4 | 6 | 6 |
+| FR26 | SUC26 | 2 | 1 | 1 | 4 | 9 | 7 |
+| FR27 | SUC27 | 1 | 1 | 1 | 5 | 10 | 7 |
