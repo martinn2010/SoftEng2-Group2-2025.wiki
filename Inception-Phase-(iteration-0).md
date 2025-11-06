@@ -2,31 +2,31 @@
 
 The Library of the University of Castilla-La Mancha requires the development of an integrated management platform that will support the organization and coordination of its collections, services, and daily workflows. The goal is to ensure smooth interaction between various user roles, reduce manual work through process automation, and provide monitoring and evaluation tools to improve service delivery over time. The system must:
 
-Handle the administration of library resources, offered services, and routine operations.
+* Handle the administration of library resources, offered services, and routine operations.
 
-Enable communication and interaction among distinct user groups.
+* Enable communication and interaction among distinct user groups.
 
-Automate essential operational processes.
+* Automate essential operational processes.
 
-Include reporting, analysis, and tracking features to facilitate continuous improvement.
+* Include reporting, analysis, and tracking features to facilitate continuous improvement.
 
-Integrate with existing university systems (e.g., Single Sign-On, academic and administrative systems).
+* Integrate with existing university systems (e.g., Single Sign-On, academic and administrative systems).
 
-Be built using a client–server model, providing access through desktop, web, and mobile applications.
+* Be built using a client–server model, providing access through desktop, web, and mobile applications.
 
-Support multiple user roles, each with specific permissions and tasks: students, teaching and research staff, library personnel, and system administrators.
+* Support multiple user roles, each with specific permissions and tasks: students, teaching and research staff, library personnel, and system administrators.
 
 The project will follow the Unified Development Process (UDP), which structures the work into iterative cycles that allow ongoing refinement and proactive risk control. The main project steps are:
 
-Identify and define the functional requirements.
+1. Identify and define the functional requirements.
 
-Translate those requirements into use cases.
+1. Translate those requirements into use cases.
 
-Prioritize the use cases based on importance and impact.
+1. Prioritize the use cases based on importance and impact.
 
-Plan development iterations accordingly.
+1. Plan development iterations accordingly.
 
-Estimate project cost, establish a detailed schedule, and determine the projected completion date.
+1. Estimate project cost, establish a detailed schedule, and determine the projected completion date.
 
 # Requirements: 
 
