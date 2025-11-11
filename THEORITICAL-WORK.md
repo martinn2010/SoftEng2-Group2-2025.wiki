@@ -132,10 +132,18 @@ FR24 | SUC24 | 2 | 4 | 4 | 4 | 6 | 4
 FR25 | SUC25 | 2 | 2 | 4 | 4 | 6 | 6
 FR26 | SUC26 | 2 | 3 | 3 | 4 | 9 | 7
 FR27 | SUC27 | 1 | 2 | 3 | 5 | 10 | 7
+
+**Those tables can be seen on Excel:**
+<img width="1436" height="241" alt="image" src="https://github.com/user-attachments/assets/ed5f4953-191b-4aef-9982-5860e2431861" />
+To see it more clear click here : https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/javier_sobrino1_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B3032A006-440F-4FD0-8991-71460745BDC4%7D&file=IterationsExcel.xlsx&fromShare=true&action=default&mobileredirect=true&refreshcount=3
+
 **Summary:**
 **Client:**
+
 ![client_usecase_diagram](https://github.com/user-attachments/assets/4fc71fb8-5624-48fb-a5ad-b2d2e8f340fa)
+
 **Server**
+
 <img width="892" height="877" alt="image" src="https://github.com/user-attachments/assets/6d4d53a1-9c37-4351-810a-cd974c2307ac" />
 
 **Mapping to iterations**
@@ -199,8 +207,26 @@ It22 | It23 | It24 | It25 | It26 | It27
 CUC6 | CUC7 | CUC11 | CUC12 | CUC16 | CUC18
 SUC6 | SUC7 | SUC11 | SUC12 | SUC16 | SUC18
 
- 
-
 **Finally, in the Transition part, final version and deployment can be found. **
+
+During each iteration, one use case will be done: including both server and client side. Those will be done by the same person to increase the communication protocol design.
+<img width="804" height="575" alt="image" src="https://github.com/user-attachments/assets/c5f7a433-81c1-4b1c-b305-110faa0ede3e" />
+Click here to see the whole UDP  strategy that we made for both client and server : https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/javier_sobrino1_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B3032A006-440F-4FD0-8991-71460745BDC4%7D&file=IterationsExcel.xlsx&fromShare=true&action=default&mobileredirect=true&refreshcount=3
+
+Taking into account the different cost per hour of each type of employee, Excel calculates the price of each iteration. It is also detailed how much hours are dedicated for each RADIT phase.
+<img width="643" height="279" alt="image" src="https://github.com/user-attachments/assets/8581c963-29bc-4822-a793-ce4e576467a1" />
+
+
+Taking into account a week has 40 workable hours, number of weeks can also be computed (for 1 worker).
+
+As a summary:
+
+Total Hours: 1318 h
+Total Budget: 60.870,00 €
+<img width="486" height="194" alt="image" src="https://github.com/user-attachments/assets/b8a739be-fea5-423e-a4ed-d0ce69327b83" />
+
+
+ 
+The whole Excel file(PUD STRATEGY , PRICE TABLE ,EFFORT ESTIMATION AND THE SCHEDULE ) can be checked on [this file] https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/javier_sobrino1_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B3032A006-440F-4FD0-8991-71460745BDC4%7D&file=IterationsExcel.xlsx&fromShare=true&action=default&mobileredirect=true&refreshcount=3
 
  
