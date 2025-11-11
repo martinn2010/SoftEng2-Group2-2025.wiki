@@ -133,3 +133,34 @@ FR25 | SUC25 | 2 | 2 | 4 | 4 | 6 | 6
 FR26 | SUC26 | 2 | 3 | 3 | 4 | 9 | 7
 FR27 | SUC27 | 1 | 2 | 3 | 5 | 10 | 7
 
+**Mapping Functional Requirements to Use Cases**
+
+Iteration | Use Case
+-- | --
+it1 | CUC1, SUC1
+it2 | CUC8, SUC8
+it3 | CUC15, SUC15
+it4 | CUC19, SUC19
+it5 | CUC20, SUC20
+it6 | CUC27, SUC27
+it7 | CUC2, SUC2
+it8 | CUC3, SUC3
+it9 | CUC5, SUC5
+it10 | CUC9, SUC9
+it11 | CUC10, SUC10
+it12 | CUC13, SUC14
+it13 | CUC17, SUC17
+it14 | CUC21, SUC21
+it15 | CUC21, SUC21
+it16 | CUC22, SUC22
+it17 | CUC23, SUC23
+it18 | CUC24, SUC24
+it19 | CUC25, SUC25
+it20 | CUC26, SUC26
+it21 | CUC4, SUC4
+it22 | CUC6, SUC6
+it23 | CUC7, SUC7
+it24 | CUC11, SUC11
+it25 | CUC12, SUC12
+it26 | CUC16, SUC16
+it27 | CUC18, SUC18
