@@ -72,8 +72,9 @@ Use cases were also assigned a priority level (1 = High, 2 = Medium, 3 = Low). P
 
 <html>
 <body>
-<!--StartFragment-->
-REQ | UC | Priority | R100 | A60 | D50 | I25 | T20
+<!--StartFragment--><h3 data-start="138" data-end="183"><strong data-start="142" data-end="183">Estimation Table – Client Application</strong></h3>
+<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+REQ | UC | Priority | R | A | D | I | T
 -- | -- | -- | -- | -- | -- | -- | --
 FR1 | CUC1 | 1 | 4 | 4 | 3 | 5 | 5
 FR2 | CUC2 | 2 | 3 | 4 | 3 | 7 | 5
@@ -97,11 +98,15 @@ FR19 | CUC19 | 1 | 2 | 4 | 5 | 10 | 9
 FR20 | CUC20 | 1 | 3 | 2 | 5 | 10 | 9
 FR21 | CUC21 | 2 | 4 | 5 | 3 | 9 | 6
 FR22 | CUC22 | 2 | 3 | 5 | 3 | 9 | 3
-FR23 | UC23 | 2 | 4 | 5 | 5 | 9 | 4
+FR23 | CUC23 | 2 | 4 | 5 | 5 | 9 | 4
 FR24 | CUC24 | 2 | 4 | 4 | 4 | 6 | 4
 FR25 | CUC25 | 2 | 2 | 4 | 4 | 6 | 6
 FR26 | CUC26 | 2 | 3 | 3 | 4 | 9 | 7
 FR27 | CUC27 | 1 | 2 | 3 | 5 | 10 | 7
+
+</div></div><!--EndFragment-->
+</body>
+</html>
 
 <!--EndFragment-->
 </body>
