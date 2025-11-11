@@ -165,11 +165,11 @@ it25 | CUC12, SUC12
 it26 | CUC16, SUC16
 it27 | CUC18, SUC18
 
-**Project Agenda**
+#Project Agenda
 
-# The first part, Inception, was named as it0, which is done in theWiki Page. 
+**The first part, Inception, was named as it0, which is done in theWiki Page**
 
-# After the Elaboration part, the objective is having the System Architecture. In our problem, this is having all Use Cases with Priority 1. This will last 6 iterations (it1 - it6). 
+**After the Elaboration part, the objective is having the System Architecture. In our problem, this is having all Use Cases with Priority 1. This will last 6 iterations (it1 - it6)**
 
 
 It1 | It2 | It3 | It4 | It5 | It6
@@ -177,7 +177,7 @@ It1 | It2 | It3 | It4 | It5 | It6
 CUC1 | CUC8 | CUC15 | CUC19 | CUC20 | CUC27
 SUC1 | SUC8 | SUC15 | SUC19 | SUC20 | SUC27
 
-#  Then, in Construction phase, all the rest of use cases can be found. This will be the longest phase including 21 iterations (it7- it27). 
+**Then, in Construction phase, all the rest of use cases can be found. This will be the longest phase including 21 iterations (it7- it27)**
 It7 | It8 | It9 | It10 | It11 | It12 | It13 | It14
 -- | -- | -- | -- | -- | -- | -- | --
 CUC2 | CUC3 | CUC5 | CUC9 | CUC10 | CUC13 | CUC14 | CUC17
