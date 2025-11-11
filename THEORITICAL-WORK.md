@@ -148,8 +148,9 @@ Use cases were also assigned a priority level (1 = High, 2 = Medium, 3 = Low). P
 ![client_usecase_diagram](https://github.com/user-attachments/assets/4fc71fb8-5624-48fb-a5ad-b2d2e8f340fa)
 
 ### Server Use Case Diagram
+![server_usecase_diagram](https://github.com/user-attachments/assets/da49e277-eb20-46fb-81e2-0d8eee2f58eb)
 
-<img width="892" height="877" alt="Server Use Case Diagram" src="https://github.com/user-attachments/assets/6d4d53a1-9c37-4351-810a-cd974c2307ac" />
+
 
 ---
 
@@ -251,3 +252,11 @@ Taking into account a week has 40 workable hours, number of weeks can also be co
 <img width="486" height="194" alt="Budget Summary" src="https://github.com/user-attachments/assets/b8a739be-fea5-423e-a4ed-d0ce69327b83" />
 
 **Complete project documentation (PUD strategy, price table, effort estimation and schedule):** [__View File__](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/javier_sobrino1_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B3032A006-440F-4FD0-8991-71460745BDC4%7D&file=IterationsExcel.xlsx&fromShare=true&action=default&mobileredirect=true&refreshcount=3)
+
+### Configuration Management
+
+[__View File__]
+
+### Quality Management  
+
+[__View File__]
