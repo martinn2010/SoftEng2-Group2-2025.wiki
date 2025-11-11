@@ -132,6 +132,11 @@ FR24 | SUC24 | 2 | 4 | 4 | 4 | 6 | 4
 FR25 | SUC25 | 2 | 2 | 4 | 4 | 6 | 6
 FR26 | SUC26 | 2 | 3 | 3 | 4 | 9 | 7
 FR27 | SUC27 | 1 | 2 | 3 | 5 | 10 | 7
+**Summary:**
+**Client:**
+![client_usecase_diagram](https://github.com/user-attachments/assets/4fc71fb8-5624-48fb-a5ad-b2d2e8f340fa)
+**Server**
+<img width="892" height="877" alt="image" src="https://github.com/user-attachments/assets/6d4d53a1-9c37-4351-810a-cd974c2307ac" />
 
 **Mapping to iterations**
 
