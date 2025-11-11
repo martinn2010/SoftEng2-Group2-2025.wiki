@@ -133,7 +133,7 @@ FR25 | SUC25 | 2 | 2 | 4 | 4 | 6 | 6
 FR26 | SUC26 | 2 | 3 | 3 | 4 | 9 | 7
 FR27 | SUC27 | 1 | 2 | 3 | 5 | 10 | 7
 
-**Mapping Functional Requirements to Use Cases**
+**Mapping to iterations**
 
 Iteration | Use Case
 -- | --
@@ -164,3 +164,38 @@ it24 | CUC11, SUC11
 it25 | CUC12, SUC12
 it26 | CUC16, SUC16
 it27 | CUC18, SUC18
+
+**Project Agenda**
+
+# The first part, Inception, was named as it0, which is done in theWiki Page. 
+
+# After the Elaboration part, the objective is having the System Architecture. In our problem, this is having all Use Cases with Priority 1. This will last 6 iterations (it1 - it6). 
+
+
+It1 | It2 | It3 | It4 | It5 | It6
+-- | -- | -- | -- | -- | --
+CUC1 | CUC8 | CUC15 | CUC19 | CUC20 | CUC27
+SUC1 | SUC8 | SUC15 | SUC19 | SUC20 | SUC27
+
+#  Then, in Construction phase, all the rest of use cases can be found. This will be the longest phase including 21 iterations (it7- it27). 
+It7 | It8 | It9 | It10 | It11 | It12 | It13 | It14
+-- | -- | -- | -- | -- | -- | -- | --
+CUC2 | CUC3 | CUC5 | CUC9 | CUC10 | CUC13 | CUC14 | CUC17
+SUC2 | SUC3 | SUC5 | SUC9 | SUC10 | SUC13 | SUC14 | SUC17
+
+It15 | It16 | It17 | It18 | It19 | It20 | It21
+-- | -- | -- | -- | -- | -- | --
+CUC21 | CUC22 | CUC23 | CUC24 | CUC25 | CUC26 | CUC4
+SUC21 | SUC22 | SUC23 | SUC24 | SUC25 | SUC26 | SUC4
+
+
+It22 | It23 | It24 | It25 | It26 | It27
+-- | -- | -- | -- | -- | --
+CUC6 | CUC7 | CUC11 | CUC12 | CUC16 | CUC18
+SUC6 | SUC7 | SUC11 | SUC12 | SUC16 | SUC18
+
+ 
+
+**Finally, in the Transition part, final version and deployment can be found. **
+
+ 
