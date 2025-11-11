@@ -70,11 +70,7 @@ Use cases were also assigned a priority level (1 = High, 2 = Medium, 3 = Low). P
 
 **Estimation Table – Client Application**
 
-<html>
-<body>
-<!--StartFragment--><h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">3.1. Client Application</h2>
-<p class="whitespace-normal break-words">Effort estimation for the Client application:</p>
-<pre class="font-ui border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
+
 REQ | UC | Priority | R | A | D | I | T
 -- | -- | -- | -- | -- | -- | -- | --
 FR1 | CUC1 | 1 | 4 | 4 | 3 | 5 | 5
@@ -105,7 +101,4 @@ FR25 | CUC25 | 2 | 2 | 4 | 4 | 6 | 6
 FR26 | CUC26 | 2 | 3 | 3 | 4 | 9 | 7
 FR27 | CUC27 | 1 | 2 | 3 | 5 | 10 | 7
 
-</pre><!--EndFragment-->
-</body>
-</html>
 Those tables can be seen on Excel:
