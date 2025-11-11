@@ -70,47 +70,36 @@ Use cases were also assigned a priority level (1 = High, 2 = Medium, 3 = Low). P
 
 **Estimation Table – Client Application**
 
-<html>
-<body>
-<!--StartFragment--><h3 data-start="138" data-end="183"><strong data-start="142" data-end="183">Estimation Table – Client Application</strong></h3>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-REQ | UC | Priority | R | A | D | I | T
--- | -- | -- | -- | -- | -- | -- | --
-FR1 | CUC1 | 1 | 4 | 4 | 3 | 5 | 5
-FR2 | CUC2 | 2 | 3 | 4 | 3 | 7 | 5
-FR3 | CUC3 | 2 | 2 | 4 | 5 | 6 | 6
-FR4 | CUC4 | 3 | 3 | 4 | 2 | 6 | 5
-FR5 | CUC5 | 2 | 3 | 3 | 4 | 7 | 5
-FR6 | CUC6 | 3 | 4 | 4 | 4 | 6 | 6
-FR7 | CUC7 | 3 | 2 | 1 | 4 | 7 | 7
-FR8 | CUC8 | 1 | 2 | 4 | 3 | 9 | 4
-FR9 | CUC9 | 2 | 3 | 6 | 2 | 6 | 3
-FR10 | CUC10 | 2 | 4 | 3 | 2 | 6 | 5
-FR11 | CUC11 | 3 | 2 | 4 | 3 | 9 | 7
-FR12 | CUC12 | 3 | 4 | 7 | 3 | 9 | 5
-FR13 | CUC13 | 2 | 3 | 6 | 4 | 6 | 8
-FR14 | CUC14 | 2 | 4 | 6 | 3 | 10 | 7
-FR15 | CUC15 | 1 | 5 | 5 | 4 | 7 | 4
-FR16 | CUC16 | 3 | 4 | 4 | 3 | 9 | 5
-FR17 | CUC17 | 2 | 3 | 8 | 4 | 7 | 6
-FR18 | CUC18 | 3 | 4 | 5 | 3 | 7 | 4
-FR19 | CUC19 | 1 | 2 | 4 | 5 | 10 | 9
-FR20 | CUC20 | 1 | 3 | 2 | 5 | 10 | 9
-FR21 | CUC21 | 2 | 4 | 5 | 3 | 9 | 6
-FR22 | CUC22 | 2 | 3 | 5 | 3 | 9 | 3
-FR23 | CUC23 | 2 | 4 | 5 | 5 | 9 | 4
-FR24 | CUC24 | 2 | 4 | 4 | 4 | 6 | 4
-FR25 | CUC25 | 2 | 2 | 4 | 4 | 6 | 6
-FR26 | CUC26 | 2 | 3 | 3 | 4 | 9 | 7
-FR27 | CUC27 | 1 | 2 | 3 | 5 | 10 | 7
 
-</div></div><!--EndFragment-->
-</body>
-</html>
-
-<!--EndFragment-->
-</body>
-</html>
+| REQ | UC | Priority | R | A | D | I | T |
+|----|----|----------|----|----|----|----|----|
+| FR1 | SUC1 | 1 | 1 | 1 | 5 | 7 | 7 |
+| FR2 | SUC2 | 2 | 15’ | 1 | 1 | 6 | 3 |
+| FR3 | SUC3 | 2 | 30’ | 1 | 4 | 4 | 4 |
+| FR4 | SUC4 | 3 | 15’ | 30’ | 2 | 6 | 5 |
+| FR5 | SUC5 | 2 | 30’ | 1 | 4 | 10 | 4 |
+| FR6 | SUC6 | 3 | 15’ | 30’ | 3 | 6 | 7 |
+| FR7 | SUC7 | 3 | 30’ | 1 | 4 | 7 | 7 |
+| FR8 | SUC8 | 1 | 45’ | 1 | 3 | 9 | 4 |
+| FR9 | SUC9 | 2 | 30’ | 1 | 2 | 6 | 3 |
+| FR10 | SUC10 | 2 | 15’ | 30’ | 2 | 6 | 5 |
+| FR11 | SUC11 | 3 | 15’ | 1 | 3 | 9 | 7 |
+| FR12 | SUC12 | 3 | 15’ | 1 | 2 | 9 | 5 |
+| FR13 | SUC13 | 2 | 30’ | 1 | 3 | 6 | 8 |
+| FR14 | SUC14 | 2 | 30’ | 1 | 3 | 10 | 7 |
+| FR15 | SUC15 | 1 | 30’ | 1 | 4 | 7 | 4 |
+| FR16 | SUC16 | 3 | 15’ | 1 | 3 | 9 | 5 |
+| FR17 | SUC17 | 2 | 30’ | 1 | 4 | 7 | 6 |
+| FR18 | SUC18 | 3 | 30’ | 1 | 3 | 7 | 4 |
+| FR19 | SUC19 | 1 | 1 | 1 | 3 | 10 | 9 |
+| FR20 | SUC20 | 1 | 1 | 1 | 5 | 10 | 9 |
+| FR21 | SUC21 | 2 | 15’ | 1 | 3 | 9 | 6 |
+| FR22 | SUC22 | 2 | 30’ | 1 | 3 | 9 | 3 |
+| FR23 | SUC23 | 2 | 1 | 1 | 5 | 9 | 4 |
+| FR24 | SUC24 | 2 | 30’ | 30’ | 4 | 6 | 4 |
+| FR25 | SUC25 | 2 | 1 | 1 | 4 | 6 | 6 |
+| FR26 | SUC26 | 2 | 1 | 1 | 4 | 9 | 7 |
+| FR27 | SUC27 | 1 | 1 | 1 | 5 | 10 | 7 |
 
 
 ---
