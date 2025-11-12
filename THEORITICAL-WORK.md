@@ -228,7 +228,7 @@ Those tables can be seen on Excel:
 
 ---
 
-## Development Strategy
+## PUD Strategy
 
 During each iteration, one use case will be done: including both server and client side. Those will be done by the same person to increase the communication protocol design.
 
