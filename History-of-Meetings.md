@@ -81,15 +81,6 @@ We confirmed the following were completed:
 We reviewed the use case diagram and validated consistency.  
 Then we calculated project duration, estimated completion date, and total project cost.
 
-**Restrictions (Cost Estimation):**  
-
-| Phase | Workers | Hours | Cost/Hour (€) | Total (€) |
-|------|---------|-------|---------------|-----------|
-| Requirements | 2 | 15 | 100 | 1500 |
-| Analysis | 2 | 25 | 60 | 1500 |
-| Design | 3 | 60 | 50 | 3000 |
-| Implementation | 3 | 100 | 25 | 2500 |
-| Testing | 2 | 150 | 15 | 2250 |
 
 ---
 
