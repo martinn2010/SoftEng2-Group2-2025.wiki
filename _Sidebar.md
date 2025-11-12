@@ -1,13 +1,10 @@
 ## 📘 Index
 
 🏠 | [Home Page](Home)  
-📊 | [History of the Project](🎗️-🗄️-THEORITICAL-WORK)  
-📝 | [Meeting Minutes](🗣️🗓️History-of-Meetings)  
-🔀 | [Branching Design](🎨-Branching-design)  
+🗣️🗓️ | [Meeting Minutes](🗣️🗓️History-of-Meetings)  
+🎨| [Branching Design](🎨-Branching-design)  
 🧩 | [Components History](📁-Documents)  
-🔙 | [Old Versions](📁-Documents)  
-📈 | [Software Quality](📁-Documents)  
-✔️ | [Autoevaluations & Personal Opinion](📁-Documents)
+
 
 ---
 
@@ -22,3 +19,9 @@
   - Iteration 3  
   - Iteration 4  
   - Iteration 5
+  - Iteration 6
+
+
+##-🗄️THEORITICAL-WORK
+
+📊 | [Exercice 1](🎗️-🗄️-THEORITICAL-WORK)  
