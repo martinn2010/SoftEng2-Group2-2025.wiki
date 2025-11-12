@@ -1,7 +1,7 @@
 ## 📘 Index
 
 🏠 | [Home Page](Home)  
-🗣️🗓️ | [Meeting Minutes](🗣️🗓️History-of-Meetings)  
+🗓️ | [Meeting Minutes](🗣️🗓️History-of-Meetings)  
 🎨| [Branching Design](🎨-Branching-design)  
 🧩 | [Components History](📁-Documents)  
 
@@ -15,6 +15,7 @@
 
 ✨ **Elaboration Phase**  
   - [Iteration 1](🔱-Elaboration-Phase)
+
   - Iteration 2  
   - Iteration 3  
   - Iteration 4  
@@ -22,6 +23,6 @@
   - Iteration 6
 
 
-##-🗄️THEORITICAL-WORK
+## 🗄️THEORITICAL-WORK
 
 📊 | [Exercice 1](🎗️-🗄️-THEORITICAL-WORK)  
