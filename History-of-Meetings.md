@@ -331,7 +331,7 @@ Testing work: 20 € per hour
 
 The total cost for each phase was calculated by multiplying the estimated hours by the hourly cost and the number of workers assigned to that phase. 
 
-[Cost Analysis]
+
 <img width="631" height="268" alt="image" src="https://github.com/user-attachments/assets/0960be7a-0136-4833-b963-6d307b1765f1" />
 
 
@@ -382,7 +382,7 @@ To begin the practical implementation work, we organized the team into pairs for
 
 **Next Meeting:** November 12, 2025 at 16:00  
 **Next Phase:** 
-- Review final theoretical work deliverables
+- Review theoretical work deliverable
 - Begin Elaboration Phase (Iteration 1)
 - Start practical implementation with assigned pairs
 - Focus on Priority 1 use cases to establish system architecture
