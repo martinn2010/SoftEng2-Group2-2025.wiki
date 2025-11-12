@@ -315,7 +315,11 @@ We established a development strategy where each iteration addresses one complet
 
 We conducted a comprehensive cost analysis considering different hourly rates for various employee types and calculating effort distribution across RADIT phases (Requirements, Analysis, Design, Implementation, Testing).
 
-![Cost Analysis](https://github.com/user-attachments/assets/8581c963-29bc-4822-a793-ce6e576467a1)
+<img width="1031" height="456" alt="image" src="https://github.com/user-attachments/assets/fd851133-3858-4778-8a42-1e4377eead61" />
+
+[Cost Analysis]
+<img width="631" height="268" alt="image" src="https://github.com/user-attachments/assets/0960be7a-0136-4833-b963-6d307b1765f1" />
+
 
 **Project Budget Summary:**
 - **Total Hours:** 1,318 hours
@@ -370,27 +374,4 @@ To begin the practical implementation work, we organized the team into pairs for
 - Focus on Priority 1 use cases to establish system architecture
 
 ---
-
-**Summary Statistics**
-
-**Total Meetings:** 5  
-**Total Meeting Hours:** 10 hours  
-**Project Timeline:** 33 weeks (estimated)  
-**Total Iterations:** 28 (including it0)  
-**Team Members:** 7  
-**Total Budget:** €60,870.00  
-**Total Development Hours:** 1,318 hours
-
-**Key Milestones Achieved:**
-- ✅ Requirements documentation complete
-- ✅ Use case diagrams created (main, client, server)
-- ✅ Effort estimation complete
-- ✅ Iteration mapping finalized
-- ✅ Budget analysis complete
-- ✅ Configuration Management established
-- ✅ Quality Management framework created
-- ✅ Team assignments for Elaboration phase
-
-**Current Status:** Theoretical work complete, ready to begin Elaboration Phase implementation
-
 
