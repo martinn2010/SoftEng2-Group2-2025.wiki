@@ -113,7 +113,7 @@ We then transitioned to analyzing the requirements document in detail, discussin
 - Establish priority levels for use cases
 
 **Review of Previous Commitments:**
-- ✅ Use Case Diagram completed: [View File](https://github.com/martinn2010/SoftEng2-Group2-2025/blob/Feature/UseCaseDiagrams%20(UCD)/ISO2_use_case_diagram_v1.1.0.vpp)
+- ✅ Use Case Diagram completed: [View File]
 - ✅ Updated Requirements Document: [View File](https://github.com/user-attachments/files/23401665/Requirements.2.docx)
 
 **Meeting Summary:**
@@ -182,8 +182,8 @@ We confirmed and documented our commitment to a **Client-Server architecture**, 
 This architectural decision reinforced our approach of creating dual use cases (client and server) for each functional requirement. We developed two separate, detailed use case diagrams:
 
 **Deliverables:**
-- **Client Use Case Diagram:** [Open Client Use Case Diagram (VPP)](https://github.com/martinn2010/SoftEng2-Group2-2025/blob/main/UseCaseDiagrams%20(UCD)/client_usacase_diagram.vpp)
-- **Server Use Case Diagram:** [Open Server Use Case Diagram (VPP)](https://github.com/martinn2010/SoftEng2-Group2-2025/blob/main/UseCaseDiagrams%20(UCD)/server_usecase_diagram.vpp)
+- **Client Use Case Diagram:** [Open Client Use Case Diagram (VPP)]
+- **Server Use Case Diagram:** [Open Server Use Case Diagram (VPP)]
 
 **3. Priority and Effort Estimation**
 
@@ -371,7 +371,7 @@ To begin the practical implementation work, we organized the team into pairs for
 
 ---
 
-## Summary Statistics
+**Summary Statistics**
 
 **Total Meetings:** 5  
 **Total Meeting Hours:** 10 hours  
@@ -392,3 +392,5 @@ To begin the practical implementation work, we organized the team into pairs for
 - ✅ Team assignments for Elaboration phase
 
 **Current Status:** Theoretical work complete, ready to begin Elaboration Phase implementation
+
+
