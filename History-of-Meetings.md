@@ -248,38 +248,7 @@ Recognizing we were behind schedule, the team committed to an intensive 3-hour i
 
 **1. Mapping to Iterations**
 
-We created a comprehensive mapping of use cases to iterations, establishing the development sequence for the entire project:
-
-| Iteration | Use Cases | Phase |
-|-----------|-----------|-------|
-| it0 | Inception | Inception |
-| it1 | CUC1, SUC1 | Elaboration |
-| it2 | CUC8, SUC8 | Elaboration |
-| it3 | CUC15, SUC15 | Elaboration |
-| it4 | CUC19, SUC19 | Elaboration |
-| it5 | CUC20, SUC20 | Elaboration |
-| it6 | CUC27, SUC27 | Elaboration |
-| it7 | CUC2, SUC2 | Construction |
-| it8 | CUC3, SUC3 | Construction |
-| it9 | CUC5, SUC5 | Construction |
-| it10 | CUC9, SUC9 | Construction |
-| it11 | CUC10, SUC10 | Construction |
-| it12 | CUC13, SUC14 | Construction |
-| it13 | CUC17, SUC17 | Construction |
-| it14 | CUC21, SUC21 | Construction |
-| it15 | CUC21, SUC21 | Construction |
-| it16 | CUC22, SUC22 | Construction |
-| it17 | CUC23, SUC23 | Construction |
-| it18 | CUC24, SUC24 | Construction |
-| it19 | CUC25, SUC25 | Construction |
-| it20 | CUC26, SUC26 | Construction |
-| it21 | CUC4, SUC4 | Construction |
-| it22 | CUC6, SUC6 | Construction |
-| it23 | CUC7, SUC7 | Construction |
-| it24 | CUC11, SUC11 | Construction |
-| it25 | CUC12, SUC12 | Construction |
-| it26 | CUC16, SUC16 | Construction |
-| it27 | CUC18, SUC18 | Construction |
+We created a comprehensive mapping of use cases to iterations, establishing the development sequence for the entire project.
 
 **2. Project Agenda & Phase Structure**
 
@@ -309,7 +278,6 @@ We organized the project following the Unified Process methodology:
 
 We established a development strategy where each iteration addresses one complete use case, including both server and client implementations. To maximize efficiency and ensure consistent communication protocols, the same developer handles both sides of each use case.
 
-![Development Strategy Diagram](https://github.com/user-attachments/assets/c5f7a433-81c1-4b1c-b305-110faa0ede3e)
 
 **Complete PUD Strategy:** [View File](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/javier_sobrino1_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B3032A006-440F-4FD0-8991-71460745BDC4%7D&file=IterationsExcel.xlsx)
 
@@ -334,15 +302,11 @@ Testing work: 20 € per hour
 The total cost for each phase was calculated by multiplying the estimated hours by the hourly cost and the number of workers assigned to that phase. 
 
 
-<img width="631" height="268" alt="image" src="https://github.com/user-attachments/assets/0960be7a-0136-4833-b963-6d307b1765f1" />
-
-
 **Project Budget Summary:**
 - **Total Hours:** 1,318 hours
 - **Total Budget:** €60,870.00
 - **Timeline:** 33 weeks (based on 40-hour work weeks for 1 worker)
 
-![Budget Summary](https://github.com/user-attachments/assets/b8a739be-fea5-423e-a4ed-d0ce69327b83)
 
 **Complete Documentation:** [View File](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/javier_sobrino1_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B3032A006-440F-4FD0-8991-71460745BDC4%7D&file=IterationsExcel.xlsx)
 
