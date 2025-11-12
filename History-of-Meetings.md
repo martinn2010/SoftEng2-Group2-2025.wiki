@@ -1,4 +1,4 @@
-# Project Meeting History - UCLM Library Management System
+**Project Meeting History - UCLM Library Management System**
 
 This document tracks all team meetings for the ISO24-ISO2-C01 project, documenting decisions, deliverables, and progress throughout the development lifecycle.
 
@@ -8,16 +8,16 @@ This document tracks all team meetings for the ISO24-ISO2-C01 project, documenti
 
 **Date:** October 21, 2025  
 **Time:** 19:00 - 19:30  
-**Location:** Online  
+**Location:** Online (Microsoft Teams) 
 
 **Attendees:**
-- Francisco Javier Yébenes Cazallas (Coordinator)
-- Mohamed Amin El Harradji Aoury (Secretary)
-- Martín García Nieto Rodríguez (Maven Expert)
-- Alejandro Ortega Moreno (GitHub Expert)
-- Javier Sobrino Ocaña (Maven Expert)
-- Inci Öcal (Maven Expert)
-- Ece Mina Örenler (GitHub Expert)
+- Francisco Javier Yébenes Cazallas 
+- Mohamed Amin El Harradji Aoury 
+- Martín García Nieto Rodríguez 
+- Alejandro Ortega Moreno 
+- Javier Sobrino Ocaña 
+- Inci Öcal 
+- Ece Mina Örenler 
 
 **Objectives:**
 - Review project statement and initial requirements
@@ -50,9 +50,17 @@ The discussion focused on organizing our workflow and distributing responsibilit
 
 **Date:** October 27, 2025  
 **Time:** 11:00 - 12:00  
-**Location:** Online
+**Location:** Online (Microsoft Teams)
 
-**Attendees:** All team members (same as Meeting 1)
+**Attendees:** 
+- Francisco Javier Yébenes Cazallas 
+- Mohamed Amin El Harradji Aoury 
+- Martín García Nieto Rodríguez 
+- Alejandro Ortega Moreno 
+- Javier Sobrino Ocaña 
+- Inci Öcal 
+- Ece Mina Örenler 
+
 
 **Objectives:**
 - Finalize requirements documentation
@@ -139,7 +147,16 @@ We implemented a priority-based approach using a 1-3 scale (1 = High, 2 = Medium
 **Time:** 17:00 - 19:30  
 **Location:** Online
 
-**Attendees:** All team members
+**Attendees:** 
+
+- Francisco Javier Yébenes Cazallas 
+- Mohamed Amin El Harradji Aoury 
+- Martín García Nieto Rodríguez 
+- Alejandro Ortega Moreno 
+- Javier Sobrino Ocaña 
+- Inci Öcal 
+- Ece Mina Örenler 
+
 
 **Objectives:**
 - Formalize client-server architecture
@@ -206,7 +223,16 @@ The entire team participated in a collaborative review of all functional require
 **Time:** 17:00 - 20:00 (3-hour intensive session)  
 **Location:** In-Person Meeting
 
-**Attendees:** All team members
+**Attendees:** 
+
+- Francisco Javier Yébenes Cazallas 
+- Mohamed Amin El Harradji Aoury 
+- Martín García Nieto Rodríguez 
+- Alejandro Ortega Moreno 
+- Javier Sobrino Ocaña 
+- Inci Öcal 
+- Ece Mina Örenler 
+
 
 **Objectives:**
 - Complete all remaining theoretical work components
@@ -218,7 +244,7 @@ The entire team participated in a collaborative review of all functional require
 
 Recognizing we were behind schedule, the team committed to an intensive 3-hour in-person session to complete all theoretical work deliverables. This extended meeting proved highly productive, allowing us to finalize multiple critical project components through focused collaboration.
 
-### 1. Mapping to Iterations
+**1. Mapping to Iterations**
 
 We created a comprehensive mapping of use cases to iterations, establishing the development sequence for the entire project:
 
@@ -253,7 +279,7 @@ We created a comprehensive mapping of use cases to iterations, establishing the 
 | it26 | CUC16, SUC16 | Construction |
 | it27 | CUC18, SUC18 | Construction |
 
-### 2. Project Agenda & Phase Structure
+**2. Project Agenda & Phase Structure**
 
 We organized the project following the Unified Process methodology:
 
@@ -277,7 +303,7 @@ We organized the project following the Unified Process methodology:
 - **Objective:** Final testing, deployment, and user acceptance
 - **Focus:** System refinement and production readiness
 
-### 3. PUD (Project Unified Development) Strategy
+**3. PUD (Project Unified Development) Strategy**
 
 We established a development strategy where each iteration addresses one complete use case, including both server and client implementations. To maximize efficiency and ensure consistent communication protocols, the same developer handles both sides of each use case.
 
@@ -285,7 +311,7 @@ We established a development strategy where each iteration addresses one complet
 
 **Complete PUD Strategy:** [View File](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/javier_sobrino1_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B3032A006-440F-4FD0-8991-71460745BDC4%7D&file=IterationsExcel.xlsx)
 
-### 4. Cost Analysis & Budget
+**4. Cost Analysis & Budget**
 
 We conducted a comprehensive cost analysis considering different hourly rates for various employee types and calculating effort distribution across RADIT phases (Requirements, Analysis, Design, Implementation, Testing).
 
@@ -300,7 +326,7 @@ We conducted a comprehensive cost analysis considering different hourly rates fo
 
 **Complete Documentation:** [View File](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/javier_sobrino1_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B3032A006-440F-4FD0-8991-71460745BDC4%7D&file=IterationsExcel.xlsx)
 
-### 5. Configuration Management
+**5. Configuration Management**
 
 Completed comprehensive configuration management documentation covering:
 - Version control procedures
@@ -310,7 +336,7 @@ Completed comprehensive configuration management documentation covering:
 
 **Document:** [View Configuration Management](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/mohamedamin_elharradji_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B48C4ABB7-0CDD-4980-8756-8D31A8C1E73E%7D&file=ConfigurationManagment.docx)
 
-### 6. Quality Management
+**6. Quality Management**
 
 Developed quality management framework including:
 - Quality assurance processes
@@ -320,11 +346,11 @@ Developed quality management framework including:
 
 **Document:** [View Quality Management](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/mohamedamin_elharradji_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7BC39175CE-0DFA-403E-B4EA-C691D11AC04B%7D&file=Document%208.docx)
 
-### 7. Development Team Assignments (Elaboration Phase)
+**7. Development Team Assignments (Elaboration Phase)**
 
 To begin the practical implementation work, we organized the team into pairs for the first three iterations:
 
-- **Iteration 1:** Mohamed Amin & Martín
+- **Iteration 1:** Amin & Martín
 - **Iteration 2:** Javier & Alejandro  
 - **Iteration 3:** Francisco, Ece & Inci
 
