@@ -268,4 +268,4 @@ For Configuration Management click here to see the file
 
 For Quality Management click here to see the file :
 
-[__View File__](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/mohamedamin_elharradji_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7BC39175CE-0DFA-403E-B4EA-C691D11AC04B%7D&file=Document%208.docx&action=editNew&mobileredirect=true&wdOrigin=WAC.WORD.HOME-BUTTON%2CAPPHOME-WEB.BANNER.NEWBLANK&wdPreviousSession=916bca29-779e-4019-bc84-acd6e85a9fbd&wdPreviousSessionSrc=AppHomeWeb&refreshcount=3)
+[__View File__](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/mohamedamin_elharradji_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B8510C447-3974-4BC3-BE41-A2CBCB7FD7C4%7D&file=Quality%20Management.docx&action=default&mobileredirect=true&DefaultItemOpen=1&wdOrigin=APPHOME-WEB.DIRECT%2CAPPHOME-WEB.FILEBROWSER.RECENT&wdPreviousSession=a355b83e-6325-4edc-88e0-20aceca6cfac&wdPreviousSessionSrc=AppHomeWeb&refreshcount=3)
