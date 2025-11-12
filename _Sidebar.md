@@ -15,7 +15,6 @@
 
 ✏️ **Elaboration Phase**  
 - [Iteration 1](🔱-Elaboration-Phase) 
- 
 - [Iteration 2](🔱-Elaboration-Phase) 
 - Iteration 3  
 - Iteration 4  
