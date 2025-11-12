@@ -245,7 +245,7 @@ Those tables can be seen on Excel:
 
 ### Construction Phase
 
-**Then, in Construction phase, all the rest of use cases can be found. This will be the longest phase including 21 iterations (it7- it27)**
+**Then, in Construction phase, all the rest of use cases can be found. This will be the longest phase including 8 iterations (it7- it14)**
 
 | It7 | It8 | It9 | It10 | It11 | It12 | It13 | It14 |
 |-----|-----|-----|------|------|------|------|------|
