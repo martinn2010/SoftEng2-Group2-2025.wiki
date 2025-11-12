@@ -121,6 +121,18 @@ NFR-06: The system shall deliver fast performance, with search results and pages
 NFR-07: The system shall provide clear notifications for loans, reservations, and resource availability. 
 
 
+
+## Summary
+
+### Client Use Case Diagram
+
+![client_usecase_diagram](https://github.com/user-attachments/assets/4fc71fb8-5624-48fb-a5ad-b2d2e8f340fa)
+
+### Server Use Case Diagram
+
+<img width="892" height="877" alt="Server Use Case Diagram" src="https://github.com/user-attachments/assets/6d4d53a1-9c37-4351-810a-cd974c2307ac" />
+
+---
 # Mapping functional requirements into use cases
 
 Each functional requirement has a corresponding use case. Since the system includes both a client application and a server application, each use case is implemented on both sides.
@@ -197,18 +209,6 @@ Those tables can be seen on Excel:
 <img width="1444" height="222" alt="image" src="https://github.com/user-attachments/assets/4ac37b14-54cf-4348-9922-4357174b5fed" />
 
 **Complete estimation tables:** [__View File__](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/javier_sobrino1_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B3032A006-440F-4FD0-8991-71460745BDC4%7D&file=IterationsExcel.xlsx&fromShare=true&action=default&mobileredirect=true&refreshcount=3)
-## Summary
-
-### Client Use Case Diagram
-
-![client_usecase_diagram](https://github.com/user-attachments/assets/4fc71fb8-5624-48fb-a5ad-b2d2e8f340fa)
-
-### Server Use Case Diagram
-
-<img width="892" height="877" alt="Server Use Case Diagram" src="https://github.com/user-attachments/assets/6d4d53a1-9c37-4351-810a-cd974c2307ac" />
-
----
-
 ## Mapping to Iterations
 
 | Iteration | Use Case |
