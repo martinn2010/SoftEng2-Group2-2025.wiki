@@ -315,7 +315,21 @@ We established a development strategy where each iteration addresses one complet
 
 We conducted a comprehensive cost analysis considering different hourly rates for various employee types and calculating effort distribution across RADIT phases (Requirements, Analysis, Design, Implementation, Testing).
 
-<img width="1031" height="456" alt="image" src="https://github.com/user-attachments/assets/fd851133-3858-4778-8a42-1e4377eead61" />
+Cost of Labor:
+
+Each phase has an associated hourly cost depending on the complexity and specialization required: 
+
+Requirements work: 100 € per hour 
+
+Analysis work: 60 € per hour 
+
+Design work: 50 € per hour 
+
+Implementation work: 25 € per hour 
+
+Testing work: 20 € per hour 
+
+The total cost for each phase was calculated by multiplying the estimated hours by the hourly cost and the number of workers assigned to that phase. 
 
 [Cost Analysis]
 <img width="631" height="268" alt="image" src="https://github.com/user-attachments/assets/0960be7a-0136-4833-b963-6d307b1765f1" />
