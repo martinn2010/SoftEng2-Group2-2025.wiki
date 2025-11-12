@@ -133,10 +133,29 @@ You can view the complete mapping tables at: [THEORITICAL-WORK → Exercice 1](h
 **Visual Reference**
 
 Effort estimation for the Client application:  
-![WhatsApp Image 2025-11-06 at 21 25 22_dfc17b94](https://github.com/user-attachments/assets/d3978ccd-f663-41fa-b175-563071bcf2ad)  
+<img width="1042" height="534" alt="image" src="https://github.com/user-attachments/assets/7fd3b997-76c3-4526-a8ad-bfbecd80dccd" />
+
 
 Effort estimation for the Server application:   
-![WhatsApp Image 2025-11-06 at 21 32 38_471ddb9e](https://github.com/user-attachments/assets/14e225f3-0898-40f7-88de-d4f19664f304)
+<img width="1019" height="533" alt="image" src="https://github.com/user-attachments/assets/9547d81c-f5eb-40c6-a614-734e907ca2d6" />
 
 ---
+# * Meeting 5(in person)
+
+**Title:**  
+Finishing theoritical work and planning the next iterations 
+
+**Schedule:**  
+12/11/2025  
+Start time: 17:00  
+End time: 20:00
+
+**Attendees:**  
+- Francisco Javier Yébenes Cazallas  
+- Mohamed Amin El Harradji Aoury  
+- Martín García Nieto Rodríguez  
+- Alejandro Ortega Moreno  
+- Javier Sobrino Ocaña  
+- Inci Öcal  
+- Ece Mina Örenler  
 
