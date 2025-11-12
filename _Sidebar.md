@@ -16,11 +16,11 @@
 ✨ **Elaboration Phase**  
   - [Iteration 1](🔱-Elaboration-Phase)
 
-  - Iteration 2  
-  - Iteration 3  
-  - Iteration 4  
-  - Iteration 5
-  - Iteration 6
+  - Iteration 2  (🔱-Elaboration-Phase)
+  - Iteration 3  (🔱-Elaboration-Phase)
+  - Iteration 4  (🔱-Elaboration-Phase)
+  - Iteration 5 (🔱-Elaboration-Phase)
+  - Iteration 6 (🔱-Elaboration-Phase)
 
 
 ## 🗄️THEORITICAL-WORK
