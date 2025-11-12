@@ -260,4 +260,4 @@ Taking into account a week has 40 workable hours, number of weeks can also be co
 ###  Configuration Management 
 [__View File__]
 ### Quality Management 
-[__View File__]
+[__View File__] https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/mohamedamin_elharradji_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7BC39175CE-0DFA-403E-B4EA-C691D11AC04B%7D&file=Document%208.docx&action=editNew&mobileredirect=true&wdOrigin=WAC.WORD.HOME-BUTTON%2CAPPHOME-WEB.BANNER.NEWBLANK&wdPreviousSession=916bca29-779e-4019-bc84-acd6e85a9fbd&wdPreviousSessionSrc=AppHomeWeb&refreshcount=3
