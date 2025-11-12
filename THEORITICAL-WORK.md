@@ -259,8 +259,8 @@ Taking into account a week has 40 workable hours, number of weeks can also be co
 //////////////
 ###  Configuration Management 
 [__View File__]
+
 ### Quality Management 
-## Quality Management
 
 For Quality Management click here to see the file :
 
