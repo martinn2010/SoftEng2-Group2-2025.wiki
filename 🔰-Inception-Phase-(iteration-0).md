@@ -227,19 +227,6 @@ Those tables can be seen on Excel:
 | it12 | CUC13, SUC14 |
 | it13 | CUC17, SUC17 |
 | it14 | CUC21, SUC21 |
-| it15 | CUC21, SUC21 |
-| it16 | CUC22, SUC22 |
-| it17 | CUC23, SUC23 |
-| it18 | CUC24, SUC24 |
-| it19 | CUC25, SUC25 |
-| it20 | CUC26, SUC26 |
-| it21 | CUC4, SUC4 |
-| it22 | CUC6, SUC6 |
-| it23 | CUC7, SUC7 |
-| it24 | CUC11, SUC11 |
-| it25 | CUC12, SUC12 |
-| it26 | CUC16, SUC16 |
-| it27 | CUC18, SUC18 |
 
 ---
 
@@ -265,15 +252,7 @@ Those tables can be seen on Excel:
 | CUC2 | CUC3 | CUC5 | CUC9 | CUC10 | CUC13 | CUC14 | CUC17 |
 | SUC2 | SUC3 | SUC5 | SUC9 | SUC10 | SUC13 | SUC14 | SUC17 |
 
-| It15 | It16 | It17 | It18 | It19 | It20 | It21 |
-|------|------|------|------|------|------|------|
-| CUC21 | CUC22 | CUC23 | CUC24 | CUC25 | CUC26 | CUC4 |
-| SUC21 | SUC22 | SUC23 | SUC24 | SUC25 | SUC26 | SUC4 |
 
-| It22 | It23 | It24 | It25 | It26 | It27 |
-|------|------|------|------|------|------|
-| CUC6 | CUC7 | CUC11 | CUC12 | CUC16 | CUC18 |
-| SUC6 | SUC7 | SUC11 | SUC12 | SUC16 | SUC18 |
 
 ### Transition Phase
 
@@ -307,4 +286,5 @@ Taking into account a week has 40 workable hours, number of weeks can also be co
 <img width="486" height="194" alt="Budget Summary" src="https://github.com/user-attachments/assets/b8a739be-fea5-423e-a4ed-d0ce69327b83" />
 
 **Complete project documentation (PUD strategy, price table, effort estimation and schedule):** [__View File__](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/javier_sobrino1_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B3032A006-440F-4FD0-8991-71460745BDC4%7D&file=IterationsExcel.xlsx&fromShare=true&action=default&mobileredirect=true&refreshcount=3)
- 
+
+ ### Project Calendar
