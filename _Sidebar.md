@@ -14,7 +14,7 @@
 - [Iteration 0](🔰-Inception-Phase-(iteration-0))
 
 ✏️ **Elaboration Phase**  
-- [Iteration 1](🔱-Elaboration-Phase) 
+- [Iteration 1](Iteration-1)
 - [Iteration 2](🔱-Elaboration-Phase) 
 - Iteration 3  
 - Iteration 4  
