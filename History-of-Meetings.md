@@ -4,7 +4,7 @@ This document tracks all team meetings for the ISO24-ISO2-C01 project, documenti
 
 ---
 
-> ## Meeting 1: Project Kickoff & Requirements Review
+## Meeting 1: Project Kickoff & Requirements Review
 ***
 
 
