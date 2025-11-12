@@ -11,16 +11,15 @@
 ## 🔁 Iterations
 
 🚀 **Inception Phase**  
-  - [Iteration 0](🔰-Inception-Phase-(iteration-0))
+- [Iteration 0](🔰-Inception-Phase-(iteration-0))
 
 ✨ **Elaboration Phase**  
-  - [Iteration 1](🔱-Elaboration-Phase)
-
-  - Iteration 2 
-  - Iteration 3  
-  - Iteration 4  
-  - Iteration 5 
-  - Iteration 6 
+- [Iteration 1](🔱-Elaboration-Phase)  
+- Iteration 2  
+- Iteration 3  
+- Iteration 4  
+- Iteration 5  
+- Iteration 6
 
 ## 🗄️THEORITICAL-WORK
 
