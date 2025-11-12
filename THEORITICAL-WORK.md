@@ -258,7 +258,11 @@ Taking into account a week has 40 workable hours, number of weeks can also be co
 ### Project calendar
 //////////////
 ###  Configuration Management 
-[__View File__]
+
+For Configuration Management click here to see the file 
+
+
+[__View File__](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/mohamedamin_elharradji_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B48C4ABB7-0CDD-4980-8756-8D31A8C1E73E%7D&file=ConfigurationManagment.docx&action=default&mobileredirect=true&wdOrigin=APPHOME-WEB.DIRECT%2CAPPHOME-WEB.BANNER.UPLOAD&wdPreviousSession=f6208450-b532-49d9-a746-304b1d0d4860&wdPreviousSessionSrc=AppHomeWeb&refreshcount=3)
 
 ### Quality Management 
 
