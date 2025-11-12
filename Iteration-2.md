@@ -1,5 +1,3 @@
-# Iteration 2
-
 ## Overview
 The Functional Requirement 2 (FR2) has been mapped to Use Case 2.  
 Both Server and Client Applications will use this Use Case.  
