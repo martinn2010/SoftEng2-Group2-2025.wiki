@@ -290,3 +290,4 @@ Taking into account a week has 40 workable hours, number of weeks can also be co
 **Complete project documentation (PUD strategy, price table, effort estimation and schedule):** [__View File__](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/javier_sobrino1_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B3032A006-440F-4FD0-8991-71460745BDC4%7D&file=IterationsExcel.xlsx&fromShare=true&action=default&mobileredirect=true&refreshcount=3)
 
  ### Project Calendar
+<img width="1864" height="474" alt="image" src="https://github.com/user-attachments/assets/4a3acb8e-3d48-42c2-ad16-9826b84b2624" />
