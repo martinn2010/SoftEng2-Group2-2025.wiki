@@ -12,3 +12,14 @@ This phase includes the development of the following tasks on our .vpp:
 
 ## Analysis
 ## Design
+The student selects a course.
+
+The system shows the bibliographic resources associated with the selected course.
+
+The student enters search criteria (keywords, author, title, topic, etc.).
+
+The system retrieves and displays the bibliographic materials that match the search criteria.
+
+The student browses the results and selects a resource to view more details.
+
+The system displays detailed information about the selected bibliographic material.
