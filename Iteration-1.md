@@ -1,6 +1,6 @@
 
 
-**WORK DONE BY :** **Martín AND Amin** 💪 
+**WORK DONE BY :** **Martin AND Amin** 💪 
 
 ---
 
