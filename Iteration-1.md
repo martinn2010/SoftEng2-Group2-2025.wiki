@@ -146,6 +146,12 @@ The system must ensure accurate and relevant search results are retrieved from b
 <img width="931" height="387" alt="image" src="https://github.com/user-attachments/assets/6888a129-9e10-47d0-9ae0-02f88143c765" />
 
 
+### Client Sequence Diagram:
+
+<img width="908" height="331" alt="image" src="https://github.com/user-attachments/assets/00bd5289-b8cf-49c1-b154-d8eaa8773513" />
+
+### Server Sequence Diagram:
+
 
 ## 💻 Implementation
 
