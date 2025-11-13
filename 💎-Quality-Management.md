@@ -130,4 +130,6 @@ software product aligned with user needs and institutional standards.
 
 | You can download the original document in PDF format at the following link: |
 |----------------------------------------------------------------------------|
-| [![PDF](https://img.icons8.com/color/150/000000/pdf.png)](https://github.com/martinn2010/SoftEng2-Group2-2025/blob/main/docs/Quality%20Management%20.pdf) | [View Quality Management](https://github.com/martinn2010/SoftEng2-Group2-2025/blob/main/docs/Quality%20Management%20.pdf) |
+| [![PDF](https://img.icons8.com/color/150/000000/pdf.png)](https://github.com/martinn2010/SoftEng2-Group2-2025/blob/main/docs/Quality%20Management%20.pdf) | [**View Quality Management**](https://github.com/martinn2010/SoftEng2-Group2-2025/blob/main/docs/Quality%20Management%20.pdf) |
+|---|---|
+
