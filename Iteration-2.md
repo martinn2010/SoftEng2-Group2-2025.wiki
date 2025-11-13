@@ -14,7 +14,7 @@ This phase includes the development of the following tasks on our .vpp:
 
 * Basic Workflow (Client)
 
-<img width="1673" height="226" alt="image" src="https://github.com/user-attachments/assets/8e9463ff-6bbb-42cb-9bfe-df8800aec2f0" />
+<img width="1800" height="226" alt="image" src="https://github.com/user-attachments/assets/8e9463ff-6bbb-42cb-9bfe-df8800aec2f0" />
 
 
 ## Analysis
