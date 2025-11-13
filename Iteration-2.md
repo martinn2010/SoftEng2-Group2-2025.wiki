@@ -3,7 +3,7 @@ In the iteration 2 we will develop the mapped Use Case to this iteration. This U
 
 This Use Case will be used in both our Client Application (Desktop Application) and our Server Application. As this iteration is part of Elaboration Phase, this Use Case is one of the most critical ones.
 ## Requirements
-<img width="1400" height="654" alt="image" src="https://github.com/user-attachments/assets/7cdf2072-e005-4397-8811-40becba4609b" />
+<img width="1400" height="800" alt="image" src="https://github.com/user-attachments/assets/7cdf2072-e005-4397-8811-40becba4609b" />
 
 ## Analysis
 ## Design
