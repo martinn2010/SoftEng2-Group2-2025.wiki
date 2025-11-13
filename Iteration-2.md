@@ -5,3 +5,4 @@ This Use Case will be used in both our Client Application (Desktop Application) 
 ## Requirements
 ## Analysis
 ## Design
+<img width="1840" height="654" alt="image" src="https://github.com/user-attachments/assets/6e80bbd5-9ac8-4878-af05-f9e0dfe49eed" />
