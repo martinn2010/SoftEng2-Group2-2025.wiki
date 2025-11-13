@@ -4,8 +4,8 @@
 
 | Requirements | PUD Strategy, Price Table, Effort Estimation and Schedule |
 |:---:|:---:|
-| [![Word](https://img.icons8.com/color/150/000000/microsoft-word-2019--v2.png)](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/mohamedamin_elharradji_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B2800FA43-6487-4885-8F75-88E13CBA5D71%7D&file=Requirements%20(3).docx) | [![Excel](https://img.icons8.com/color/150/000000/microsoft-excel-2019--v1.png)](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/javier_sobrino1_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B3032A006-440F-4FD0-8991-71460745BDC4%7D&file=IterationsExcel.xlsx) |
-| [View Requirements](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/mohamedamin_elharradji_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B2800FA43-6487-4885-8F75-88E13CBA5D71%7D&file=Requirements%20(3).docx) | [View PUD Strategy & Schedule](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/javier_sobrino1_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B3032A006-440F-4FD0-8991-71460745BDC4%7D&file=IterationsExcel.xlsx) |
+| [![PDF](https://img.icons8.com/color/150/000000/pdf.png)](https://github.com/martinn2010/SoftEng2-Group2-2025/blob/main/docs/Configuration%20Managment.pdf) | [![PDF](https://img.icons8.com/color/150/000000/pdf.png)](https://github.com/martinn2010/SoftEng2-Group2-2025/blob/main/docs/Quality%20Management%20.pdf) |
+| [View Configuration Management](https://github.com/martinn2010/SoftEng2-Group2-2025/blob/main/docs/Configuration%20Managment.pdf) | [View Quality Management](https://github.com/martinn2010/SoftEng2-Group2-2025/blob/main/docs/Quality%20Management%20.pdf) |
 
 ---
 
@@ -13,6 +13,5 @@
 
 | Configuration Management | Quality Management |
 |:---:|:---:|
-| [Configuration Management](../blob/main/docs/Configuration%20Management.pdf)
-
-[Quality Management](../blob/main/docs/Quality%20Management.pdf) |
+| [![File](https://img.icons8.com/fluency/150/000000/ms-excel.png)](https://github.com/martinn2010/SoftEng2-Group2-2025/blob/main/docs/IterationsExcel.xlsx) | [![PDF](https://img.icons8.com/color/150/000000/pdf.png)](https://github.com/martinn2010/SoftEng2-Group2-2025/blob/main/docs/THEORITICAL%20WORK%20(A1-2).pdf) |
+| [View Iterations Excel](https://github.com/martinn2010/SoftEng2-Group2-2025/blob/main/docs/IterationsExcel.xlsx) | [View Theoretical Work (A1-2)](https://github.com/martinn2010/SoftEng2-Group2-2025/blob/main/docs/THEORITICAL%20WORK%20(A1-2).pdf) |
