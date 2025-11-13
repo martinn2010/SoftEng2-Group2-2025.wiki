@@ -21,4 +21,14 @@ This phase includes the development of the following tasks on our .vpp:
 <img width="1053" height="379" alt="image" src="https://github.com/user-attachments/assets/a08f1bcc-aafc-419c-a5ce-525f8faceed7" />
 
 ## Analysis
+This phase includes the development of the following tasks on our .vpp:
+
+* Static View's Class Diagram (Client):
+
+* Dynamic View's Class Diagram (Client):
+
+* Static View's Class Diagram (Server):
+
+* Dynamic View's Class Diagram (Server):
+
 ## Design
