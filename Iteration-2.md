@@ -45,8 +45,8 @@ This phase includes the development of the following tasks on our .vpp:
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Alejandro Ortega Moreno | 13/11/2025 | 17:30 | 19:30 | 2h | Requirements |
-| Javier Sobrino Ocaña | 13/11/2025 | 17:30 | 19:30 | 2h | Requirements |
+| Alejandro Ortega Moreno | 13/11/2025 | 17:30 | 19:30 | 2h | Analysis |
+| Javier Sobrino Ocaña | 13/11/2025 | 17:30 | 19:30 | 2h | Analysis |
 
 This phase includes the development of the following tasks on our .vpp:
 
@@ -67,8 +67,8 @@ This phase includes the development of the following tasks on our .vpp:
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Alejandro Ortega Moreno | 13/11/2025 | 17:30 | 19:30 | 2h | Requirements |
-| Javier Sobrino Ocaña | 13/11/2025 | 17:30 | 19:30 | 2h | Requirements |
+| Alejandro Ortega Moreno | 13/11/2025 | 17:30 | 19:30 | 2h | Design |
+| Javier Sobrino Ocaña | 13/11/2025 | 17:30 | 19:30 | 2h | Design |
 
 This phase includes the development of the following tasks on our .vpp:
 * Static View's Design Class Diagram (Client):
