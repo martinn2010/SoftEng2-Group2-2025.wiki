@@ -9,17 +9,13 @@ This phase includes the development of the following tasks on our .vpp:
 
 * Use Case Diagram (Client):
 <img width="673" height="427" alt="image" src="https://github.com/user-attachments/assets/3837e5b4-d825-4081-b351-ec9e474c404f" />
+* Use Case Diagram (server):
+
+
+* Basic Workflow (Client)
+
+<img width="1673" height="226" alt="image" src="https://github.com/user-attachments/assets/8e9463ff-6bbb-42cb-9bfe-df8800aec2f0" />
+
 
 ## Analysis
 ## Design
-The student selects a course.
-
-The system shows the bibliographic resources associated with the selected course.
-
-The student enters search criteria (keywords, author, title, topic, etc.).
-
-The system retrieves and displays the bibliographic materials that match the search criteria.
-
-The student browses the results and selects a resource to view more details.
-
-The system displays detailed information about the selected bibliographic material.
