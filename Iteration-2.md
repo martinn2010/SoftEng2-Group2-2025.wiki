@@ -30,7 +30,9 @@ This phase includes the development of the following tasks on our .vpp:
 * Dynamic View's Class Diagram (Client):
 
 * Static View's Class Diagram (Server):
+<img width="1108" height="668" alt="image" src="https://github.com/user-attachments/assets/1b84aa7f-97da-41de-84fd-e40504bd6964" />
 
 * Dynamic View's Class Diagram (Server):
+<img width="1108" height="668" alt="image" src="https://github.com/user-attachments/assets/734d1523-9b17-46e6-8da7-16dcd23d0ad8" />
 
 ## Design
