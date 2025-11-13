@@ -24,6 +24,8 @@ This phase includes the development of the following tasks on our .vpp:
 This phase includes the development of the following tasks on our .vpp:
 
 * Static View's Class Diagram (Client):
+ 
+<img width="845" height="387" alt="image" src="https://github.com/user-attachments/assets/b17fe78b-4ed6-40b2-9b6f-6513b4d8c0c7" />
 
 * Dynamic View's Class Diagram (Client):
 
