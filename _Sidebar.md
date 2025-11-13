@@ -6,7 +6,7 @@
 
 🧩 | [Components History](📁-Documents)
 
-⚙️ | [Configuration Managment](⚙️ Configuration Managment) 
+⚙️ | [Configuration Managment] 
 
 
 ---
