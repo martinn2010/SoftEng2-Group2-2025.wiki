@@ -261,15 +261,12 @@ Taking into account a week has 40 workable hours, number of weeks can also be co
 ![WhatsApp Image 2025-11-13 at 17 51 16_d0ee1343](https://github.com/user-attachments/assets/fde830b6-e70c-4ac6-8479-03c186418492)
 
 
-###  Configuration Management 
+### Configuration Management 
+For Configuration Management click here to see the file:
 
-For Configuration Management click here to see the file 
-
-
-[__View File__][(https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/fcojavier_yebenes1_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7BE0E29CFB-D952-47B9-B3DE-AA11117A438C%7D&file=ConfigurationManagment.docx&action=default&mobileredirect=true&DefaultItemOpen=1&wdOrigin=APPHOME-WEB.DIRECT%2CAPPHOME-WEB.FILEBROWSER.RECENT&wdPreviousSession=dd351271-df01-40b2-b224-1eb88d739510&wdPreviousSessionSrc=AppHomeWeb&refreshcount=3)
+[__View File__](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/fcojavier_yebenes1_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7BE0E29CFB-D952-47B9-B3DE-AA11117A438C%7D&file=ConfigurationManagment.docx&action=default&mobileredirect=true&DefaultItemOpen=1&wdOrigin=APPHOME-WEB.DIRECT%2CAPPHOME-WEB.FILEBROWSER.RECENT&wdPreviousSession=dd351271-df01-40b2-b224-1eb88d739510&wdPreviousSessionSrc=AppHomeWeb&refreshcount=3)
 
 ### Quality Management 
+For Quality Management click here to see the file:
 
-For Quality Management click here to see the file :
-
-[__View File__][(https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/mohamedamin_elharradji_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B8510C447-3974-4BC3-BE41-A2CBCB7FD7C4%7D&file=Quality%20Management.docx&action=default&mobileredirect=true&DefaultItemOpen=1&wdOrigin=APPHOME-WEB.DIRECT%2CAPPHOME-WEB.FILEBROWSER.RECENT&wdPreviousSession=a355b83e-6325-4edc-88e0-20aceca6cfac&wdPreviousSessionSrc=AppHomeWeb&refreshcount=3)](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/mohamedamin_elharradji_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B8510C447-3974-4BC3-BE41-A2CBCB7FD7C4%7D&file=Quality%20Management.docx&action=default&mobileredirect=true&DefaultItemOpen=1&wdOrigin=APPHOME-WEB.DIRECT%2CAPPHOME-WEB.FILEBROWSER.RECENT&wdPreviousSession=dd351271-df01-40b2-b224-1eb88d739510&wdPreviousSessionSrc=AppHomeWeb&refreshcount=3)
+[__View File__](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/mohamedamin_elharradji_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B8510C447-3974-4BC3-BE41-A2CBCB7FD7C4%7D&file=Quality%20Management.docx&action=default&mobileredirect=true&DefaultItemOpen=1&wdOrigin=APPHOME-WEB.DIRECT%2CAPPHOME-WEB.FILEBROWSER.RECENT&wdPreviousSession=dd351271-df01-40b2-b224-1eb88d739510&wdPreviousSessionSrc=AppHomeWeb&refreshcount=3)
