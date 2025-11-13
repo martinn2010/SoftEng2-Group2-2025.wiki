@@ -221,7 +221,7 @@ The entire team participated in a collaborative review of all functional require
 
 ## Meeting 5: Theoretical Work Completion & Iteration Planning (In-Person)
 
-**Date:** November 12, 2025  
+**Date:** November 11, 2025  
 **Time:** 17:00 - 20:00 (3-hour intensive session)  
 **Location:** In-Person Meeting
 
@@ -334,9 +334,9 @@ Developed quality management framework including:
 
 To begin the practical implementation work, we organized the team into pairs for the first three iterations:
 
-- **Iteration 1:** Amin & Martín
-- **Iteration 2:** Javier & Alejandro  
-- **Iteration 3:** Francisco, Ece & Inci
+- **Iteration 1:** **Amin & Martín**
+- **Iteration 2:** **Javier & Alejandro**  
+- **Iteration 3:** **Francisco, Ece & Inci**
 
 **Key Decisions:**
 - All theoretical work components completed
@@ -346,7 +346,7 @@ To begin the practical implementation work, we organized the team into pairs for
 - Team pairs assigned for Elaboration phase
 - Same developer handles client + server for each use case to ensure protocol consistency
 
-**Next Meeting:** November 12, 2025 at 16:00  
+**Next Meeting:** November 13, 2025 at 16:00  
 **Next Phase:** 
 - Review theoretical work deliverable
 - Begin Elaboration Phase (Iteration 1)
