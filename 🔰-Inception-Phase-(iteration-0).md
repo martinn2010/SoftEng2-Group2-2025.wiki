@@ -211,6 +211,8 @@ Those tables can be seen on Excel:
 **Complete estimation tables:** [__View File__](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/javier_sobrino1_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B3032A006-440F-4FD0-8991-71460745BDC4%7D&file=IterationsExcel.xlsx&fromShare=true&action=default&mobileredirect=true&refreshcount=3)
 ## Mapping to Iterations
 
+We are mapping both Client System Use Case (CUC#) and Server System Use Case (SUC#) of the FR# into one iteration
+
 | Iteration | Use Case |
 |-----------|----------|
 | it1 | CUC1, SUC1 |
