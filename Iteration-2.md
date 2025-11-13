@@ -8,6 +8,7 @@ This phase includes the development of the following tasks on our .vpp:
 <img width="1400" height="400" alt="image" src="https://github.com/user-attachments/assets/7cdf2072-e005-4397-8811-40becba4609b" />
 
 * Use Case Diagram (Client):
+<img width="673" height="427" alt="image" src="https://github.com/user-attachments/assets/3837e5b4-d825-4081-b351-ec9e474c404f" />
 
 ## Analysis
 ## Design
