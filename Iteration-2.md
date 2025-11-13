@@ -16,6 +16,12 @@ In the iteration 2 we will develop the mapped Use Case to this iteration. This U
 
 This Use Case will be used in both our Client Application (Desktop Application) and our Server Application. As this iteration is part of Elaboration Phase, this Use Case is one of the most critical ones.
 ## Requirements
+### Work Log
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| Alejandro Ortega Moreno | 13/11/2025 | 17:30 | 19:30 | 2h | Requirements |
+| Javier Sobrino Ocaña | 13/11/2025 | 17:30 | 19:30 | 2h | Requirements |
 This phase includes the development of the following tasks on our .vpp:
 * Textual Analysis of Use Case (U8). The same for the Server Application:
 <img width="1400" height="400" alt="image" src="https://github.com/user-attachments/assets/7cdf2072-e005-4397-8811-40becba4609b" />
