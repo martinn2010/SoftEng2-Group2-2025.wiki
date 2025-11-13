@@ -1,3 +1,5 @@
+WORK DONE BY : Javier AND Alex 💪
+
 ## Summary of Iteration 2
 In the iteration 2 we will develop the mapped Use Case to this iteration. This Use case is UC8: Search and browse bibliographic materials relevant to each enrolled course. This is done by the student.
 
