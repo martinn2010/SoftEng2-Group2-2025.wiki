@@ -157,6 +157,7 @@ Those tables can be seen on Excel:
 ---
 
 ## Mapping to Iterations
+We are mapping both Client System Use Case (CUC#) and Server System Use Case (SUC#) of the FR# into one iteration
 
 | Iteration | Use Case |
 |-----------|----------|
