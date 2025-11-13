@@ -112,7 +112,7 @@ The system must ensure accurate and relevant search results are retrieved from b
 
 
 #### Server Application Communication Diagram
-<img width="905" height="240" alt="image" src="https://github.com/user-attachments/assets/ebd73ec1-0b46-4e98-90dd-ce3f1c1a626d" />
+<img width="1386" height="360" alt="image" src="https://github.com/user-attachments/assets/c506d234-be78-4592-b9ef-19d3a5997630" />
 
 **Description:** Illustrates the server-side message flow for processing search requests.
 
@@ -151,6 +151,7 @@ The system must ensure accurate and relevant search results are retrieved from b
 <img width="908" height="331" alt="image" src="https://github.com/user-attachments/assets/00bd5289-b8cf-49c1-b154-d8eaa8773513" />
 
 ### Server Sequence Diagram:
+<img width="1489" height="702" alt="image" src="https://github.com/user-attachments/assets/a8463794-8112-42da-967c-ea8225d562e1" />
 
 
 ## 💻 Implementation
