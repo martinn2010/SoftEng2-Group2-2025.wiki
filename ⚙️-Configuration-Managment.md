@@ -79,3 +79,7 @@ Git will be used as the primary version control and collaboration tool. Git will
 This Configuration Management Plan will be a living document, subject to continuous updates as changes occur in requirements or the project structure. Periodic reviews will be conducted at the end of each iteration to adapt the plan to new needs or technical adjustments identified during development. 
 
 Furthermore, the plan will serve as a reference at the start of each new phase, ensuring that approved changes are feasible, properly documented, and maintain system integrity.
+
+## PDF file
+
+You can download the original document in PDF format at the following link:
