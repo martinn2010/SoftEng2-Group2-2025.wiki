@@ -8,13 +8,13 @@ This phase includes the development of the following tasks on our .vpp:
 <img width="1400" height="400" alt="image" src="https://github.com/user-attachments/assets/7cdf2072-e005-4397-8811-40becba4609b" />
 
 * Use Case Diagram (Client):
-<img width="800" height="427" alt="image" src="https://github.com/user-attachments/assets/3837e5b4-d825-4081-b351-ec9e474c404f" />
+<img width="600" height="427" alt="image" src="https://github.com/user-attachments/assets/3837e5b4-d825-4081-b351-ec9e474c404f" />
 * Use Case Diagram (server):
 
 
 * Basic Workflow (Client)
 
-<img width="1800" height="226" alt="image" src="https://github.com/user-attachments/assets/8e9463ff-6bbb-42cb-9bfe-df8800aec2f0" />
+<img width="2200" height="226" alt="image" src="https://github.com/user-attachments/assets/8e9463ff-6bbb-42cb-9bfe-df8800aec2f0" />
 
 
 ## Analysis
