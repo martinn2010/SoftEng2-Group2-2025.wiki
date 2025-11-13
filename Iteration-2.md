@@ -41,6 +41,13 @@ This phase includes the development of the following tasks on our .vpp:
 <img width="1053" height="379" alt="image" src="https://github.com/user-attachments/assets/a08f1bcc-aafc-419c-a5ce-525f8faceed7" />
 
 ## Analysis
+### Work Log
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| Alejandro Ortega Moreno | 13/11/2025 | 17:30 | 19:30 | 2h | Requirements |
+| Javier Sobrino Ocaña | 13/11/2025 | 17:30 | 19:30 | 2h | Requirements |
+
 This phase includes the development of the following tasks on our .vpp:
 
 * Static View's Class Diagram (Client):
@@ -56,6 +63,13 @@ This phase includes the development of the following tasks on our .vpp:
 <img width="845" height="387" alt="image" src="https://github.com/user-attachments/assets/2fc2faae-a15b-42ed-9132-627230909796" />
 
 ## Design
+### Work Log
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| Alejandro Ortega Moreno | 13/11/2025 | 17:30 | 19:30 | 2h | Requirements |
+| Javier Sobrino Ocaña | 13/11/2025 | 17:30 | 19:30 | 2h | Requirements |
+
 This phase includes the development of the following tasks on our .vpp:
 * Static View's Design Class Diagram (Client):
 
