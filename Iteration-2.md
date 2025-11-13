@@ -68,7 +68,7 @@ This phase includes the development of the following tasks on our .vpp:
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Alejandro Ortega Moreno | 13/11/2025 | 17:30 | 19:30 | 2h | Design |
+| Alejandro Ortega Moreno | 13/11/2025 | 21:30 | 00:30 | 3h | Design |
 | Javier Sobrino Ocaña | 13/11/2025 | 17:30 | 19:30 | 2h | Design |
 
 This phase includes the development of the following tasks on our .vpp:
