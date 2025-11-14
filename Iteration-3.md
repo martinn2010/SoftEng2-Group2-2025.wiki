@@ -20,13 +20,15 @@ In this iteration, we develop **Use Case 15 (UC15): Create and manage study grou
 
 ### Objective
 
-Allow users to search the library's bibliographic catalog efficiently based on various criteria:
-- Title
-- Author
-- Subject
-- Publication date
+Allow faculty and researchers to create and manage study groups that support collaborative learning and research activities, including:
 
-The system must ensure accurate and relevant search results are retrieved from both the **Client Application** (Desktop) and **Server Application**.
+- Creating new study groups by specifying name, description, topic and visibility (public/private)
+- Adding and removing members from a study group
+- Assigning roles within the group (owner, moderator, member)
+- Updating group information (title, description, status)
+- Managing group availability (active/inactive or archived)
+
+The system must ensure that all operations related to study groups (creation, updates and membership changes) are stored consistently and are available from both the **Client Application** (Desktop) and the **Server Application**.
 
 ---
 
