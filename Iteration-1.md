@@ -1,6 +1,6 @@
 
 
-**WORK DONE BY :** **Fran, Inci AND Ece** 💪 
+**WORK DONE BY :** **Martin AND Amin** 💪 
 
 ---
 
@@ -37,14 +37,13 @@ The system must ensure accurate and relevant search results are retrieved from b
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Francisco Javier Yébenes Cazallas | 13/11/2025 | 17:30 | 18:00 | 30' | Requirements |
-| Inci Öcal                         | 13/11/2025 | 17:30 | 18:00 | 30' | Requirements |
-| Ece Mina Örenler                  | 13/11/2025 | 17:30 | 18:00 | 30' | Requirements |
+| Mohamed Amin El Harradji Aoury | 13/11/2025 | 17:30 | 19:30 | 2h | Requirements |
+| Martín García Nieto Rodríguez | 13/11/2025 | 17:30 | 19:30 | 2h | Requirements |
 
 ### Textual Analysis of Use Case
 
 **Note:** The textual analysis is identical for both client and server applications.
-<img width="1633" height="500" alt="Captura de pantalla 2025-11-14 195833" src="https://github.com/user-attachments/assets/f4d8fa39-88f3-4270-b814-b783a76fcc60" />
+<img width="899" height="198" alt="image" src="https://github.com/user-attachments/assets/2e1b43b4-ba11-4de5-bb2c-c43a04f0dde6" />
 
 
 
@@ -53,13 +52,14 @@ The system must ensure accurate and relevant search results are retrieved from b
 
 #### Client Use Case Diagram
 
-<img width="908" height="506" alt="Captura de pantalla 2025-11-14 195956" src="https://github.com/user-attachments/assets/f96f144b-4539-431c-ae71-30b3ee70542d" />
+<img width="852" height="405" alt="image" src="https://github.com/user-attachments/assets/b0bc76a9-081a-4dd3-adf0-e0d2741607fa" />
 
 **Description:** The client-side diagram shows the user interaction with the search interface, including input validation and result display.
 
 #### Server Use Case Diagram
 
-<img width="894" height="508" alt="Captura de pantalla 2025-11-14 195942" src="https://github.com/user-attachments/assets/aab1f837-99c1-492b-91d6-75b6bc2bd196" />
+<img width="827" height="460" alt="image" src="https://github.com/user-attachments/assets/2101ba9b-70e5-4bb9-91b2-fa6799269ffb" />
+
 
 **Description:** The server-side diagram illustrates database query processing and result retrieval logic.
 
@@ -68,11 +68,11 @@ The system must ensure accurate and relevant search results are retrieved from b
 ### Basic Workflow
 
 #### Client Side:
-<img width="800" height="300" alt="Captura de pantalla 2025-11-14 200008" src="https://github.com/user-attachments/assets/e5734c00-1aaa-4c3f-9c8d-7e03efa702ef" />
+<img width="905" height="155" alt="image" src="https://github.com/user-attachments/assets/9abfc224-4f4d-434f-831f-ab5381ee9581" />
 
 
 #### Server Side:
-<img width="1376" height="353" alt="Captura de pantalla 2025-11-14 195922" src="https://github.com/user-attachments/assets/54d48b9b-3031-42e4-a691-99fde5d99eff" />
+<img width="896" height="171" alt="image" src="https://github.com/user-attachments/assets/20316233-5b22-4d30-aec0-9ca123975ad1" />
 
 
 ---
@@ -83,27 +83,27 @@ The system must ensure accurate and relevant search results are retrieved from b
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Francisco Javier Yébenes Cazallas | 13/11/2025 | 18:00 | 19:00 | 1h | Analysis |
-| Inci Öcal                         | 13/11/2025 | 18:00 | 19:00 | 1h | Analysis |
-| Ece Mina Örenler                  | 13/11/2025 | 18:00 | 19:00 | 1h | Analysis |
+| Mohamed Amin El Harradji Aoury | 13/11/2025 | 17:30 | 19:30 | 2h | Analysis |
+| Martín García Nieto Rodríguez | 13/11/2025 | 17:30 | 19:30 | 2h | Analysis |
 
 ### Static View - Client Diagram
 
-<img width="748" height="163" alt="image" src="https://github.com/user-attachments/assets/184e89e0-fbd8-4ab4-bd62-18d00797156c" />
+<img width="974" height="185" alt="image" src="https://github.com/user-attachments/assets/ff7b3338-89cb-4001-b216-0d5138812bb7" />
+
 
 
 ---
 
 ### Static View - Server Diagram
 
-<img width="754" height="186" alt="Captura de pantalla 2025-11-14 200040" src="https://github.com/user-attachments/assets/0eab5997-512b-4441-99ca-ff9b6d5bc415" />
+<img width="952" height="196" alt="image" src="https://github.com/user-attachments/assets/6f3446db-6e6d-4500-a502-9ad118d9bf79" />
 ---
 
 ### Dynamic View - Communication Diagrams
 
 #### Client Application Communication Diagram
 
-<img width="1017" height="325" alt="image" src="https://github.com/user-attachments/assets/77eca309-d0f8-4727-a369-1aa7d41f4711" />
+<img width="939" height="260" alt="image" src="https://github.com/user-attachments/assets/99231d78-a794-43c3-9228-8734ced7c7d5" />
 
 **Description:** Shows the sequence of message exchanges between client components when performing a search operation.
 
@@ -112,7 +112,8 @@ The system must ensure accurate and relevant search results are retrieved from b
 
 
 #### Server Application Communication Diagram
-<img width="972" height="350" alt="Captura de pantalla 2025-11-14 200046" src="https://github.com/user-attachments/assets/2994f331-d412-4d56-a74f-e9c23a44195b" />
+<img width="1386" height="360" alt="image" src="https://github.com/user-attachments/assets/c506d234-be78-4592-b9ef-19d3a5997630" />
+
 **Description:** Illustrates the server-side message flow for processing search requests.
 
 
@@ -124,9 +125,10 @@ The system must ensure accurate and relevant search results are retrieved from b
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Francisco Javier Yébenes Cazallas | 14/11/2025 | 9:00 | 12:00 | 3h | Analysis |
-| Inci Öcal                         | 14/11/2025 | 9:00 | 12:00 | 3h | Analysis |
-| Ece Mina Örenler                  | 14/11/2025 | 9:00 | 12:00 | 3h | Analysis |
+| Mohamed Amin El Harradji Aoury | 13/11/2025 | 17:30 | 19:30 | 2h | Design |
+| Martín García Nieto Rodríguez | 13/11/2025 | 17:30 | 19:30 | 2h | Design |
+| Mohamed Amin El Harradji Aoury | 14/11/2025 | 10:30 | 12:30 | 2h | Design |
+| Martín García Nieto Rodríguez | 14/11/2025 | 10:30 | 12:30 | 2h | Design |
 
 **Total Design Hours:** 8 hours
 
@@ -134,22 +136,22 @@ The system must ensure accurate and relevant search results are retrieved from b
 
 ### Client Class Diagram
 
-<img width="1376" height="506" alt="image" src="https://github.com/user-attachments/assets/e4d6d59b-4474-42f8-8de4-e9c3651b1f4e" />
+<img width="959" height="359" alt="image" src="https://github.com/user-attachments/assets/ea96e116-383d-4d1f-8d13-f16b6d8dd880" />
 
 
 ---
 
 ### Server Class Diagram
 
-<img width="669" height="218" alt="image" src="https://github.com/user-attachments/assets/94c83a9e-78d0-46b5-87cb-337d369c2b8c" />
+<img width="931" height="387" alt="image" src="https://github.com/user-attachments/assets/6888a129-9e10-47d0-9ae0-02f88143c765" />
 
 
 ### Client Sequence Diagram:
 
-<img width="1224" height="455" alt="image" src="https://github.com/user-attachments/assets/ffc851a2-8677-4f29-ae71-714f7b26d644" />
+<img width="908" height="331" alt="image" src="https://github.com/user-attachments/assets/00bd5289-b8cf-49c1-b154-d8eaa8773513" />
 
 ### Server Sequence Diagram:
-<img width="1175" height="383" alt="image" src="https://github.com/user-attachments/assets/49a1c41c-bf38-40a3-af00-8577866ae029" />
+<img width="1489" height="702" alt="image" src="https://github.com/user-attachments/assets/a8463794-8112-42da-967c-ea8225d562e1" />
 
 
 ## 💻 Implementation
