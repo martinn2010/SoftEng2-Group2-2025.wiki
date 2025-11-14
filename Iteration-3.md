@@ -1,1 +1,170 @@
-i
+
+**WORK DONE BY :** **Fran, Inci AND Ece** 💪 
+
+---
+
+## 📋 Index
+
+- [Goal of the Iteration](#goal-of-the-iteration)
+- [Requirements](#requirements)
+- [Analysis](#analysis)
+- [Design](#design)
+- [Implementation](#implementation)
+- [Testing](#testing)
+
+---
+
+## 🎯 Goal of the Iteration
+
+In this iteration, we develop **Use Case 1 (UC1): Search Bibliographic Catalog**. This use case implements **Functional Requirement 1 (FR1)** defined in Iteration #0.
+
+### Objective
+
+Allow users to search the library's bibliographic catalog efficiently based on various criteria:
+- Title
+- Author
+- Subject
+- Publication date
+
+The system must ensure accurate and relevant search results are retrieved from both the **Client Application** (Desktop) and **Server Application**.
+
+---
+
+## 📝 Requirements
+
+### Work Log
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| Francisco Javier Yébenes Cazallas | 13/11/2025 | 17:30 | 18:00 | 30' | Requirements |
+| Inci Öcal                         | 13/11/2025 | 17:30 | 18:00 | 30' | Requirements |
+| Ece Mina Örenler                  | 13/11/2025 | 17:30 | 18:00 | 30' | Requirements |
+
+### Textual Analysis of Use Case
+
+**Note:** The textual analysis is identical for both client and server applications.
+<img width="1633" height="500" alt="Captura de pantalla 2025-11-14 195833" src="https://github.com/user-attachments/assets/f4d8fa39-88f3-4270-b814-b783a76fcc60" />
+
+
+
+
+### Use Case Diagrams
+
+#### Client Use Case Diagram
+
+<img width="908" height="506" alt="Captura de pantalla 2025-11-14 195956" src="https://github.com/user-attachments/assets/f96f144b-4539-431c-ae71-30b3ee70542d" />
+
+**Description:** The client-side diagram shows the user interaction with the search interface, including input validation and result display.
+
+#### Server Use Case Diagram
+
+<img width="894" height="508" alt="Captura de pantalla 2025-11-14 195942" src="https://github.com/user-attachments/assets/aab1f837-99c1-492b-91d6-75b6bc2bd196" />
+
+**Description:** The server-side diagram illustrates database query processing and result retrieval logic.
+
+---
+
+### Basic Workflow
+
+#### Client Side:
+<img width="800" height="300" alt="Captura de pantalla 2025-11-14 200008" src="https://github.com/user-attachments/assets/e5734c00-1aaa-4c3f-9c8d-7e03efa702ef" />
+
+
+#### Server Side:
+<img width="1376" height="353" alt="Captura de pantalla 2025-11-14 195922" src="https://github.com/user-attachments/assets/54d48b9b-3031-42e4-a691-99fde5d99eff" />
+
+
+---
+
+## 🔍 Analysis
+
+### Work Log
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| Francisco Javier Yébenes Cazallas | 13/11/2025 | 18:00 | 19:00 | 1h | Analysis |
+| Inci Öcal                         | 13/11/2025 | 18:00 | 19:00 | 1h | Analysis |
+| Ece Mina Örenler                  | 13/11/2025 | 18:00 | 19:00 | 1h | Analysis |
+
+### Static View - Client Diagram
+
+<img width="748" height="163" alt="image" src="https://github.com/user-attachments/assets/184e89e0-fbd8-4ab4-bd62-18d00797156c" />
+
+
+---
+
+### Static View - Server Diagram
+
+<img width="754" height="186" alt="Captura de pantalla 2025-11-14 200040" src="https://github.com/user-attachments/assets/0eab5997-512b-4441-99ca-ff9b6d5bc415" />
+---
+
+### Dynamic View - Communication Diagrams
+
+#### Client Application Communication Diagram
+
+<img width="1017" height="325" alt="image" src="https://github.com/user-attachments/assets/77eca309-d0f8-4727-a369-1aa7d41f4711" />
+
+**Description:** Shows the sequence of message exchanges between client components when performing a search operation.
+
+
+---
+
+
+#### Server Application Communication Diagram
+<img width="972" height="350" alt="Captura de pantalla 2025-11-14 200046" src="https://github.com/user-attachments/assets/2994f331-d412-4d56-a74f-e9c23a44195b" />
+**Description:** Illustrates the server-side message flow for processing search requests.
+
+
+---
+
+## 🎨 Design
+
+### Work Log
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| Francisco Javier Yébenes Cazallas | 14/11/2025 | 9:00 | 12:00 | 3h | Analysis |
+| Inci Öcal                         | 14/11/2025 | 9:00 | 12:00 | 3h | Analysis |
+| Ece Mina Örenler                  | 14/11/2025 | 9:00 | 12:00 | 3h | Analysis |
+
+**Total Design Hours:** 8 hours
+
+---
+
+### Client Class Diagram
+
+<img width="1376" height="506" alt="image" src="https://github.com/user-attachments/assets/e4d6d59b-4474-42f8-8de4-e9c3651b1f4e" />
+
+
+---
+
+### Server Class Diagram
+
+<img width="669" height="218" alt="image" src="https://github.com/user-attachments/assets/94c83a9e-78d0-46b5-87cb-337d369c2b8c" />
+
+
+### Client Sequence Diagram:
+
+<img width="1224" height="455" alt="image" src="https://github.com/user-attachments/assets/ffc851a2-8677-4f29-ae71-714f7b26d644" />
+
+### Server Sequence Diagram:
+<img width="1175" height="383" alt="image" src="https://github.com/user-attachments/assets/49a1c41c-bf38-40a3-af00-8577866ae029" />
+
+
+## 💻 Implementation
+
+### Work Log
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| [To be filled] | [Date] | [Time] | [Time] | [Hours] | Implementation |
+
+---
+## 🧪 Testing
+
+### Work Log
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| [To be filled] | [Date] | [Time] | [Time] | [Hours] | Testing |
+
