@@ -16,7 +16,7 @@
 
 ## 🎯 Goal of the Iteration
 
-In this iteration, we develop **Use Case 1 (UC1): Search Bibliographic Catalog**. This use case implements **Functional Requirement 1 (FR1)** defined in Iteration #0.
+In this iteration, we develop **Use Case 15 (UC15): Create and manage study groups**. This use case implements **Functional Requirement 5 Faculty and Researchers (FR-FAC-05)** defined in Iteration #0.
 
 ### Objective
 
