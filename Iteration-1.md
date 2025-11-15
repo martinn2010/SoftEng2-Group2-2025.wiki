@@ -189,3 +189,9 @@ Server Application:
 | Martín García Nieto Rodríguez | 13/11/2025 | 14:30 | 16:30 | 2h | Implementation|
 | Mohamed Amin El Harradji Aoury | 14/11/2025 | 10:00 | 12:00 | 2h | Implementation|
 | Martín García Nieto Rodríguez | 14/11/2025 | 10:00 | 12:00 | 2h | Implementation|
+
+On this phase the implemented code will be tested making use of unitary tests:
+
+Client Application:
+
+Server Application:
