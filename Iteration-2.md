@@ -92,3 +92,12 @@ This phase includes the development of the following tasks on our .vpp:
 | Alejandro Ortega Moreno | 13/11/2025 | 17:30 | 19:30 | 2h | Implementation |
 | Javier Sobrino Ocaña | 13/11/2025 | 17:30 | 19:30 | 2h | Implementation |
 
+
+## Testing
+### Work Log
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| Alejandro Ortega Moreno | 15/11/2025 | 15:00 | 18:30 | 3,5h | Testing |
+| Javier Sobrino Ocaña |  |  | |  | Testing |
+
