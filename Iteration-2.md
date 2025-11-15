@@ -29,7 +29,7 @@ This Use Case will be used in both our **Client Application** (Desktop Applicati
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
 | Alejandro Ortega Moreno | 13/11/2025 | 17:30 | 19:30 | 2h | Requirements |
-| Javier Sobrino Ocaña | 13/11/2025 | 17:30 | 19:30 | 2h | Requirements |
+| Javier Sobrino Ocaña | 13/11/2025 | 17:30 | 20:30 | 3h | Requirements |
 
 This phase includes the development of the following tasks on our .vpp:
 ### Textual Analysis of Use Case (U8). 
@@ -70,7 +70,7 @@ The same for the Server Application:
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
 | Alejandro Ortega Moreno | 13/11/2025 | 17:30 | 19:30 | 2h | Analysis |
-| Javier Sobrino Ocaña | 13/11/2025 | 17:30 | 19:30 | 2h | Analysis |
+| Javier Sobrino Ocaña | 13/11/2025 | 14:30 | 20:30 | 4h | Analysis |
 
 This phase includes the development of the following tasks on our .vpp:
 
@@ -99,7 +99,7 @@ This phase includes the development of the following tasks on our .vpp:
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
 | Alejandro Ortega Moreno | 13/11/2025 | 21:30 | 00:30 | 3h | Design |
-| Javier Sobrino Ocaña | 13/11/2025 | 17:30 | 19:30 | 2h | Design |
+| Javier Sobrino Ocaña | 13/11/2025 | 16:30 | 19:30 | 3h | Design |
 
 This phase includes the development of the following tasks on our .vpp:
 ### Static View's Design Class Diagram (Client):
@@ -127,8 +127,8 @@ This phase includes the development of the following tasks on our .vpp:
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Alejandro Ortega Moreno | 13/11/2025 | 17:30 | 19:30 | 2h | Implementation |
-| Javier Sobrino Ocaña | 13/11/2025 | 17:30 | 19:30 | 2h | Implementation |
+| Alejandro Ortega Moreno | 15/11/2025 | 17:30 | 19:30 | 2h | Implementation |
+| Javier Sobrino Ocaña | 15/11/2025 | 09:30 | 19:30 | 7h | Implementation |
 
 On this phase the diagram's methods and classes will be generated in Eclipse by applying Forwarding Engineering:
 
@@ -148,7 +148,7 @@ On this phase the diagram's methods and classes will be generated in Eclipse by 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
 | Alejandro Ortega Moreno | 15/11/2025 | 15:00 | 18:30 | 3,5h | Testing |
-| Javier Sobrino Ocaña |  |  | |  | Testing |
+| Javier Sobrino Ocaña | 15/11/2025 | 09:00 | 14:00 | 5H | Testing |
 
 On this phase the implemented code will be tested making use of unitary tests:
 
@@ -156,7 +156,6 @@ On this phase the implemented code will be tested making use of unitary tests:
 
 <img width="357" height="215" alt="image" src="https://github.com/user-attachments/assets/4dc0af20-121e-44ca-b029-f0dfc738bbdb" />
 
-
 ### Server Application:
 
-
+<img width="315" height="274" alt="image" src="https://github.com/user-attachments/assets/2ad5213e-0109-4ed2-be2e-f710a1b3261e" />
