@@ -368,7 +368,6 @@ To begin the practical implementation work, we organized the team into pairs for
 - Alejandro Ortega Moreno 
 - Javier Sobrino Ocaña 
 - Inci Öcal 
-- Ece Mina Örenler
 
 ---
 
@@ -430,7 +429,7 @@ Each team created their component branches for version control:
 
 For detailed documentation of each iteration's RADIT phases, diagrams, and implementation:
 
-- 📋 [**Iteration 1: Search Bibliographic Catalog**](https://github.com/martinn2010/SoftEng2-Group2-2025/wiki/Iteration-1) - Amin & Martín
+- 📋 [**Iteration 1**](https://github.com/martinn2010/SoftEng2-Group2-2025/wiki/Iteration-1) - Amin & Martín
 - 📋 [**Iteration 2**](https://github.com/martinn2010/SoftEng2-Group2-2025/wiki/Iteration-2) - Javier & Alejandro
 - 📋 [**Iteration 3**](https://github.com/martinn2010/SoftEng2-Group2-2025/wiki/Iteration-3) - Fran, Ece & Inci
 
