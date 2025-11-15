@@ -7,7 +7,7 @@
 ## 📋 Index
 
 - [Goal of the Iteration](#goal-of-the-iteration)
-- [Requirements](#requirements)
+- [Requirements 📝](#requirements)
 - [Analysis](#analysis)
 - [Design](#design)
 - [Implementation](#implementation)
@@ -31,7 +31,7 @@ The system must ensure accurate and relevant search results are retrieved from b
 
 ---
 
-##  Requirements
+##  Requirements 📝
 
 ### Work Log
 
