@@ -159,7 +159,17 @@ The system must ensure that all operations related to study groups (creation, up
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| [To be filled] | [Date] | [Time] | [Time] | [Hours] | Implementation |
+| Francisco Javier Yébenes Cazallas | 15/11/2025 | 9:00 | 13:00 | 4h | Implementation |
+| Inci Öcal                         | 15/11/2025 | 9:00 | 13:00 | 4h | Implementation |
+| Ece Mina Örenler                  | 15/11/2025 | 9:00 | 13:00 | 4h | Implementation |
+
+On this phase the diagram's methods and classes will be generated in Eclipse by applying Forwarding Engineering:
+
+- Client Application:
+<img width="370" height="269" alt="image" src="https://github.com/user-attachments/assets/48e35d1e-f1a7-421e-91eb-eb5ac2a67597" />
+
+- Server Application:
+<img width="358" height="279" alt="image" src="https://github.com/user-attachments/assets/0f5a8811-0621-4cb5-988c-f49ed29f4800" />
 
 ---
 ## 🧪 Testing
