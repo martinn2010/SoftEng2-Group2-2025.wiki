@@ -185,10 +185,10 @@ Server Application:
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Mohamed Amin El Harradji Aoury | 13/11/2025 | 14:30 | 16:30 | 2h | Implementation|
-| Martín García Nieto Rodríguez | 13/11/2025 | 14:30 | 16:30 | 2h | Implementation|
-| Mohamed Amin El Harradji Aoury | 14/11/2025 | 10:00 | 12:00 | 2h | Implementation|
-| Martín García Nieto Rodríguez | 14/11/2025 | 10:00 | 12:00 | 2h | Implementation|
+| Mohamed Amin El Harradji Aoury | 14/11/2025 | 17:30 | 18:30 | 1h | Testing |
+| Martín García Nieto Rodríguez | 14/11/2025 | 17:00 | 18:30 | 1h | Testing |
+| Mohamed Amin El Harradji Aoury | 15/11/2025 | 10:00 | 12:00 | 2h | Testing |
+| Martín García Nieto Rodríguez | 15/11/2025 | 10:00 | 12:00 | 2h | Testing |
 
 On this phase the implemented code will be tested making use of unitary tests:
 
