@@ -18,7 +18,7 @@ This wiki is where we organize, document, and showcase everything about our jour
 ### 🧭 Coordinator and Secretary
 | FRANCISCO JAVIER YÉBENES CAZALLAS | MOHAMED AMIN EL HARRADJI AOURY |
 |:---------------------------------:|:-------------------------------:|
-| <img src="https://github.com/user-attachments/assets/6cf686d2-cf4d-4f35-8f73-510de00a27de" width="180" height="180" style="object-fit: cover; border-radius: 10px;" /> | <img src="https://github.com/user-attachments/assets/dcbeb774-3087-46cb-b85a-58cfb7b33f66" width="190" height="190" style="object-fit: cover; border-radius: 10px; filter: brightness(1.1) contrast(1.05);" /> |
+| <img src="https://github.com/user-attachments/assets/6cf686d2-cf4d-4f35-8f73-510de00a27de" width="180" height="180" style="object-fit: cover; border-radius: 10px;" /> | <img src="https://github.com/user-attachments/assets/dcbeb774-3087-46cb-b85a-58cfb7b33f66" width="200" height="200" style="object-fit: cover; border-radius: 10px; filter: brightness(1.1) contrast(1.05);" /> |
 | **Coordinator** | **Secretary** |
 | 📧 *FcoJavier.Yebenes1@alu.uclm.es* | 📧 *Mohamed.Amin.Elharradji@alu.uclm.es* |
 
