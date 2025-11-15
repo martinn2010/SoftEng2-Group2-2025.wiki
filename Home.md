@@ -1,16 +1,15 @@
+![WhatsApp Image 2025-11-15 at 18 24 00_7b059bac](https://github.com/user-attachments/assets/dcbeb774-3087-46cb-b85a-58cfb7b33f66)
+
 <p align="center">
   <img width="485" height="104" alt="download" src="https://github.com/user-attachments/assets/d75eb02e-0a91-4699-9406-4791be489841" />
 </p>
-
 <p align="center">
   <img alt="WhatsApp Image 2025-10-29" src="https://github.com/user-attachments/assets/03d280e6-fed0-48cf-b288-37fdef678105" width="500" />
 </p>
 
-
 ---
 
 ### 🚀 Welcome to the SoftEng2-GA.1.2-2025 Wiki!
-
 Hey there 👋 and welcome to our project space for **Software Engineering II** at the *Escuela Superior de Informática*.  
 This wiki is where we organize, document, and showcase everything about our journey through the **Unified Development Process (UDP)** — from the very first idea 💡 to the final line of tested code ✅.
 
@@ -19,17 +18,15 @@ This wiki is where we organize, document, and showcase everything about our jour
 ## 👥 Team Members GA.1.2
 
 ### 🧭 Coordinator and Secretary
-
 | FRANCISCO JAVIER YÉBENES CAZALLAS | MOHAMED AMIN EL HARRADJI AOURY |
 |:---------------------------------:|:-------------------------------:|
-| <img src="https://github.com/user-attachments/assets/6cf686d2-cf4d-4f35-8f73-510de00a27de" width="160" height="160" /> | <img src="https://github.com/user-attachments/assets/cf8ee566-e1ca-4243-82a3-ebe41fa85b82" width="160" height="160" /> |
+| <img src="https://github.com/user-attachments/assets/6cf686d2-cf4d-4f35-8f73-510de00a27de" width="160" height="160" /> | <img src="https://github.com/user-attachments/assets/dcbeb774-3087-46cb-b85a-58cfb7b33f66" width="160" height="160" /> |
 | **Coordinator** | **Secretary** |
 | 📧 *FcoJavier.Yebenes1@alu.uclm.es* | 📧 *Mohamed.Amin.Elharradji@alu.uclm.es* |
 
 ---
 
 ### 🧑‍💻 Experts in GitHub
-
 | ALEJANDO ORTEGA MORENO | ECE MINA ÖRENLER |
 |:-----------------------:|:----------------:|
 | <img src="https://github.com/user-attachments/assets/063094f4-2081-45a8-b24e-b29dfbef29ef" width="160" height="160" /> | <img src="https://github.com/user-attachments/assets/577cb9ee-b41a-4e04-a6d2-65600a397e49" width="160" height="160" /> |
@@ -38,7 +35,6 @@ This wiki is where we organize, document, and showcase everything about our jour
 ---
 
 ### ☕ Experts in Maven
-
 | MARTÍN GARCÍA NIETO RODRÍGUEZ | JAVIER SOBRINO OCAÑA | INCI ÖCAL |
 |:------------------------------:|:---------------------:|:----------:|
 | <img src="https://github.com/user-attachments/assets/65ac93d6-7508-452e-9d9b-662f18ab7b9f" width="160" height="160" /> | <img src="https://github.com/user-attachments/assets/83fc7f32-5f6f-4615-bc44-e61e3f017db4" width="160" height="160" /> | <img src="https://github.com/user-attachments/assets/5747c04e-7ade-4f04-a26a-26266b63e146" width="160" height="160" /> |
@@ -47,7 +43,6 @@ This wiki is where we organize, document, and showcase everything about our jour
 ---
 
 ## 🛠️ Technologies and Tools Used
-
 | Category | Technology | Version | Purpose |
 |----------|-----------|---------|---------|
 | **Modeling Tool** | Visual Paradigm | 17.2 | UML diagrams, use case design, class diagrams |
