@@ -1,4 +1,8 @@
+
+
 WORK DONE BY : Javier AND Alex 💪
+
+---
 
 ## 📋 Index
 
@@ -12,10 +16,14 @@ WORK DONE BY : Javier AND Alex 💪
 ---
 
 ## 🎯 Goal of the Iteration
-In the iteration 2 we will develop the mapped Use Case to this iteration. This Use case is UC8: Search and browse bibliographic materials relevant to each enrolled course. This is done by the student.
+In the iteration 2 we will develop the mapped Use Case to this iteration. This Use case is **UC8: Search and browse bibliographic materials relevant to each enrolled course**. This is done by the student.
 
-This Use Case will be used in both our Client Application (Desktop Application) and our Server Application. As this iteration is part of Elaboration Phase, this Use Case is one of the most critical ones.
+This Use Case will be used in both our **Client Application** (Desktop Application) and our **Server Application**. As this iteration is part of Elaboration Phase, this Use Case is one of the most critical ones.
+
+---
+
 ## Requirements
+
 ### Work Log
 
 | Name | Date | Start Time | End Time | Duration | Phase |
@@ -24,23 +32,39 @@ This Use Case will be used in both our Client Application (Desktop Application) 
 | Javier Sobrino Ocaña | 13/11/2025 | 17:30 | 19:30 | 2h | Requirements |
 
 This phase includes the development of the following tasks on our .vpp:
-* Textual Analysis of Use Case (U8). The same for the Server Application:
+### Textual Analysis of Use Case (U8). 
+The same for the Server Application:
 <img width="1400" height="400" alt="image" src="https://github.com/user-attachments/assets/7cdf2072-e005-4397-8811-40becba4609b" />
 
-* Use Case Diagram (Client):
+
+
+### Use Case Diagrams
+
+### Use Case Diagram (Client):
 
 <img width="600" height="427" alt="image" src="https://github.com/user-attachments/assets/3837e5b4-d825-4081-b351-ec9e474c404f" />
 
-* Use Case Diagram (Server):
+**Description:** The client-side diagram shows the user interaction with the search bibliograpthc material interface, with their respective course.
+
+### Use Case Diagram (Server):
 
 <img width="714" height="522" alt="image" src="https://github.com/user-attachments/assets/4a6336c8-d4b1-49b9-b775-1c1276fe7efd" />
 
-* Basic Workflow (Client)
+**Description:** The server-side diagram illustrates database query processing and result retrieval logic.
+
+---
+
+### Basic Workflow (Client)
 <img width="3000" height="226" alt="image" src="https://github.com/user-attachments/assets/8e9463ff-6bbb-42cb-9bfe-df8800aec2f0" />
-* Basic Workflow (Server)
+
+
+### Basic Workflow (Server)
 <img width="1053" height="379" alt="image" src="https://github.com/user-attachments/assets/a08f1bcc-aafc-419c-a5ce-525f8faceed7" />
 
+---
+
 ## Analysis
+
 ### Work Log
 
 | Name | Date | Start Time | End Time | Duration | Phase |
@@ -50,17 +74,18 @@ This phase includes the development of the following tasks on our .vpp:
 
 This phase includes the development of the following tasks on our .vpp:
 
-* Static View's Class Diagram (Client):
+### Static View's Class Diagram (Client):
  
 <img width="845" height="387" alt="image" src="https://github.com/user-attachments/assets/b17fe78b-4ed6-40b2-9b6f-6513b4d8c0c7" />
 
-* Dynamic View's Class Diagram (Client):
+
+### Dynamic View's Class Diagram (Client):
 <img width="1473" height="350" alt="image" src="https://github.com/user-attachments/assets/c0f903ea-1864-40ca-a21c-ffe248937305" />
 
-* Static View's Class Diagram (Server):
+### Static View's Class Diagram (Server):
 <img width="845" height="387" alt="image" src="https://github.com/user-attachments/assets/1b84aa7f-97da-41de-84fd-e40504bd6964" />
 
-* Dynamic View's Class Diagram (Server):
+### Dynamic View's Class Diagram (Server):
 <img width="845" height="387" alt="image" src="https://github.com/user-attachments/assets/2fc2faae-a15b-42ed-9132-627230909796" />
 
 ## Design
