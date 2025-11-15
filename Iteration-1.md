@@ -168,16 +168,22 @@ The system must ensure accurate and relevant search results are retrieved from b
 On this phase the diagram's methods and classes will be generated in Eclipse by applying Forwarding Engineering:
 
 Client Application:
+
+
 Server Application:
+<img width="441" height="323" alt="image" src="https://github.com/user-attachments/assets/2f41a1f1-6f6d-4074-8c77-1f6b943c31b1" />
 
 
 
 ---
-## 🧪 Testing
+## Testing 🧪 
 
 ### Work Log
 
+
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| [To be filled] | [Date] | [Time] | [Time] | [Hours] | Testing |
-
+| Mohamed Amin El Harradji Aoury | 13/11/2025 | 14:30 | 16:30 | 2h | Implementation|
+| Martín García Nieto Rodríguez | 13/11/2025 | 14:30 | 16:30 | 2h | Implementation|
+| Mohamed Amin El Harradji Aoury | 14/11/2025 | 10:00 | 12:00 | 2h | Implementation|
+| Martín García Nieto Rodríguez | 14/11/2025 | 10:00 | 12:00 | 2h | Implementation|
