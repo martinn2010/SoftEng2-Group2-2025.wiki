@@ -358,7 +358,7 @@ To begin the practical implementation work, we organized the team into pairs for
 ## Meeting 6: Theoretical Work Delivery & Implementation Start
 
 **Date:** November 13, 2025  
-**Time:** 16:00 - 18:30  
+**Time:** 16:00 - 19:30  
 **Location:** In-Person
 
 **Attendees:** 
