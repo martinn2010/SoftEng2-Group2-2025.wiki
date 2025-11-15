@@ -1,4 +1,4 @@
-![WhatsApp Image 2025-11-15 at 18 24 00_7b059bac](https://github.com/user-attachments/assets/dcbeb774-3087-46cb-b85a-58cfb7b33f66)
+
 
 <p align="center">
   <img width="485" height="104" alt="download" src="https://github.com/user-attachments/assets/d75eb02e-0a91-4699-9406-4791be489841" />
