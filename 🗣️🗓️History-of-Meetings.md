@@ -362,13 +362,14 @@ To begin the practical implementation work, we organized the team into pairs for
 **Location:** In-Person
 
 **Attendees:** 
-
 - Francisco Javier Yébenes Cazallas 
 - Mohamed Amin El Harradji Aoury 
 - Martín García Nieto Rodríguez 
 - Alejandro Ortega Moreno 
 - Javier Sobrino Ocaña 
 - Inci Öcal 
+- Ece Mina Örenler
+
 ---
 
 ### Objectives
@@ -387,11 +388,11 @@ Completed all theoretical work and prepared files for delivery on November 15, 2
 
 ### Team Assignments
 
-| Team | Members | Iteration | Use Case |
-|------|---------|-----------|----------|
-| **Team 1** | Amin & Martín | Iteration 1 | UC1 (CUC1 + SUC1) |
-| **Team 2** | Javier & Alejandro | Iteration 2 | UC8 (CUC8 + SUC8) |
-| **Team 3** | Fran, Ece & Inci | Iteration 3 | UC15 (CUC15 + SUC15) |
+| Team | Members | Iteration | Use Case | Documentation |
+|------|---------|-----------|----------|---------------|
+| **Team 1** | Amin & Martín | Iteration 1 | UC1 (CUC1 + SUC1) | [View Iteration 1](https://github.com/martinn2010/SoftEng2-Group2-2025/wiki/Iteration-1) |
+| **Team 2** | Javier & Alejandro | Iteration 2 | UC8 (CUC8 + SUC8) | [View Iteration 2](https://github.com/martinn2010/SoftEng2-Group2-2025/wiki/Iteration-2) |
+| **Team 3** | Fran, Ece & Inci | Iteration 3 | UC15 (CUC15 + SUC15) | [View Iteration 3](https://github.com/martinn2010/SoftEng2-Group2-2025/wiki/Iteration-3) |
 
 ---
 
@@ -411,34 +412,27 @@ All teams follow the same workflow:
 
 Each team created their component branches for version control:
 
-**Team 1:**
+**Team 1**
 - `feature/iteration1/Component1_Client`
 - `feature/iteration1/Component1_Server`
 
-**Team 2:**
+**Team 2** 
 - `feature/iteration2/Component2_Client`
 - `feature/iteration2/Component2_Server`
 
-**Team 3:**
+**Team 3**
 - `feature/iteration3/Component3_Client`
 - `feature/iteration3/Component3_Server`
 
-**Commit Convention:**
-```
-[Phase] Description
-Example: [Design] Add client class diagram
-```
-
 ---
 
-### Schedule
+### Iteration Documentation
 
-| Milestone | Date |
-|-----------|------|
-| Theoretical work delivery | Nov 15, 2025 |
-| RADIT execution (all teams) | Nov 13-20, 2025 |
-| Mid-iteration review | Nov 18, 2025 |
-| Elaboration phase delivery | Nov 21, 2025 |
+For detailed documentation of each iteration's RADIT phases, diagrams, and implementation:
+
+- 📋 [**Iteration 1: Search Bibliographic Catalog**](https://github.com/martinn2010/SoftEng2-Group2-2025/wiki/Iteration-1) - Amin & Martín
+- 📋 [**Iteration 2**](https://github.com/martinn2010/SoftEng2-Group2-2025/wiki/Iteration-2) - Javier & Alejandro
+- 📋 [**Iteration 3**](https://github.com/martinn2010/SoftEng2-Group2-2025/wiki/Iteration-3) - Fran, Ece & Inci
 
 ---
 
@@ -448,11 +442,11 @@ Example: [Design] Add client class diagram
 ✅ Three teams working in parallel on iterations 1, 2, and 3  
 ✅ Each team handles both client and server for their use case  
 ✅ Component branches created following naming convention  
-✅ Daily standups at 10:00 AM for coordination  
+✅ Iteration documentation pages created in GitHub Wiki
 
 ---
 
 ### Next Meeting
 
 **Date:** November 20, 2025 at 17:00  
-**Purpose:** Mid-iteration review and progress check
+**Purpose:** Mid-iteration review and progress check for iteration 4, 5 and 6.
