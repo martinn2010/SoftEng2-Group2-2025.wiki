@@ -111,3 +111,13 @@ Server Application:
 | Alejandro Ortega Moreno | 15/11/2025 | 15:00 | 18:30 | 3,5h | Testing |
 | Javier Sobrino Ocaña |  |  | |  | Testing |
 
+On this phase the implemented code will be tested making use of unitary tests:
+
+Client Application:
+
+<img width="357" height="215" alt="image" src="https://github.com/user-attachments/assets/4dc0af20-121e-44ca-b029-f0dfc738bbdb" />
+
+
+Server Application:
+
+
