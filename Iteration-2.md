@@ -95,6 +95,7 @@ This phase includes the development of the following tasks on our .vpp:
 On this phase the diagram's methods and classes will be generated in Eclipse by applying Forwarding Engineering:
 
 Client Application:
+
 <img width="316" height="236" alt="image" src="https://github.com/user-attachments/assets/8442705d-f346-48f5-a07a-7a156304f6d3" />
 
 
