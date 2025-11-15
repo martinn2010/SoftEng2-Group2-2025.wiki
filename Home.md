@@ -27,7 +27,7 @@ This wiki is where we organize, document, and showcase everything about our jour
 ### 🧑‍💻 Experts in GitHub
 | ALEJANDO ORTEGA MORENO | ECE MINA ÖRENLER |
 |:-----------------------:|:----------------:|
-| <img src="https://github.com/user-attachments/assets/063094f4-2081-45a8-b24e-b29dfbef29ef" width="180" height="180" style="object-fit: cover; border-radius: 10px;" /> | <img src="https://github.com/user-attachments/assets/577cb9ee-b41a-4e04-a6d2-65600a397e49" width="180" height="180" style="object-fit: cover; border-radius: 10px;" /> |
+| <img src="https://github.com/user-attachments/assets/063094f4-2081-45a8-b24e-b29dfbef29ef" width="180" height="180" style="object-fit: cover; border-radius: 10px;" /> | <img src="https://github.com/user-attachments/assets/577cb9ee-b41a-4e04-a6d2-65600a397e49" width="190" height="180" style="object-fit: cover; border-radius: 10px;" /> |
 | 📧 *Alejandro.Ortega5@alu.uclm.es* | 📧 *EceMina.Orenler1@alu.uclm.es* |
 
 ---
