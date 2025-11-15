@@ -160,7 +160,17 @@ The system must ensure accurate and relevant search results are retrieved from b
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| [To be filled] | [Date] | [Time] | [Time] | [Hours] | Implementation |
+| Mohamed Amin El Harradji Aoury | 13/11/2025 | 14:30 | 16:30 | 2h | Implementation|
+| Martín García Nieto Rodríguez | 13/11/2025 | 14:30 | 16:30 | 2h | Implementation|
+| Mohamed Amin El Harradji Aoury | 14/11/2025 | 10:00 | 12:00 | 2h | Implementation|
+| Martín García Nieto Rodríguez | 14/11/2025 | 10:00 | 12:00 | 2h | Implementation|
+
+On this phase the diagram's methods and classes will be generated in Eclipse by applying Forwarding Engineering:
+
+Client Application:
+Server Application:
+
+
 
 ---
 ## 🧪 Testing
