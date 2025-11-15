@@ -31,7 +31,7 @@ The system must ensure accurate and relevant search results are retrieved from b
 
 ---
 
-## 📝 Requirements
+##  Requirements
 
 ### Work Log
 
