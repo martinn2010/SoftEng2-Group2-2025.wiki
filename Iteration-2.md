@@ -74,21 +74,26 @@ The same for the Server Application:
 
 This phase includes the development of the following tasks on our .vpp:
 
-### Static View's Class Diagram (Client):
+### Static View Diagram (Client):
  
 <img width="845" height="387" alt="image" src="https://github.com/user-attachments/assets/b17fe78b-4ed6-40b2-9b6f-6513b4d8c0c7" />
 
 
-### Dynamic View's Class Diagram (Client):
+### Dynamic View Diagram (Client):
 <img width="1473" height="350" alt="image" src="https://github.com/user-attachments/assets/c0f903ea-1864-40ca-a21c-ffe248937305" />
 
-### Static View's Class Diagram (Server):
+### Static View Diagram (Server):
 <img width="845" height="387" alt="image" src="https://github.com/user-attachments/assets/1b84aa7f-97da-41de-84fd-e40504bd6964" />
 
-### Dynamic View's Class Diagram (Server):
+### Dynamic View Diagram (Server):
 <img width="845" height="387" alt="image" src="https://github.com/user-attachments/assets/2fc2faae-a15b-42ed-9132-627230909796" />
 
+
+---
+
+
 ## Design
+
 ### Work Log
 
 | Name | Date | Start Time | End Time | Duration | Phase |
@@ -97,19 +102,27 @@ This phase includes the development of the following tasks on our .vpp:
 | Javier Sobrino Ocaña | 13/11/2025 | 17:30 | 19:30 | 2h | Design |
 
 This phase includes the development of the following tasks on our .vpp:
-* Static View's Design Class Diagram (Client):
+### Static View's Design Class Diagram (Client):
+
 <img width="1571" height="646" alt="image" src="https://github.com/user-attachments/assets/a09ae99f-1605-430d-87cf-662bc1590ad6" />
 
-* Static View's Design Class Diagram (Server):
+
+### Static View's Design Class Diagram (Server):
+
 <img width="1401" height="647" alt="image" src="https://github.com/user-attachments/assets/1975afe0-073b-475b-b581-c8872252afc8" />
 
-* Dynamic View's Sequence Diagram (Client):
+###Dynamic View's Sequence Diagram (Client):
+
 <img width="1299" height="463" alt="image" src="https://github.com/user-attachments/assets/f5530e0e-6ee9-46e0-bd7a-2f2d7ae624af" />
 
-* Dynamic View's Sequence Diagram (Server):
+### Dynamic View's Sequence Diagram (Server):
+
 <img width="1062" height="819" alt="image" src="https://github.com/user-attachments/assets/82bb23fc-1fcd-49ed-b946-b5446ad08805" />
 
+---
+
 ## Implementation
+
 ### Work Log
 
 | Name | Date | Start Time | End Time | Duration | Phase |
@@ -119,14 +132,15 @@ This phase includes the development of the following tasks on our .vpp:
 
 On this phase the diagram's methods and classes will be generated in Eclipse by applying Forwarding Engineering:
 
-Client Application:
+### Client Application:
 
 <img width="316" height="236" alt="image" src="https://github.com/user-attachments/assets/8442705d-f346-48f5-a07a-7a156304f6d3" />
 
 
 
-Server Application:
+### Server Application:
 
+---
 
 ## Testing
 ### Work Log
@@ -138,11 +152,11 @@ Server Application:
 
 On this phase the implemented code will be tested making use of unitary tests:
 
-Client Application:
+### Client Application:
 
 <img width="357" height="215" alt="image" src="https://github.com/user-attachments/assets/4dc0af20-121e-44ca-b029-f0dfc738bbdb" />
 
 
-Server Application:
+### Server Application:
 
 
