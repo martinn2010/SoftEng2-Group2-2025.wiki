@@ -45,8 +45,7 @@ This wiki is where we organize, document, and showcase everything about our jour
 | 📧 *martin.garcia2@alu.uclm.es* | 📧 *javier.sobrino1@alu.uclm.es* | 📧 *Inci.Ocal1@alu.uclm.es* |
 
 ---
-<html>
-<body>
+
 <!--StartFragment--><h2 class="font-claude-response-heading text-text-100 mt-1 -mb-0.5">🛠️ Technologies and Tools Used</h2>
 <pre class="font-ui border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
 Category | Technology | Version | Purpose
@@ -60,7 +59,3 @@ Programming Language | Java | 8 | Client and server application development
 Build Tool | Maven | 3.9.9 | Project management and build automation
 Version Control | Git | 2.47 | Local version control
 Repository Hosting | GitHub | - | Remote repository, collaboration, wiki
-
-</pre><!--EndFragment-->
-</body>
-</html>
