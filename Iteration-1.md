@@ -31,7 +31,7 @@ The system must ensure accurate and relevant search results are retrieved from b
 
 ---
 
-##  Requirements 📝
+##  Requirements 
 
 ### Work Log
 
@@ -77,7 +77,7 @@ The system must ensure accurate and relevant search results are retrieved from b
 
 ---
 
-## 🔍 Analysis
+## Analysis
 
 ### Work Log
 
@@ -119,7 +119,7 @@ The system must ensure accurate and relevant search results are retrieved from b
 
 ---
 
-## 🎨 Design
+## Design
 
 ### Work Log
 
@@ -154,7 +154,7 @@ The system must ensure accurate and relevant search results are retrieved from b
 <img width="1489" height="702" alt="image" src="https://github.com/user-attachments/assets/a8463794-8112-42da-967c-ea8225d562e1" />
 
 
-## 💻 Implementation
+## Implementation
 
 ### Work Log
 
@@ -176,7 +176,7 @@ Server Application:
 
 
 ---
-## Testing 🧪 
+## Testing 
 
 ### Work Log
 
