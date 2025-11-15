@@ -188,3 +188,4 @@ On this phase the implemented code will be tested making use of unitary tests:
 <img width="353" height="437" alt="image" src="https://github.com/user-attachments/assets/666d7ccf-72e9-4957-8453-8d26be87c63a" />
 
 - Server Application:
+<img width="358" height="531" alt="image" src="https://github.com/user-attachments/assets/877b2a2e-8d94-4ff9-8285-6a1d7c71644c" />
