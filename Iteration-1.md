@@ -7,7 +7,7 @@
 ## 📋 Index
 
 - [Goal of the Iteration](#goal-of-the-iteration)
-- [Requirements 📝](#requirements)
+- [Requirements](#requirements)
 - [Analysis](#analysis)
 - [Design](#design)
 - [Implementation](#implementation)
