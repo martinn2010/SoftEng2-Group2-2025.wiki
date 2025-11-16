@@ -31,7 +31,7 @@ This Use Case will be used in both our **Client Application** (Desktop Applicati
 | Javier Sobrino Ocaña |  |  |  |  | Requirements |
 
 This phase includes the development of the following tasks on our .vpp:
-### Textual Analysis.
+### <u>Textual Analysis</u>
 
 ### Textual Analysis Client
 
