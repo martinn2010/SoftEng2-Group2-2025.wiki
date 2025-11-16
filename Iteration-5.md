@@ -147,8 +147,8 @@ On this phase the diagram's methods and classes will be generated in Eclipse by 
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Alejandro Ortega Moreno |  | 15:00 |  |  | Testing |
-| Javier Sobrino Ocaña |  | 09:00 | |  | Testing |
+| Alejandro Ortega Moreno |  |  |  |  | Testing |
+| Javier Sobrino Ocaña |  |  | |  | Testing |
 
 On this phase the implemented code will be tested making use of unitary tests:
 
