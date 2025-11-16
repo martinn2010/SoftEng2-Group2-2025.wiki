@@ -38,7 +38,7 @@ This phase includes the development of the following tasks on our .vpp:
 ### Textual Analysis Server 
 
 
-### Use Case Diagrams
+### <u>Use Case Diagrams</u>
 
 ### Use Case Diagram (Client):
 
