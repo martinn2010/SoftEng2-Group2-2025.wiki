@@ -27,8 +27,8 @@ This Use Case will be used in both our **Client Application** (Desktop Applicati
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Alejandro Ortega Moreno |  | 17:30 |  |  | Requirements |
-| Javier Sobrino Ocaña |  | 17:30 |  |  | Requirements |
+| Alejandro Ortega Moreno |  |  |  |  | Requirements |
+| Javier Sobrino Ocaña |  |  |  |  | Requirements |
 
 This phase includes the development of the following tasks on our .vpp:
 ### Textual Analysis.
