@@ -127,7 +127,7 @@ This phase includes the development of the following tasks on our .vpp:
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Alejandro Ortega Moreno | 15/11/2025 | 17:30 | 19:30 | 2h | Implementation |
+| Alejandro Ortega Moreno | 15/11/2025 | 9:00 | 14:00 | 5h | Implementation |
 | Javier Sobrino Ocaña | 15/11/2025 | 09:30 | 19:30 | 7h | Implementation |
 
 On this phase the diagram's methods and classes will be generated in Eclipse by applying Forwarding Engineering:
