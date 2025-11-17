@@ -106,6 +106,7 @@
 <img width="1553" height="612" alt="image" src="https://github.com/user-attachments/assets/b6cadc69-c018-4167-95fd-ca903aaa28f3" />
 
 ### Client Sequence Diagram:
+<img width="1308" height="756" alt="image" src="https://github.com/user-attachments/assets/b55e2096-c806-436f-ba08-de25df4ea3ae" />
 
 
 ### Server Sequence Diagram:
