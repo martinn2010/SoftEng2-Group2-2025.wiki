@@ -63,7 +63,7 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Basic Workflow (Client)
 
-<img width="1201" height="370" alt="image" src="https://github.com/user-attachments/assets/f96ef5d0-de76-4845-b355-010049e42b61" />
+<img width="1201" height="264" alt="image" src="https://github.com/user-attachments/assets/f96ef5d0-de76-4845-b355-010049e42b61" />
 
 
 ### Basic Workflow (Server)
