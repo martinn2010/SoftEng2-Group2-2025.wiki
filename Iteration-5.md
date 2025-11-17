@@ -47,6 +47,7 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Use Case Diagram (Client):
 
+<img width="830" height="467" alt="image" src="https://github.com/user-attachments/assets/aaa314ee-c5d2-4d8b-8610-6c243bf5905a" />
 
 
 **Description:** 
