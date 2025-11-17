@@ -14,25 +14,8 @@
 ---
 
 ## Goal of the Iteration
-Iteration 4 – **Use Case 19 (UC19): Create, update, and delete library user accounts**
-
-In this iteration, we develop Use Case 19 (UC19): Create, update, and delete library user accounts.
-This use case implements Functional Requirement FR-LIB-01 defined in Iteration #0.
-
-### Objective
-
-Allow library staff to manage user accounts in the system by supporting:
-
-Creating new user accounts by specifying basic information (name, ID, email, account type).
-
-Updating existing user accounts, including personal data, account type, and status.
-
-Deleting or deactivating user accounts when they are no longer needed or authorized.
-
-Ensuring that all user-account operations (creation, modification, deletion) are stored consistently and accessible from both the Client Application (Desktop) and the Server Application.
 
 ## Requierments
-
 ### Work Log
 
 | Name | Date | Start Time | End Time | Duration | Phase |
@@ -69,9 +52,13 @@ Client side:
 | Martín García Nieto Rodríguez | 13/11/2025 | 19:30 | 21:30 | 2h | Requirements |
 
 ### Static View - Client Diagram
+<img width="1072" height="184" alt="image" src="https://github.com/user-attachments/assets/15676be0-9636-421a-9f40-b045dc1d0ac3" />
+
 
 ### Static View - Server Diagram
 
 ### Dynamic View - Client Communication Diagram
+<img width="1091" height="349" alt="image" src="https://github.com/user-attachments/assets/c1118ff2-4917-48b1-b48e-e1447e5be89b" />
+
 
 ### Dynamic View - Server Communication Diagram
