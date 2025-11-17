@@ -75,3 +75,5 @@
 
 
 ### Dynamic View - Server Communication Diagram
+
+<img width="1181" height="375" alt="image" src="https://github.com/user-attachments/assets/54048939-f6ed-4cb6-8153-123bb22e1113" />
