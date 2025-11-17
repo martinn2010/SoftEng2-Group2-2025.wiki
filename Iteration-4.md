@@ -108,7 +108,7 @@
 
 
 ### Server Sequence Diagram:
-<img width="1509" height="821" alt="image" src="https://github.com/user-attachments/assets/fa464b2f-5803-4a5d-b42b-a128c6eaace2" />
+<img width="1577" height="798" alt="image" src="https://github.com/user-attachments/assets/58360848-ddbf-426d-a442-5ae598a772ad" />
 
 
 ## Implementation
