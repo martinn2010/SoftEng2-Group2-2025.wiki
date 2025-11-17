@@ -153,3 +153,4 @@ Client Application:
 
 Server Application:
 
+<img width="440" height="269" alt="image" src="https://github.com/user-attachments/assets/53f60862-8477-4a5f-9623-6a236b1c2a49" />
