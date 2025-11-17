@@ -50,7 +50,7 @@ This phase includes the development of the following tasks on our .vpp:
 <img width="830" height="467" alt="image" src="https://github.com/user-attachments/assets/aaa314ee-c5d2-4d8b-8610-6c243bf5905a" />
 
 
-**Description:** 
+**Description:** The client-side diagram shows the user interaction with the interface of managing bibliographical records: create, delete or update them
 
 ### Use Case Diagram (Server):
 
