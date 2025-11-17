@@ -15,10 +15,11 @@ This wiki is where we organize, document, and showcase everything about our jour
 
 ## 👥 Team Members GA.1.2
 
+
 ### 🧭 Coordinator and Secretary
 | FRANCISCO JAVIER YÉBENES CAZALLAS | MOHAMED AMIN EL HARRADJI AOURY |
 |:---------------------------------:|:-------------------------------:|
-| <img src="https://github.com/user-attachments/assets/6cf686d2-cf4d-4f35-8f73-510de00a27de" width="200" height="200" style="object-fit: cover; border-radius: 10px;" /> | <img src="https://github.com/user-attachments/assets/dcbeb774-3087-46cb-b85a-58cfb7b33f66" width="200" height="200" style="object-fit: cover; border-radius: 10px;" /> |
+| <img src="https://github.com/user-attachments/assets/6cf686d2-cf4d-4f35-8f73-510de00a27de" width="200" height="200" style="object-fit: cover; border-radius: 10px;" /> | <img src="https://github.com/user-attachments/assets/b2737b61-cb26-422a-b352-aff97ea25b69" width="200" height="200" style="object-fit: cover; border-radius: 10px;" /> |
 | **Coordinator** | **Secretary** |
 | 📧 *FcoJavier.Yebenes1@alu.uclm.es* | 📧 *Mohamed.Amin.Elharradji@alu.uclm.es* |
 
@@ -52,3 +53,7 @@ This wiki is where we organize, document, and showcase everything about our jour
 | **Build Tool** | Apache Maven | 3.9.9 | Project management and build automation |
 | **Version Control** | Git | 2.47+ | Local version control |
 | **Repository Hosting** | GitHub | - | Remote repository, collaboration, wiki |
+
+
+
+
