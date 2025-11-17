@@ -77,3 +77,79 @@
 ### Dynamic View - Server Communication Diagram
 
 <img width="1181" height="375" alt="image" src="https://github.com/user-attachments/assets/54048939-f6ed-4cb6-8153-123bb22e1113" />
+
+---
+
+## Design
+
+### Work Log
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| Mohamed Amin El Harradji Aoury | 17/11/2025 | 17:30 | 19:30 | 2h | Design |
+| Martín García Nieto Rodríguez | 17/11/2025 | 17:30 | 19:30 | 2h | Design |
+| Mohamed Amin El Harradji Aoury | 18/11/2025 | 10:30 | 12:30 | 2h | Design |
+| Martín García Nieto Rodríguez | 18/11/2025 | 10:30 | 12:30 | 2h | Design |
+
+**Total Design Hours:** 8 hours
+
+---
+
+### Client Class Diagram
+
+
+---
+
+### Server Class Diagram
+
+
+### Client Sequence Diagram:
+
+
+### Server Sequence Diagram:
+
+
+## Implementation
+
+### Work Log
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| Mohamed Amin El Harradji Aoury | 19/11/2025 | 14:30 | 16:30 | 2h | Implementation|
+| Martín García Nieto Rodríguez | 19/11/2025 | 14:30 | 16:30 | 2h | Implementation|
+| Mohamed Amin El Harradji Aoury | 20/11/2025 | 10:00 | 12:00 | 2h | Implementation|
+| Martín García Nieto Rodríguez | 20/11/2025 | 10:00 | 12:00 | 2h | Implementation|
+
+On this phase the diagram's methods and classes will be generated in Eclipse by applying Forwarding Engineering:
+
+Client Application:
+
+
+Server Application:
+
+
+
+
+
+---
+## Testing 
+
+### Work Log
+
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| Mohamed Amin El Harradji Aoury | 20/11/2025 | 17:30 | 18:30 | 1h | Testing |
+| Martín García Nieto Rodríguez | 20/11/2025 | 17:00 | 18:30 | 1h | Testing |
+| Mohamed Amin El Harradji Aoury | 21/11/2025 | 10:00 | 12:00 | 2h | Testing |
+| Martín García Nieto Rodríguez | 21/11/2025 | 10:00 | 12:00 | 2h | Testing |
+
+On this phase the implemented code will be tested making use of unitary tests:
+
+Client Application:
+
+
+
+
+Server Application:
+
