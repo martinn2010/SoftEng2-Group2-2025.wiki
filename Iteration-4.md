@@ -24,9 +24,11 @@
 | Martín García Nieto Rodríguez | 17/11/2025 | 17:30 | 19:30 | 2h | Requirements |
 
 ### Textual Analysis of the Use Case:
-Client
+Client:
 
 <img width="837" height="580" alt="image" src="https://github.com/user-attachments/assets/0ce18293-e329-44f7-b634-7e7c05f06386" />
+
+Server:
 
 ## Use case Diagrams
 Client Use Case Diagram:
