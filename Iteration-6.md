@@ -125,12 +125,10 @@ The objective is to allow system administrators to configure and manage integrat
 
 
 
----
-
 ### Server Class Diagram
 
 
-
+---
 ### Client Sequence Diagram:
 
 
