@@ -27,13 +27,15 @@ This Use Case will be used in both our **Client Application** (Desktop Applicati
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Alejandro Ortega Moreno | 17/11/2025 |  |  |  | Requirements |
+| Alejandro Ortega Moreno | 17/11/2025 | 10:00 | 13:00 | 3h | Requirements |
 | Javier Sobrino Ocaña | 17/11/2025 | 8:00 | 11:00 | 3h | Requirements |
 
 This phase includes the development of the following tasks on our .vpp:
 ### <u>Textual Analysis</u>
 
 ### Textual Analysis Client
+
+<img width="1840" height="608" alt="image" src="https://github.com/user-attachments/assets/1720c60d-352b-491c-b88d-fe25b6e8e141" />
 
 
 ### Textual Analysis Server
