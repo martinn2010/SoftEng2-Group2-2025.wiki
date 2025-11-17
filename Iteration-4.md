@@ -127,6 +127,7 @@
 On this phase the diagram's methods and classes will be generated in Eclipse by applying Forwarding Engineering:
 
 Client Application:
+<img width="419" height="285" alt="image" src="https://github.com/user-attachments/assets/f7abc360-6355-43ee-862f-30a6075730cf" />
 
 
 Server Application:
