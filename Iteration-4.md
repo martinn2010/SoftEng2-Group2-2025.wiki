@@ -153,6 +153,7 @@ On this phase the implemented code will be tested making use of unitary tests:
 
 Client Application:
 
+<img width="441" height="249" alt="image" src="https://github.com/user-attachments/assets/27897c30-1677-4c1d-9da2-c50c17f22dc7" />
 
 
 
