@@ -24,31 +24,31 @@
 | Martín García Nieto Rodríguez | 17/11/2025 | 17:30 | 19:30 | 2h | Requirements |
 
 ### Textual Analysis of the Use Case:
-Client:
+### Client:
 
 <img width="837" height="580" alt="image" src="https://github.com/user-attachments/assets/0ce18293-e329-44f7-b634-7e7c05f06386" />
 
-Server:
+### Server:
 
 <img width="1848" height="586" alt="image" src="https://github.com/user-attachments/assets/93774911-4ae5-45fb-be01-291d08f33cc1" />
 
 
 ## Use case Diagrams
-Client Use Case Diagram:
+### Client Use Case Diagram:
 
 <img width="519" height="202" alt="image" src="https://github.com/user-attachments/assets/e9459cc5-d797-43d4-9a1f-e2d36886c5d0" />
 
 
-Server Use Case Diagram:
+### Server Use Case Diagram:
 <img width="1014" height="368" alt="image" src="https://github.com/user-attachments/assets/71d641e0-8d99-4ef5-b9d8-949bc4230323" />
 
 
 ## Basic Workflow
-Client side:
+### Client side:
 
 <img width="1860" height="360" alt="image" src="https://github.com/user-attachments/assets/269d44fb-9647-4729-84ad-c79a58d50a9c" />
 
-Server side:
+### Server side:
 
 <img width="1736" height="628" alt="image" src="https://github.com/user-attachments/assets/cc9b694b-7b2e-4680-a911-5364b707a17a" />
 
@@ -67,6 +67,8 @@ Server side:
 
 
 ### Static View - Server Diagram
+<img width="1067" height="219" alt="image" src="https://github.com/user-attachments/assets/b6d2fd50-dece-45fb-a297-6d0e593f0a91" />
+
 
 ### Dynamic View - Client Communication Diagram
 <img width="1091" height="349" alt="image" src="https://github.com/user-attachments/assets/c1118ff2-4917-48b1-b48e-e1447e5be89b" />
