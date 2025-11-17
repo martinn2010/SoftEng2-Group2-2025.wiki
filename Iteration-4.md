@@ -48,6 +48,10 @@ Client side:
 
 <img width="1860" height="360" alt="image" src="https://github.com/user-attachments/assets/269d44fb-9647-4729-84ad-c79a58d50a9c" />
 
+Server side:
+
+<img width="1736" height="628" alt="image" src="https://github.com/user-attachments/assets/cc9b694b-7b2e-4680-a911-5364b707a17a" />
+
 
 ## Analisys
 
