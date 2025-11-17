@@ -102,6 +102,7 @@
 
 ### Server Class Diagram
 
+<img width="1502" height="590" alt="image" src="https://github.com/user-attachments/assets/fc234720-bace-487e-b6cb-d416ae7fe65b" />
 
 ### Client Sequence Diagram:
 
@@ -126,8 +127,6 @@ Client Application:
 
 
 Server Application:
-
-
 
 
 
