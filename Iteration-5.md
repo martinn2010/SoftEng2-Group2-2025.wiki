@@ -28,14 +28,17 @@ This Use Case will be used in both our **Client Application** (Desktop Applicati
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
 | Alejandro Ortega Moreno |  |  |  |  | Requirements |
-| Javier Sobrino Ocaña |  |  |  |  | Requirements |
+| Javier Sobrino Ocaña | 17/11/2025 | 9:00 |  |  | Requirements |
 
 This phase includes the development of the following tasks on our .vpp:
 ### <u>Textual Analysis</u>
 
 ### Textual Analysis Client
 
-### Textual Analysis Server 
+
+### Textual Analysis Server
+
+<img width="1840" height="608" alt="image" src="https://github.com/user-attachments/assets/74680c56-2ef1-4865-b303-c03cb0a2748a" />
 
 
 ### <u>Use Case Diagrams</u>
@@ -48,6 +51,7 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Use Case Diagram (Server):
 
+<img width="849" height="511" alt="image" src="https://github.com/user-attachments/assets/9b3a6a78-e4e2-473a-b219-5d7f46d07cca" />
 
 
 **Description:** The server-side diagram illustrates database query processing and result retrieval logic.
@@ -59,6 +63,8 @@ This phase includes the development of the following tasks on our .vpp:
 
 
 ### Basic Workflow (Server)
+
+<img width="957" height="264" alt="image" src="https://github.com/user-attachments/assets/202595e4-31b0-4327-877e-393a2fa6f0cd" />
 
 
 ---
@@ -77,16 +83,17 @@ This phase includes the development of the following tasks on our .vpp:
 ### Static View Diagram (Client):
  
 
-
-
 ### Dynamic View Diagram (Client):
 
 
 ### Static View Diagram (Server):
 
+<img width="1201" height="299" alt="image" src="https://github.com/user-attachments/assets/ab0a3b33-ebd2-494f-9fd3-358c8e800580" />
+
 
 ### Dynamic View Diagram (Server):
 
+<img width="1286" height="230" alt="image" src="https://github.com/user-attachments/assets/f944922e-134c-46f5-8282-dbd6fc70699f" />
 
 
 ---
@@ -105,10 +112,9 @@ This phase includes the development of the following tasks on our .vpp:
 ### Static View's Design Class Diagram (Client):
 
 
-
-
 ### Static View's Design Class Diagram (Server):
 
+<img width="1524" height="525" alt="image" src="https://github.com/user-attachments/assets/31e8c777-2bdb-4063-9948-505aa7cd67c2" />
 
 
 ###Dynamic View's Sequence Diagram (Client):
@@ -117,6 +123,7 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Dynamic View's Sequence Diagram (Server):
 
+<img width="1113" height="835" alt="image" src="https://github.com/user-attachments/assets/cee03e06-9897-4cb8-8824-75e784aca9ae" />
 
 
 ---
