@@ -23,18 +23,20 @@
 | Mohamed Amin El Harradji Aoury | 17/11/2025 | 17:30 | 19:30 | 2h | Requirements |
 | Martín García Nieto Rodríguez | 17/11/2025 | 17:30 | 19:30 | 2h | Requirements |
 
-### Textual Analysis of the Use Case
+### Textual Analysis of the Use Case:
 Client
 
 <img width="837" height="580" alt="image" src="https://github.com/user-attachments/assets/0ce18293-e329-44f7-b634-7e7c05f06386" />
 
 ## Use case Diagrams
-Client Use Case Diagram
+Client Use Case Diagram:
 
 <img width="519" height="202" alt="image" src="https://github.com/user-attachments/assets/e9459cc5-d797-43d4-9a1f-e2d36886c5d0" />
 
 
-Server Use Case Diagram
+Server Use Case Diagram:
+<img width="1014" height="368" alt="image" src="https://github.com/user-attachments/assets/71d641e0-8d99-4ef5-b9d8-949bc4230323" />
+
 
 ## Basic Workflow
 Client side:
