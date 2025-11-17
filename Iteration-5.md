@@ -1,4 +1,4 @@
-**WORK DONE BY :** **Javier AND Alejandro** 💪 
+**WORK DONE BY :** **`Javier AND Alejandro`** 💪
 
 ---
 
@@ -27,8 +27,8 @@ This Use Case will be used in both our **Client Application** (Desktop Applicati
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Alejandro Ortega Moreno |  |  |  |  | Requirements |
-| Javier Sobrino Ocaña | 17/11/2025 | 9:00 |  |  | Requirements |
+| Alejandro Ortega Moreno | 17/11/2025 |  |  |  | Requirements |
+| Javier Sobrino Ocaña | 17/11/2025 | 8:00 | 11:00 | 3h | Requirements |
 
 This phase includes the development of the following tasks on our .vpp:
 ### <u>Textual Analysis</u>
@@ -75,8 +75,8 @@ This phase includes the development of the following tasks on our .vpp:
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Alejandro Ortega Moreno |  |  |  |  | Analysis |
-| Javier Sobrino Ocaña |  |  |  |  | Analysis |
+| Alejandro Ortega Moreno | 17/11/2025 |  |  |  | Analysis |
+| Javier Sobrino Ocaña | 17/11/2025 | 11:30 | 14:30 | 3h | Analysis |
 
 This phase includes the development of the following tasks on our .vpp:
 
@@ -105,8 +105,8 @@ This phase includes the development of the following tasks on our .vpp:
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Alejandro Ortega Moreno |  |  |  |  |  |
-| Javier Sobrino Ocaña |  | |  |  |  |
+| Alejandro Ortega Moreno | 18/11/2025 |  |  |  | Design |
+| Javier Sobrino Ocaña | 18/11/2025 | 9:00 | 13:00 | 4h | Design |
 
 This phase includes the development of the following tasks on our .vpp:
 ### Static View's Design Class Diagram (Client):
@@ -134,8 +134,8 @@ This phase includes the development of the following tasks on our .vpp:
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Alejandro Ortega Moreno |  | |  |  | Implementation |
-| Javier Sobrino Ocaña |  |  |  |  | Implementation |
+| Alejandro Ortega Moreno | 20/11/2025 | |  |  | Implementation |
+| Javier Sobrino Ocaña | 20/11/2025 | 9:00 | 18:00 | 7h | Implementation |
 
 On this phase the diagram's methods and classes will be generated in Eclipse by applying Forwarding Engineering:
 
@@ -145,6 +145,7 @@ On this phase the diagram's methods and classes will be generated in Eclipse by 
 
 ### Server Application:
 
+<img width="338" height="246" alt="image" src="https://github.com/user-attachments/assets/15ce2639-f524-44bc-8913-8b9cc6971c39" />
 
 
 ---
@@ -154,8 +155,8 @@ On this phase the diagram's methods and classes will be generated in Eclipse by 
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Alejandro Ortega Moreno |  |  |  |  | Testing |
-| Javier Sobrino Ocaña |  |  | |  | Testing |
+| Alejandro Ortega Moreno | 21/11/2025 |  |  |  | Testing |
+| Javier Sobrino Ocaña | 21/11/2025 | 9:00 | 14:30 | 5h | Testing |
 
 On this phase the implemented code will be tested making use of unitary tests:
 
@@ -164,4 +165,6 @@ On this phase the implemented code will be tested making use of unitary tests:
 
 
 ### Server Application:
+
+<img width="353" height="250" alt="image" src="https://github.com/user-attachments/assets/ef761b4d-e3b7-450e-9fd7-fae46bf449f0" />
 
