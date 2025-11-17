@@ -50,7 +50,7 @@
 
 ### Server side:
 
-<img width="1736" height="628" alt="image" src="https://github.com/user-attachments/assets/cc9b694b-7b2e-4680-a911-5364b707a17a" />
+<img width="1888" height="373" alt="image" src="https://github.com/user-attachments/assets/5c7dffd1-e06f-42f4-a3ab-872d50c18fe6" />
 
 
 ## Analisys
