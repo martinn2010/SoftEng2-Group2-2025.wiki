@@ -20,7 +20,7 @@
 ## Textual Analysis of the Use Case
 Client
 
-<img width="1822" height="645" alt="image" src="https://github.com/user-attachments/assets/819c3ce6-05ef-435a-b3e3-d355c653189e" />
+<img width="837" height="580" alt="image" src="https://github.com/user-attachments/assets/0ce18293-e329-44f7-b634-7e7c05f06386" />
 
 ## Use case Diagrams
 Client Use Case Diagram
