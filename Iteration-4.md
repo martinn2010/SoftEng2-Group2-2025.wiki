@@ -18,7 +18,7 @@ Iteration 4 – UC19: Create, Update, Delete Library Users & Materials
 
 In this iteration, we implement Use Case 19 (UC19): Create, Update, Delete Library Users and Materials, which corresponds to Functional Requirement FR-LIB-19 defined in Iteration #0.
 
-## Objective
+### Objective
 
 Provide librarians with the ability to manage all library users and materials, including:
 
@@ -32,7 +32,7 @@ Delete users (only if they have no active loans)
 
 Manage user status (active, inactive)
 
-## Library Materials
+### Library Materials
 
 Add new materials (books, media, journals)
 
@@ -42,7 +42,7 @@ Delete materials from the catalog
 
 Manage material availability (available, loaned, archived)
 
-##  System Requirements
+###  System Requirements
 
 The system must ensure that all CRUD operations for users and materials are stored consistently and synchronized between both the Desktop Client and the Server Application.
 
