@@ -98,7 +98,6 @@
 ### Client Class Diagram
 
 
----
 
 ### Server Class Diagram
 
@@ -109,6 +108,7 @@
 
 
 ### Server Sequence Diagram:
+<img width="1509" height="821" alt="image" src="https://github.com/user-attachments/assets/fa464b2f-5803-4a5d-b42b-a128c6eaace2" />
 
 
 ## Implementation
