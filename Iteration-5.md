@@ -35,12 +35,12 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Textual Analysis Client
 
-<img width="1840" height="608" alt="image" src="https://github.com/user-attachments/assets/1720c60d-352b-491c-b88d-fe25b6e8e141" />
+<img width="1840" height="400" alt="image" src="https://github.com/user-attachments/assets/1720c60d-352b-491c-b88d-fe25b6e8e141" />
 
 
 ### Textual Analysis Server
 
-<img width="1840" height="608" alt="image" src="https://github.com/user-attachments/assets/74680c56-2ef1-4865-b303-c03cb0a2748a" />
+<img width="1840" height="400" alt="image" src="https://github.com/user-attachments/assets/74680c56-2ef1-4865-b303-c03cb0a2748a" />
 
 
 ### <u>Use Case Diagrams</u>
