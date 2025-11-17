@@ -40,3 +40,21 @@ Server Use Case Diagram
 Client side:
 
 <img width="1860" height="360" alt="image" src="https://github.com/user-attachments/assets/269d44fb-9647-4729-84ad-c79a58d50a9c" />
+
+
+## Analisys
+
+### Work Log
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| Mohamed Amin El Harradji Aoury | 13/11/2025 | 19:30 | 21:30 | 2h | Requirements |
+| Martín García Nieto Rodríguez | 13/11/2025 | 19:30 | 21:30 | 2h | Requirements |
+
+### Static View - Client Diagram
+
+### Static View - Server Diagram
+
+### Dynamic View - Client Communication Diagram
+
+### Dynamic View - Server Communication Diagram
