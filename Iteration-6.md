@@ -27,28 +27,27 @@ The objective is to allow system administrators to configure and manage integrat
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Francisco Javier Yébenes Cazallas |  |  |  |  | Requirements |
-| Inci Öcal                         |  |  |  |  | Requirements |
-| Ece Mina Örenler                  |  |  |  |  | Requirements |
+| Francisco Javier Yébenes Cazallas | 17/11/2025 | 17:00 | 17:30 | 30' | Requirements |
+| Inci Öcal                         | 17/11/2025 | 17:00 | 17:30 | 30' | Requirements |
+| Ece Mina Örenler                  | 17/11/2025 | 17:00 | 17:30 | 30' | Requirements |
 
 ### Textual Analysis of Use Case
+
 - Client textual analysis
+<img width="1826" height="503" alt="image" src="https://github.com/user-attachments/assets/f5323f63-ae1a-4a95-9d7c-39e59bc8a280" />
 
 -Server textual analysis
-
-
+<img width="1799" height="518" alt="image" src="https://github.com/user-attachments/assets/40473f41-26e1-41fd-b9e9-583826d68afc" />
 
 ### Use Case Diagrams
 
 #### Client Use Case Diagram
-
-
+<img width="641" height="463" alt="image" src="https://github.com/user-attachments/assets/f0994951-e664-49f0-895c-8f6b69a9bd26" />
 
 **Description:** The client-side diagram shows the user interaction with the search interface, including input validation and result display.
 
 #### Server Use Case Diagram
-
-
+<img width="673" height="500" alt="image" src="https://github.com/user-attachments/assets/36cdc3d9-5e2c-4344-93e2-f360886b2cd7" />
 
 **Description:** The server-side diagram illustrates database query processing and result retrieval logic.
 
@@ -57,12 +56,10 @@ The objective is to allow system administrators to configure and manage integrat
 ### Basic Workflow
 
 #### Client Side:
-
-
+<img width="1383" height="179" alt="image" src="https://github.com/user-attachments/assets/35d01116-6b31-421d-8020-187a3dbba0f2" />
 
 #### Server Side:
-
-
+<img width="1164" height="186" alt="image" src="https://github.com/user-attachments/assets/9d38c67e-afe8-4d02-93b8-b7abcf15f2ac" />
 
 ---
 
@@ -72,26 +69,24 @@ The objective is to allow system administrators to configure and manage integrat
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Francisco Javier Yébenes Cazallas |  |  |  |  | Analysis |
-| Inci Öcal                         |  |  |  |  | Analysis |
-| Ece Mina Örenler                  |  |  |  |  | Analysis |
+| Francisco Javier Yébenes Cazallas | 17/11/2025 | 17:30 | 18:30 | 1h | Analysis |
+| Inci Öcal                         | 17/11/2025 | 17:30 | 18:30 | 1h | Analysis |
+| Ece Mina Örenler                  | 17/11/2025 | 17:30 | 18:30 | 1h | Analysis |
 
 ### Static View - Client Diagram
-
-
+<img width="678" height="155" alt="image" src="https://github.com/user-attachments/assets/a4f0e1b0-cd0c-4854-ad7e-f94a1339f300" />
 
 ---
 
 ### Static View - Server Diagram
-
+<img width="414" height="122" alt="image" src="https://github.com/user-attachments/assets/6a678dee-79b2-4224-aecc-8be10332deeb" />
 
 ---
 
 ### Dynamic View - Communication Diagrams
 
 #### Client Application Communication Diagram
-
-
+<img width="791" height="192" alt="image" src="https://github.com/user-attachments/assets/68a4b3e2-af8a-4c89-b217-84133998e466" />
 
 **Description:** Shows the sequence of message exchanges between client components when performing a search operation.
 
@@ -100,6 +95,7 @@ The objective is to allow system administrators to configure and manage integrat
 
 
 #### Server Application Communication Diagram
+<img width="972" height="363" alt="image" src="https://github.com/user-attachments/assets/58d7ea88-606d-4d35-9066-b15dfb170193" />
 
 **Description:** Illustrates the server-side message flow for processing search requests.
 
