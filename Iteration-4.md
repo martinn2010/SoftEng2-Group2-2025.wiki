@@ -129,6 +129,7 @@ Client Application:
 
 Server Application:
 
+<img width="468" height="284" alt="image" src="https://github.com/user-attachments/assets/b2f703b8-e73f-42e1-8857-14ad96a9b86c" />
 
 
 ---
