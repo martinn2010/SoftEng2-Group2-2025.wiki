@@ -30,6 +30,9 @@ Client:
 
 Server:
 
+<img width="1848" height="586" alt="image" src="https://github.com/user-attachments/assets/93774911-4ae5-45fb-be01-291d08f33cc1" />
+
+
 ## Use case Diagrams
 Client Use Case Diagram:
 
