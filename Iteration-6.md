@@ -29,7 +29,7 @@ The objective is to allow system administrators to configure and manage integrat
 |------|------|------------|----------|----------|-------|
 | Francisco Javier Yébenes Cazallas | 17/11/2025 | 17:00 | 17:30 | 30' | Requirements |
 | Inci Öcal                         | 17/11/2025 | 17:00 | 17:30 | 30' | Requirements |
-| Ece Mina Örenler                  | 17/11/2025 | 17:00 | 17:30 | 30' | Requirements |
+| Ece Mina Örenler                  | 17/11/2025 | 17:00 | 18:00 | 1h  | Requirements |
 
 ### Textual Analysis of Use Case
 
@@ -69,9 +69,9 @@ The objective is to allow system administrators to configure and manage integrat
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Francisco Javier Yébenes Cazallas | 17/11/2025 | 17:30 | 18:30 | 1h | Analysis |
-| Inci Öcal                         | 17/11/2025 | 17:30 | 18:30 | 1h | Analysis |
-| Ece Mina Örenler                  | 17/11/2025 | 17:30 | 18:30 | 1h | Analysis |
+| Francisco Javier Yébenes Cazallas | 17/11/2025 | 18:00 | 19:00 | 1h | Analysis |
+| Inci Öcal                         | 17/11/2025 | 18:00 | 19:00 | 1h | Analysis |
+| Ece Mina Örenler                  | 17/11/2025 | 18:00 | 19:00 | 1h | Analysis |
 
 ### Static View - Client Diagram
 <img width="678" height="155" alt="image" src="https://github.com/user-attachments/assets/a4f0e1b0-cd0c-4854-ad7e-f94a1339f300" />
@@ -108,28 +108,24 @@ The objective is to allow system administrators to configure and manage integrat
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Francisco Javier Yébenes Cazallas |  |  |  |  | Analysis |
-| Inci Öcal                         |  |  |  |  | Analysis |
-| Ece Mina Örenler                  |  |  |  |  | Analysis |
-
-**Total Design Hours:** 8 hours
+| Francisco Javier Yébenes Cazallas | 18/11/2025 | 17:00 | 19:00 | 2h | Analysis |
+| Inci Öcal                         | 18/11/2025 | 17:00 | 19:00 | 2h | Analysis |
+| Ece Mina Örenler                  | 18/11/2025 | 17:00 | 19:00 | 1h | Analysis |
 
 ---
 
 ### Client Class Diagram
-
-
-
+<img width="1273" height="314" alt="image" src="https://github.com/user-attachments/assets/0cb7d084-bf19-4c77-9b21-8158f0dc052d" />
 
 ### Server Class Diagram
-
+<img width="1425" height="381" alt="image" src="https://github.com/user-attachments/assets/9993e2b1-f75c-412c-82d3-8ce85f919db4" />
 
 ---
 ### Client Sequence Diagram:
-
+<img width="1358" height="360" alt="image" src="https://github.com/user-attachments/assets/14b065c7-67dd-4a3a-ae7a-42b92a2843fc" />
 
 ### Server Sequence Diagram:
-
+<img width="1236" height="335" alt="image" src="https://github.com/user-attachments/assets/0c1bb475-0c06-4c36-85a4-198597084fa1" />
 
 
 ## 💻 Implementation
