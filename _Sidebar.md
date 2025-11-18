@@ -22,11 +22,12 @@
 - [Iteration 4](Iteration-4)
 - [Iteration 5](Iteration-5)
 - [Iteration 6](Iteration-6)
+
+
+🏗️ **Construction Phase**
 - [Iteration 7](Iteration-7)
 - [Iteration 8](Iteration-8)
 - [Iteration 9](Iteration-9)
-
-🏗️ **Construction Phase**
 
 ## 🗄️THEORITICAL-WORK
 
