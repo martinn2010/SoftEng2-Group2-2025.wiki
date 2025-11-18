@@ -167,13 +167,14 @@ On this phase the diagram's methods and classes will be generated in Eclipse by 
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Alejandro Ortega Moreno | 21/11/2025 |  |  |  | Testing |
+| Alejandro Ortega Moreno | 21/11/2025 | 15:00 | 21:00 | 6h | Testing |
 | Javier Sobrino Ocaña | 21/11/2025 | 9:00 | 14:30 | 5h | Testing |
 
 On this phase the implemented code will be tested making use of unitary tests:
 
 ### Client Application:
 
+<img width="338" height="318" alt="image" src="https://github.com/user-attachments/assets/d77a2494-7908-46c2-ba3d-397e1e5e959a" />
 
 
 ### Server Application:
