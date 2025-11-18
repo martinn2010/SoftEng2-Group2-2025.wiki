@@ -113,7 +113,7 @@ This phase includes the development of the following tasks on our .vpp:
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Alejandro Ortega Moreno | 18/11/2025 |  |  |  | Design |
+| Alejandro Ortega Moreno | 18/11/2025 | 11:00 | 14:00 | 3h | Design |
 | Javier Sobrino Ocaña | 18/11/2025 | 9:00 | 13:00 | 4h | Design |
 
 This phase includes the development of the following tasks on our .vpp:
@@ -129,6 +129,7 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Dynamic View's Sequence Diagram (Client):
 
+<img width="1113" height="700" alt="image" src="https://github.com/user-attachments/assets/330e23dc-aac4-4e7f-ab99-fdaa950b44ea" />
 
 
 ### Dynamic View's Sequence Diagram (Server):
