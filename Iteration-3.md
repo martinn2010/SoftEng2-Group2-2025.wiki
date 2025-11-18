@@ -38,9 +38,9 @@ The system must ensure that all operations related to study groups (creation, up
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Francisco Javier Yébenes Cazallas | 13/11/2025 | 17:30 | 18:00 | 30' | Requirements |
-| Inci Öcal                         | 13/11/2025 | 17:30 | 18:00 | 30' | Requirements |
-| Ece Mina Örenler                  | 13/11/2025 | 17:30 | 18:00 | 30' | Requirements |
+| Francisco Javier Yébenes Cazallas | 13/11/2025 | 16:00 | 18:00 | 2h | Requirements |
+| Inci Öcal                         | 13/11/2025 | 16:00 | 18:00 | 2h | Requirements |
+| Ece Mina Örenler                  | 13/11/2025 | 16:00 | 18:00 | 2h | Requirements |
 
 ### Textual Analysis of Use Case
 
@@ -84,9 +84,9 @@ The system must ensure that all operations related to study groups (creation, up
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Francisco Javier Yébenes Cazallas | 13/11/2025 | 18:00 | 19:00 | 1h | Analysis |
-| Inci Öcal                         | 13/11/2025 | 18:00 | 19:00 | 1h | Analysis |
-| Ece Mina Örenler                  | 13/11/2025 | 18:00 | 19:00 | 1h | Analysis |
+| Francisco Javier Yébenes Cazallas | 13/11/2025 | 18:00 | 20:00 | 2h | Analysis |
+| Inci Öcal                         | 13/11/2025 | 18:00 | 20:00 | 2h | Analysis |
+| Ece Mina Örenler                  | 13/11/2025 | 18:00 | 20:00 | 2h | Analysis |
 
 ### Static View - Client Diagram
 
@@ -125,9 +125,9 @@ The system must ensure that all operations related to study groups (creation, up
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Francisco Javier Yébenes Cazallas | 14/11/2025 | 9:00 | 12:00 | 3h | Analysis |
-| Inci Öcal                         | 14/11/2025 | 9:00 | 12:00 | 3h | Analysis |
-| Ece Mina Örenler                  | 14/11/2025 | 9:00 | 12:00 | 3h | Analysis |
+| Francisco Javier Yébenes Cazallas | 14/11/2025 | 9:00 | 10:00 | 1h | Analysis |
+| Inci Öcal                         | 14/11/2025 | 9:00 | 10:00 | 1h | Analysis |
+| Ece Mina Örenler                  | 14/11/2025 | 9:00 | 10:00 | 1h | Analysis |
 
 **Total Design Hours:** 8 hours
 
@@ -159,9 +159,9 @@ The system must ensure that all operations related to study groups (creation, up
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Francisco Javier Yébenes Cazallas | 15/11/2025 | 9:00 | 13:00 | 4h | Implementation |
-| Inci Öcal                         | 15/11/2025 | 9:00 | 13:00 | 4h | Implementation |
-| Ece Mina Örenler                  | 15/11/2025 | 9:00 | 13:00 | 4h | Implementation |
+| Francisco Javier Yébenes Cazallas | 15/11/2025 | 10:00 | 12:00 | 2h     | Implementation |
+| Inci Öcal                         | 15/11/2025 | 10:00 | 12:30 | 2h 30' | Implementation |
+| Ece Mina Örenler                  | 15/11/2025 | 10:00 | 12:30 | 2h 30' | Implementation |
 
 On this phase the diagram's methods and classes will be generated in Eclipse by applying Forwarding Engineering:
 
@@ -178,9 +178,9 @@ On this phase the diagram's methods and classes will be generated in Eclipse by 
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Francisco Javier Yébenes Cazallas | 15/11/2025 | 16:00 | 20:00 | 4h | Testing |
-| Inci Öcal                         | 15/11/2025 | 16:00 | 20:00 | 4h | Testing |
-| Ece Mina Örenler                  | 15/11/2025 | 16:00 | 20:00 | 4h | Testing |
+| Francisco Javier Yébenes Cazallas | 15/11/2025 | 16:00 | 18:00 | 2h | Testing |
+| Inci Öcal                         | 15/11/2025 | 16:00 | 17:00 | 1h | Testing |
+| Ece Mina Örenler                  | 15/11/2025 | 16:00 | 17:00 | 1h | Testing |
 
 On this phase the implemented code will be tested making use of unitary tests:
 
