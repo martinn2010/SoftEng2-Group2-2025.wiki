@@ -39,13 +39,13 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Textual Analysis Server
 
-
+<img width="1331" height="581" alt="image" src="https://github.com/user-attachments/assets/f77c795a-ce24-44a5-9f02-5b9651503b5d" />
 
 ### Use Case Diagrams
 
 ### Use Case Diagram (Client):
 
-<img width="600" height="427" alt="image" src="https://github.com/user-attachments/assets/3837e5b4-d825-4081-b351-ec9e474c404f" />
+<img width="1331" height="581" alt="image" src="https://github.com/user-attachments/assets/3837e5b4-d825-4081-b351-ec9e474c404f" />
 
 **Description:** The client-side diagram shows the user interaction with the search bibliograpthc material interface, with their respective course.
 
