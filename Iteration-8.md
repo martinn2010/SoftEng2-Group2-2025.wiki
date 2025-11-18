@@ -115,6 +115,9 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Dynamic View's Sequence Diagram (Server):
 
+<img width="1353" height="788" alt="image" src="https://github.com/user-attachments/assets/31d59289-b0bc-4623-8ace-f9fa3666d35f" />
+
+
 ---
 
 ## Implementation
@@ -132,6 +135,9 @@ On this phase the diagram's methods and classes will be generated in Eclipse by 
 
 ### Server Application:
 
+<img width="333" height="421" alt="image" src="https://github.com/user-attachments/assets/c9f87825-56b4-46dd-a3cd-932a35492764" />
+
+
 ---
 
 ## Testing
@@ -147,4 +153,7 @@ On this phase the implemented code will be tested making use of unitary tests:
 ### Client Application:
 
 ### Server Application:
+
+<img width="363" height="422" alt="image" src="https://github.com/user-attachments/assets/16dc8fe6-df47-4eab-95b1-6830f15e80e2" />
+
 
