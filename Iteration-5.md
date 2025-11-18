@@ -28,7 +28,8 @@ This Use Case will be used in both our **Client Application** (Desktop Applicati
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
 | Alejandro Ortega Moreno | 17/11/2025 | 10:00 | 13:00 | 3h | Requirements |
-| Javier Sobrino Ocaña | 17/11/2025 | 8:00 | 11:00 | 3h | Requirements |
+| Javier Sobrino Ocaña | 16/11/2025 | 8:00 | 10:00 | 2h | Requirements |
+| Javier Sobrino Ocaña | 17/11/2025 | 8:00 | 9:00 | 1h | Requirements |
 
 This phase includes the development of the following tasks on our .vpp:
 ### <u>Textual Analysis</u>
@@ -147,7 +148,7 @@ This phase includes the development of the following tasks on our .vpp:
 |------|------|------------|----------|----------|-------|
 | Alejandro Ortega Moreno | 19/11/2025 | 17:00| 20:00 | 3h | Implementation |
 | Javier Sobrino Ocaña | 20/11/2025 | 9:00 | 18:00 | 7h | Implementation |
-| Alejandro Ortega Moreno | 20/11/2025 | 15:00| 19:00 | 4h | Implementation |
+| Alejandro Ortega Moreno | 20/11/2025 | 15:00 | 19:00 | 4h | Implementation |
 
 On this phase the diagram's methods and classes will be generated in Eclipse by applying Forwarding Engineering:
 
