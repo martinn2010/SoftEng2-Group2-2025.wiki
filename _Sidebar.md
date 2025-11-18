@@ -3,7 +3,7 @@
 🏠 | [Home Page](Home)  
 🗓️ | [Meeting Minutes](🗣️🗓️History-of-Meetings)  
 🎨 | [Branching Design](🎨-Branching-design)  
-🧩 | [Components History](📁-Documents)  
+🧩 | [Project Documents](📁-Documents)  
 ⚙️ | [Configuration Managment](⚙️-Configuration-Managment)  
 💎 | [Quality Management](💎-Quality-Management)
 
