@@ -37,6 +37,8 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Textual Analysis Server
 
+<img width="1842" height="627" alt="image" src="https://github.com/user-attachments/assets/b4f55541-db1a-4680-931e-e96d6cc1e54f" />
+
 
 ### <u>Use Case Diagrams</u>
 
