@@ -158,8 +158,7 @@ On this phase the diagram's methods and classes will be generated in Eclipse by 
 
 ### Server Application:
 
-<img width="338" height="246" alt="image" src="https://github.com/user-attachments/assets/15ce2639-f524-44bc-8913-8b9cc6971c39" />
-
+<img width="328" height="447" alt="image" src="https://github.com/user-attachments/assets/fe8340ae-8dc1-4f2b-b558-a5253fd5f6ed" />
 
 ---
 
@@ -179,5 +178,5 @@ On this phase the implemented code will be tested making use of unitary tests:
 
 ### Server Application:
 
-<img width="353" height="250" alt="image" src="https://github.com/user-attachments/assets/ef761b4d-e3b7-450e-9fd7-fae46bf449f0" />
+<img width="367" height="446" alt="image" src="https://github.com/user-attachments/assets/bcc9589d-ea0d-4f69-8531-08ae1f9f541b" />
 
