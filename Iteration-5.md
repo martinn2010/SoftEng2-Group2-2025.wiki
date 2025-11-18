@@ -119,6 +119,8 @@ This phase includes the development of the following tasks on our .vpp:
 This phase includes the development of the following tasks on our .vpp:
 ### Static View's Design Class Diagram (Client):
 
+<img width="1558" height="683" alt="image" src="https://github.com/user-attachments/assets/2b75fb71-32fc-4d8f-9ad6-522bcb87f92a" />
+
 
 ### Static View's Design Class Diagram (Server):
 
