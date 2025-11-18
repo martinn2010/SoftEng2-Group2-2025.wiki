@@ -142,7 +142,7 @@ The system must ensure that all operations related to study groups (creation, up
 
 ### Server Class Diagram
 
-<img width="669" height="218" alt="image" src="https://github.com/user-attachments/assets/94c83a9e-78d0-46b5-87cb-337d369c2b8c" />
+<img width="1476" height="480" alt="image" src="https://github.com/user-attachments/assets/0a52469f-856a-42d9-802b-18f07a1061ac" />
 
 
 ### Client Sequence Diagram:
