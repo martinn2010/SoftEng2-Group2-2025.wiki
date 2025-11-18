@@ -32,19 +32,21 @@ This Use Case will be used in both our **Client Application** (Desktop Applicati
 | Javier Sobrino Ocaña | 24/11/2025 | 17:30 | 19:30 | 2h | Requirements |
 
 This phase includes the development of the following tasks on our .vpp:
-### Textual Analysis of Use Case (U8). 
-The same for the Server Application:
+### Textual Analysis Client
 
 
+### Textual Analysis Server
 
-### Use Case Diagrams
+
+### <u>Use Case Diagrams</u>
 
 ### Use Case Diagram (Client):
 
-**Description:** The client-side diagram shows the user interaction with the search bibliograpthc material interface, with their respective course.
 
+**Description:** The client-side diagram shows the user interaction with the interface of managing bibliographical records: create, delete or update them
 
 ### Use Case Diagram (Server):
+
 
 **Description:** The server-side diagram illustrates database query processing and result retrieval logic.
 
@@ -52,7 +54,9 @@ The same for the Server Application:
 
 ### Basic Workflow (Client)
 
+
 ### Basic Workflow (Server)
+
 
 ---
 
