@@ -129,8 +129,6 @@ The system must ensure that all operations related to study groups (creation, up
 | Inci Öcal                         | 14/11/2025 | 9:00 | 10:00 | 1h | Analysis |
 | Ece Mina Örenler                  | 14/11/2025 | 9:00 | 10:00 | 1h | Analysis |
 
-**Total Design Hours:** 8 hours
-
 ---
 
 ### Client Class Diagram
