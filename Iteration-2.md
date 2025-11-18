@@ -30,11 +30,14 @@ This Use Case will be used in both our **Client Application** (Desktop Applicati
 |------|------|------------|----------|----------|-------|
 | Alejandro Ortega Moreno | 13/11/2025 | 17:30 | 19:30 | 2h | Requirements |
 | Javier Sobrino Ocaña | 13/11/2025 | 17:30 | 20:30 | 3h | Requirements |
-
 This phase includes the development of the following tasks on our .vpp:
-### Textual Analysis of Use Case (U8). 
-The same for the Server Application:
+### <u>Textual Analysis</u>
+
+### Textual Analysis Client
+
 <img width="1400" height="400" alt="image" src="https://github.com/user-attachments/assets/7cdf2072-e005-4397-8811-40becba4609b" />
+
+### Textual Analysis Server
 
 
 
