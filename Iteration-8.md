@@ -49,6 +49,8 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Use Case Diagram (Server):
 
+<img width="949" height="543" alt="image" src="https://github.com/user-attachments/assets/9999677c-ed6a-4e79-a262-30eb16ee1038" />
+
 
 **Description:** The server-side diagram illustrates database query processing and result retrieval logic.
 
@@ -58,6 +60,8 @@ This phase includes the development of the following tasks on our .vpp:
 
 
 ### Basic Workflow (Server)
+
+<img width="987" height="265" alt="image" src="https://github.com/user-attachments/assets/7820f7d8-b6ac-4140-9a29-c08a52733e76" />
 
 
 ---
@@ -79,7 +83,12 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Static View Diagram (Server):
 
+<img width="1094" height="270" alt="image" src="https://github.com/user-attachments/assets/c091bc40-7575-4dcf-8684-dd4a67082778" />
+
+
 ### Dynamic View Diagram (Server):
+
+<img width="1597" height="271" alt="image" src="https://github.com/user-attachments/assets/365903f6-2c1d-4f70-8f17-145e9d2c51a3" />
 
 
 ---
@@ -98,6 +107,9 @@ This phase includes the development of the following tasks on our .vpp:
 ### Static View's Design Class Diagram (Client):
 
 ### Static View's Design Class Diagram (Server):
+
+<img width="1515" height="575" alt="image" src="https://github.com/user-attachments/assets/b89feb71-cdb8-4c9d-98ee-fea290196617" />
+
 
 ###Dynamic View's Sequence Diagram (Client):
 
