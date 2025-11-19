@@ -3,9 +3,9 @@
 
 |     | **Step1**                | **Step2**                | **Step3**                |
 |-----|---------------------------|---------------------------|---------------------------|
-| **P1** | Ale, Ece, Inci           | Amin, Fran               | Javito, Martin            |
-| **P2** | Amin, Fran               | Javito, Martin           | Ale, Ece, Inci            |
-| **P3** | Javito, Martin           | Ale, Ece, Inci           | Amin, Fran                |
+| **P1** | Alejandro, Ece, Inci           | Amin, Fran               | Javier, Martin            |
+| **P2** | Amin, Fran               | Javier, Martin           | Alejandro, Ece, Inci            |
+| **P3** | Javier, Martin           | Alejandro, Ece, Inci           | Amin, Fran                |
 
 ---
 
