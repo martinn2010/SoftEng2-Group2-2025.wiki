@@ -126,6 +126,9 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Dynamic View's Sequence Diagram (Client):
 
+<img width="1540" height="694" alt="image" src="https://github.com/user-attachments/assets/8ad4cf77-0a0e-4d8f-949c-f63eaea0e6cb" />
+
+
 ### Dynamic View's Sequence Diagram (Server):
 
 <img width="1353" height="788" alt="image" src="https://github.com/user-attachments/assets/31d59289-b0bc-4623-8ace-f9fa3666d35f" />
