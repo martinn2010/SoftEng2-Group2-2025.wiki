@@ -29,7 +29,7 @@
 - [Iteration 8](Iteration-)
 - [Iteration 9](Iteration-9)
 
-## 🗄️THEORITICAL-WORK
+## 🗄️THEORETICAL-WORK
 
-📊 | [Exercise 1](🎗️-🗄️-THEORITICAL-WORK)  
-📊 | [Exercise 2](🎗️-🗄️-THEORITICAL-WORK)
+📊 | [Exercise 1](🎗️-🗄️-THEORETICAL-WORK)  
+📊 | [Exercise 2](🎗️-🗄️-THEORETICAL-WORK)
