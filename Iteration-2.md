@@ -30,6 +30,8 @@ This Use Case will be used in both our **Client Application** (Desktop Applicati
 |------|------|------------|----------|----------|-------|
 | Alejandro Ortega Moreno | 13/11/2025 | 17:30 | 19:30 | 2h | Requirements |
 | Javier Sobrino Ocaña | 13/11/2025 | 17:30 | 20:30 | 3h | Requirements |
+
+
 This phase includes the development of the following tasks on our .vpp:
 ### <u>Textual Analysis</u>
 
