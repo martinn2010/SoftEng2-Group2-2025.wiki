@@ -47,7 +47,7 @@ This phase includes the development of the following tasks on our .vpp:
 ### Use Case Diagram (Client):
 
 
-**Description:** The client-side diagram shows the user interaction with the interface of managing bibliographical records: create, delete or update them
+**Description:** The client-side diagram shows the user interaction with the interface of the student that allows them to renew a library material
 
 ### Use Case Diagram (Server):
 
