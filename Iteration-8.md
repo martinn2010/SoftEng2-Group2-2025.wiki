@@ -46,13 +46,13 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Use Case Diagram (Client):
 
+<img width="870" height="496" alt="image" src="https://github.com/user-attachments/assets/ca29a52d-acaf-4547-b441-ccf0bf6ca5c6" />
 
 **Description:** The client-side diagram shows the user interaction with the interface of the student that allows them to renew  the loan of a library material
 
 ### Use Case Diagram (Server):
 
 <img width="949" height="350" alt="image" src="https://github.com/user-attachments/assets/9999677c-ed6a-4e79-a262-30eb16ee1038" />
-
 
 **Description:** The server-side diagram illustrates database query processing and result retrieval logic.
 
