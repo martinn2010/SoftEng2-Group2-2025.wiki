@@ -34,7 +34,7 @@ This Use Case will be used in both our **Client Application** (Desktop Applicati
 This phase includes the development of the following tasks on our .vpp:
 ### Textual Analysis Client
 
-<img width="1843" height="641" alt="image" src="https://github.com/user-attachments/assets/94cf647d-20eb-4e66-8501-1ee5e2394c64" />
+<img width="1843" height="350" alt="image" src="https://github.com/user-attachments/assets/94cf647d-20eb-4e66-8501-1ee5e2394c64" />
 
 
 ### Textual Analysis Server
