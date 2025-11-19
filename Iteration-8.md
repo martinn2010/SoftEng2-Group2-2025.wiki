@@ -28,7 +28,7 @@ This Use Case will be used in both our **Client Application** (Desktop Applicati
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Alejandro Ortega Moreno | 24/11/2025 | 17:30 | 19:30 | 2h | Requirements |
+| Alejandro Ortega Moreno | 24/11/2025 | 16:30 | 20:30 | 4h | Requirements |
 | Javier Sobrino Ocaña | 24/11/2025 | 17:30 | 19:30 | 2h | Requirements |
 
 This phase includes the development of the following tasks on our .vpp:
@@ -39,7 +39,7 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Textual Analysis Server
 
-<img width="1842" height="627" alt="image" src="https://github.com/user-attachments/assets/b4f55541-db1a-4680-931e-e96d6cc1e54f" />
+<img width="1842" height="350" alt="image" src="https://github.com/user-attachments/assets/b4f55541-db1a-4680-931e-e96d6cc1e54f" />
 
 
 ### <u>Use Case Diagrams</u>
@@ -51,7 +51,7 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Use Case Diagram (Server):
 
-<img width="949" height="543" alt="image" src="https://github.com/user-attachments/assets/9999677c-ed6a-4e79-a262-30eb16ee1038" />
+<img width="949" height="350" alt="image" src="https://github.com/user-attachments/assets/9999677c-ed6a-4e79-a262-30eb16ee1038" />
 
 
 **Description:** The server-side diagram illustrates database query processing and result retrieval logic.
