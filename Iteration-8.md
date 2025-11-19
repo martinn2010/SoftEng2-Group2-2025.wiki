@@ -16,7 +16,7 @@ WORK DONE BY : Javier AND Alejandro 💪
 ---
 
 ## 🎯 Goal of the Iteration
-In the iteration 8 we will develop the mapped Use Case to this iteration. This Use case is **Renew loans of library materials**. This is done by the student.
+In the iteration 8 we will develop the mapped Use Case to this iteration. This Use case is **UC3** : **Renew loans of library materials**. This is done by the student.
 
 This Use Case will be used in both our **Client Application** (Desktop Application) and our **Server Application**. As this iteration is part of Elaboration Phase, this Use Case is one of the most critical ones.
 
