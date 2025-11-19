@@ -1,6 +1,5 @@
-## Work Distribution
 
-## Theoretical Work 2 – Groups
+## Ecercise 2 Work Distribution – Groups
 
 |     | **Step1**                | **Step2**                | **Step3**                |
 |-----|---------------------------|---------------------------|---------------------------|
