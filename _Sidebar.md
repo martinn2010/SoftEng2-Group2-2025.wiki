@@ -31,5 +31,5 @@
 
 ## 🗄️THEORETICAL-WORK
 
-📊 | [Exercise 1](🎗️🗄️ Exercise1)  
-📊 | [Exercise 2](🎗️-🗄️-THEORETICAL-WORK - Exercise2)
+📊 | [Exercise 1](🎗️🗄️ Exercise1)   
+📊 | [Exercise 2](🎗️🗄️ Exercise2)
