@@ -134,17 +134,17 @@ The objective is to allow system administrators to configure and manage integrat
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Francisco Javier Yébenes Cazallas |  |  |  |  | Implementation |
-| Inci Öcal                         |  |  |  |  | Implementation |
-| Ece Mina Örenler                  |  |  |  |  | Implementation |
+| Francisco Javier Yébenes Cazallas | 20/11/2025 | 10:00 | 14:00 | 4h | Implementation |
+| Inci Öcal                         | 20/11/2025 | 10:00 | 13:00 | 3h | Implementation |
+| Ece Mina Örenler                  | 20/11/2025 | 10:00 | 13:00 | 3h | Implementation |
 
 On this phase the diagram's methods and classes will be generated in Eclipse by applying Forwarding Engineering:
 
 - Client Application:
-
+<img width="344" height="275" alt="image" src="https://github.com/user-attachments/assets/fba50fbc-bbd0-41ff-b3e0-9de1e0b7171a" />
 
 - Server Application:
-
+<img width="325" height="275" alt="image" src="https://github.com/user-attachments/assets/b75be8a0-89ad-4ddc-aa4b-d228faa22130" />
 
 ---
 ## 🧪 Testing
