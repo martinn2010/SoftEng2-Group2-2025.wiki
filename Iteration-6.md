@@ -153,14 +153,14 @@ On this phase the diagram's methods and classes will be generated in Eclipse by 
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Francisco Javier Yébenes Cazallas |  |  |  |  | Testing |
-| Inci Öcal                         |  |  |  |  | Testing |
-| Ece Mina Örenler                  |  |  |  |  | Testing |
+| Francisco Javier Yébenes Cazallas | 20/11/2025 | 10:00 | 12:30 | 2h 30'| Testing |
+| Inci Öcal                         | 20/11/2025 | 10:00 | 12:30 | 2h 30'| Testing |
+| Ece Mina Örenler                  | 20/11/2025 | 10:00 | 12:00 | 2h    | Testing |
 
 On this phase the implemented code will be tested making use of unitary tests:
 
 - Client Application:
-
+<img width="345" height="275" alt="image" src="https://github.com/user-attachments/assets/6454037a-3965-407f-9fc8-c7ed0de898b3" />
 
 - Server Application:
-
+<img width="332" height="269" alt="image" src="https://github.com/user-attachments/assets/ca94f7e5-24a3-4fac-b794-d55f97ffc0bb" />
