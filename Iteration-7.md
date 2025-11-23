@@ -14,9 +14,10 @@
 ---
 
 ## Goal of the Iteration
-Iteration 7 – UC03: Reserve Library Materials 
+Iteration 7 – UC02: Reserve Library Materials 
 
-In this iteration, we implement the Use Case Reserve Library Materials, which corresponds to Functional Requirement FR-LIB-XX (defined in Iteration #0). 
+In this iteration, we implement the Use Case Reserve Library Materials, which corresponds to Functional Requirement FR-LIB-02(defined in Iteration #0).
+ 
 ### Objective
 
 Enable library users to reserve materials that are currently unavailable (loaned out). The system must allow: 
