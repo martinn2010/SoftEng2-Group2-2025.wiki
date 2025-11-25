@@ -18,7 +18,7 @@
 In this iteration, we develop Use Case 5 (UC05): Access electronic resources (databases, e-books, etc) with appropriate rights management 
 This use case implements Functional Requirement FR-EST-05 Students (FR-EST-05) defined in Iteration #0.
 
-Objective
+### Objective
 
 Allow students to access electronic academic resources—such as databases, e-books, journals, and digital collections—while ensuring proper rights management and secure authentication. This includes:
 - Retrieving the list of electronic resources available to the student based on their institutional permissions
