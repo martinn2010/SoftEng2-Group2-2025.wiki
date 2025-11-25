@@ -69,6 +69,9 @@ A user cannot reserve the same material multiple times simultaneously.
 ### Textual Analysis of the Use Case:
 ### Client:
 
+<img width="1088" height="660" alt="image" src="https://github.com/user-attachments/assets/7f9beeb3-5628-422f-8f53-dc7c5f95657d" />
+
+
 ### Server:
 
 <img width="1322" height="539" alt="image" src="https://github.com/user-attachments/assets/4b33d0d2-de64-4e44-95eb-3523ab1d9232" />
@@ -77,6 +80,8 @@ A user cannot reserve the same material multiple times simultaneously.
 ## Use case Diagrams
 ### Client Use Case Diagram:
 
+<img width="565" height="226" alt="image" src="https://github.com/user-attachments/assets/beef8913-0c5b-4884-b617-8e4ed338315f" />
+
 
 
 ### Server Use Case Diagram:
@@ -84,6 +89,8 @@ A user cannot reserve the same material multiple times simultaneously.
 
 ## Basic Workflow
 ### Client side:
+
+<img width="802" height="190" alt="image" src="https://github.com/user-attachments/assets/ca0c2164-dfde-4101-b6b9-a121df037d07" />
 
 
 ### Server side:
@@ -100,11 +107,16 @@ A user cannot reserve the same material multiple times simultaneously.
 
 ### Static View - Client Diagram
 
+<img width="761" height="143" alt="image" src="https://github.com/user-attachments/assets/4e2cb566-3dde-410c-9942-e086056864d2" />
+
+
 ### Static View - Server Diagram
 <img width="1135" height="548" alt="image" src="https://github.com/user-attachments/assets/fe4c633d-eaa3-4028-acf7-4cbbb95883b2" />
 
 
 ### Dynamic View - Client Communication Diagram
+
+<img width="846" height="370" alt="image" src="https://github.com/user-attachments/assets/9caa3d78-cd78-4fb8-a2ed-af9d52e4447e" />
 
 
 ### Dynamic View - Server Communication Diagram
@@ -132,12 +144,16 @@ A user cannot reserve the same material multiple times simultaneously.
 
 ### Client Class Diagram
 
+<img width="1382" height="397" alt="image" src="https://github.com/user-attachments/assets/90403165-666f-428d-b57a-c6d12b076042" />
+
 
 ### Server Class Diagram
 <img width="1685" height="660" alt="image" src="https://github.com/user-attachments/assets/5626890e-887a-46c2-9b0c-0b7addc4c1a5" />
 
 
 ### Client Sequence Diagram:
+
+<img width="1177" height="545" alt="image" src="https://github.com/user-attachments/assets/95808fd8-aff9-4fa9-adb7-2a54c36a0444" />
 
 
 ### Server Sequence Diagram:
