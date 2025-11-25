@@ -126,4 +126,63 @@ A user cannot reserve the same material multiple times simultaneously.
 
 **Total Design Hours:** 8 hours
 
+
+
 ---
+
+### Client Class Diagram
+
+
+### Server Class Diagram
+<img width="1685" height="660" alt="image" src="https://github.com/user-attachments/assets/5626890e-887a-46c2-9b0c-0b7addc4c1a5" />
+
+
+### Client Sequence Diagram:
+
+
+### Server Sequence Diagram:
+<img width="1372" height="676" alt="image" src="https://github.com/user-attachments/assets/eae6a746-0818-41a3-9c71-0065c50b8fb9" />
+
+
+## Implementation
+
+### Work Log
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| Mohamed Amin El Harradji Aoury | 27/11/2025 | 14:30 | 16:30 | 2h | Implementation|
+| Martín García Nieto Rodríguez | 27/11/2025 | 14:30 | 16:30 | 2h | Implementation|
+| Mohamed Amin El Harradji Aoury | 28/11/2025 | 10:00 | 12:00 | 2h | Implementation|
+| Martín García Nieto Rodríguez | 28/11/2025 | 10:00 | 12:00 | 2h | Implementation|
+
+On this phase the diagram's methods and classes will be generated in Eclipse by applying Forwarding Engineering:
+
+Client Application:
+
+
+
+Server Application:
+
+
+---
+## Testing 
+
+### Work Log
+
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| Mohamed Amin El Harradji Aoury | 27/11/2025 | 17:30 | 18:30 | 1h | Testing |
+| Martín García Nieto Rodríguez | 27/11/2025 | 17:00 | 18:30 | 1h | Testing |
+| Mohamed Amin El Harradji Aoury | 28/11/2025 | 10:00 | 12:00 | 2h | Testing |
+| Martín García Nieto Rodríguez | 28/11/2025 | 10:00 | 12:00 | 2h | Testing |
+
+On this phase the implemented code will be tested making use of unitary tests:
+
+Client Application:
+
+
+
+
+Server Application:
+
