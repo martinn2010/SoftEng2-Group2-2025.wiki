@@ -94,7 +94,7 @@ A user cannot reserve the same material multiple times simultaneously.
 
 
 ### Server side:
-<img width="1323" height="528" alt="image" src="https://github.com/user-attachments/assets/7aefc408-a57e-4f61-9a85-781cb285827a" />
+<img width="1527" height="230" alt="image" src="https://github.com/user-attachments/assets/c817d102-8b3e-42bc-9ae0-c2755901fd88" />
 
 ## Analisys
 
@@ -121,7 +121,7 @@ A user cannot reserve the same material multiple times simultaneously.
 
 ### Dynamic View - Server Communication Diagram
 
-<img width="1018" height="535" alt="image" src="https://github.com/user-attachments/assets/ea8146cb-1878-4a13-802c-b60f2a5b4374" />
+<img width="1003" height="278" alt="image" src="https://github.com/user-attachments/assets/2fe3ebbe-862e-4a09-9ef9-682d8b711529" />
 
 ---
 
