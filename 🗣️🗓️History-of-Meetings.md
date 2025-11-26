@@ -449,3 +449,58 @@ For detailed documentation of each iteration's RADIT phases, diagrams, and imple
 
 **Date:** November 20, 2025 at 17:00  
 **Purpose:** Mid-iteration review and progress check for iteration 4, 5 and 6.
+# Meeting 20: Iteration Review & Start of Theoretical Work II
+
+## Date
+November 20, 2025
+
+## Time
+17:00 – 20:00
+
+## Location
+In-Person
+
+**Location:** In-Person
+
+**Attendees:** 
+- Francisco Javier Yébenes Cazallas 
+- Mohamed Amin El Harradji Aoury 
+- Martín García Nieto Rodríguez 
+- Alejandro Ortega Moreno 
+- Javier Sobrino Ocaña 
+- Inci Öcal 
+- Ece Mina Örenler 
+
+
+
+---
+
+## Objectives
+- Review and update **Iterations 4, 5, and 6**  
+- Begin work on the **Second Theoretical Work**  
+- Continue collaboration in the previously formed pairs  
+- Create repositories for each pair to manage the theoretical work
+
+---
+
+## Meeting Summary
+The team completed a thorough revision of **Iteration 4**, **Iteration 5**, and **Iteration 6**, correcting documentation inconsistencies and noting improvements. After the review, the group started the **Second Theoretical Work**, working in the same pairs as before. Each pair created a dedicated repository to organise their progress and allow parallel development of written sections and diagrams.
+
+
+---
+
+## Completed Activities
+- Reviewed and updated iterations **4**, **5**, and **6**.  
+- Identified missing details and updated documentation.  
+- Started drafting the **Second Theoretical Work**.  
+- Confirmed pair assignments and created per-pair repositories.  
+- Agreed on a parallel workflow to speed up delivery.
+
+
+---
+### Next Meeting
+
+**Date:** November 27, 2025 at 17:00  
+**Purpose:** Mid-iteration review and progress check for iteration 7, 8 and 9 and also for Second Theoretical Work.
+
+
