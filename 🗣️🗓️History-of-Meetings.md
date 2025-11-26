@@ -449,7 +449,8 @@ For detailed documentation of each iteration's RADIT phases, diagrams, and imple
 
 **Date:** November 20, 2025 at 17:00  
 **Purpose:** Mid-iteration review and progress check for iteration 4, 5 and 6.
-# Meeting 20: Iteration Review & Start of Theoretical Work II
+
+## Meeting 7: Iteration Review & Start of Theoretical Work II
 
 ## Date
 November 20, 2025
@@ -496,6 +497,23 @@ The team completed a thorough revision of **Iteration 4**, **Iteration 5**, and 
 - Confirmed pair assignments and created per-pair repositories.  
 - Agreed on a parallel workflow to speed up delivery.
 
+## Work Organization for Theoretical Work II
+
+## Ecercise 2 Work Distribution – Groups
+
+|     | **Step1**                | **Step2**                | **Step3**                |
+|-----|---------------------------|---------------------------|---------------------------|
+| **P1** | Alejandro, Ece, Inci           | Amin, Fran               | Javier, Martin            |
+| **P2** | Amin, Fran               | Javier, Martin           | Alejandro, Ece, Inci            |
+| **P3** | Javier, Martin           | Alejandro, Ece, Inci           | Amin, Fran                |
+
+---
+
+## Testing Repositories
+
+| Repository P1 | Repository P2 | Repository P3 |
+|:-------------:|:-------------:|:-------------:|
+| [![GitHub](https://img.icons8.com/ios-filled/100/github.png)](https://github.com/martinn2010/ISO2_2025-Group1.2-Testing-P1.git) | [![GitHub](https://img.icons8.com/ios-filled/100/github.png)](https://github.com/martinn2010/ISO2_2025-Group1.2-Testing-P2.git) | [![GitHub](https://img.icons8.com/ios-filled/100/github.png)](https://github.com/martinn2010/ISO2_2025-Group1.2-Testing-P3.git) |
 
 ---
 ### Next Meeting
