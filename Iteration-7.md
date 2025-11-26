@@ -85,7 +85,7 @@ A user cannot reserve the same material multiple times simultaneously.
 
 
 ### Server Use Case Diagram:
-<img width="1013" height="520" alt="image" src="https://github.com/user-attachments/assets/a775e88d-52f3-4679-999f-f3f98dfab01f" />
+<img width="934" height="523" alt="image" src="https://github.com/user-attachments/assets/8be83561-11e2-4f17-af2e-57a044ab1e46" />
 
 ## Basic Workflow
 ### Client side:
