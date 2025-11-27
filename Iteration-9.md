@@ -153,17 +153,17 @@ The system must ensure that all operations related to electronic resource access
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Francisco Javier Yébenes Cazallas |  |  |  |  | Implementation |
-| Inci Öcal                         |  |  |  |  | Implementation |
-| Ece Mina Örenler                  |  |  |  |  | Implementation |
+| Francisco Javier Yébenes Cazallas | 27/11/2025 | 8:00 | 11:00 | 3h | Implementation |
+| Inci Öcal                         | 27/11/2025 | 8:00 | 10:00 | 2h | Implementation |
+| Ece Mina Örenler                  | 27/11/2025 | 8:00 | 10:00 | 2h | Implementation |
 
 On this phase the diagram's methods and classes will be generated in Eclipse by applying Forwarding Engineering:
 
 - Client Application:
-
+<img width="340" height="272" alt="image" src="https://github.com/user-attachments/assets/21d6591d-249f-4262-a6ba-0772cd43c91c" />
 
 - Server Application:
-
+<img width="312" height="274" alt="image" src="https://github.com/user-attachments/assets/0daa7c35-e793-411d-b1cb-f47cd95c53a7" />
 
 ---
 ## 🧪 Testing
