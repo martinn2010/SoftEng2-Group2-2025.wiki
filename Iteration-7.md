@@ -178,6 +178,8 @@ Client Application:
 
 
 Server Application:
+
+
 <img width="392" height="284" alt="image" src="https://github.com/user-attachments/assets/f89cce1b-0a9e-4b3b-9e09-939cd2fa85ba" />
 
 
@@ -202,5 +204,7 @@ Client Application:
 
 
 Server Application:
+
+
 <img width="407" height="265" alt="image" src="https://github.com/user-attachments/assets/18ef79f4-3a51-4579-8b47-1ab24c5d8efd" />
 
