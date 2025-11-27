@@ -48,7 +48,7 @@ The system must ensure that all operations related to bibliographic resources (c
 <img width="1780" height="560" alt="image" src="https://github.com/user-attachments/assets/6392ff2c-91ac-4cfc-80bb-82c448864bcd" />
 
 -Server textual analysis
-
+<img width="1793" height="546" alt="image" src="https://github.com/user-attachments/assets/c9e700ff-bb05-4a0a-a2b3-6853a0cf62bf" />
 
 ### Use Case Diagrams
 
@@ -69,10 +69,8 @@ The system must ensure that all operations related to bibliographic resources (c
 #### Client Side:
 <img width="1031" height="303" alt="image" src="https://github.com/user-attachments/assets/494f89c3-4b25-488e-9de7-872618aedf9f" />
 
-
 #### Server Side:
-
-
+<img width="867" height="206" alt="image" src="https://github.com/user-attachments/assets/01027239-bcc0-4322-afdf-d81dcb3e6824" />
 
 ---
 
