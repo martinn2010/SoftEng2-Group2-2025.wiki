@@ -38,6 +38,8 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Textual Analysis Server
 
+<img width="1842" height="710" alt="image" src="https://github.com/user-attachments/assets/b976d74b-d4ae-4b32-a6fa-8818bfe7d40e" />
+
 
 ### <u>Use Case Diagrams</u>
 
@@ -47,6 +49,8 @@ This phase includes the development of the following tasks on our .vpp:
 **Description:** The client-side diagram shows the user interaction with the interface of the student that allows them to renew  the loan of a library material
 
 ### Use Case Diagram (Server):
+
+<img width="909" height="573" alt="image" src="https://github.com/user-attachments/assets/af9b16bf-b98e-4889-8b0a-3a8ea089ac03" />
 
 
 **Description:** The server-side diagram illustrates database query processing and result retrieval logic.
@@ -58,6 +62,7 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Basic Workflow (Server)
 
+<img width="1088" height="341" alt="image" src="https://github.com/user-attachments/assets/7ca16e4c-31e3-4f38-b70d-3d6029a10810" />
 
 ---
 
@@ -80,8 +85,12 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Static View Diagram (Server):
 
+<img width="833" height="438" alt="image" src="https://github.com/user-attachments/assets/84056f48-6b71-4511-a832-178c583b9523" />
+
 
 ### Dynamic View Diagram (Server):
+
+<img width="1365" height="539" alt="image" src="https://github.com/user-attachments/assets/147ac585-5671-401b-a4aa-9f13c0ed4c10" />
 
 
 ---
@@ -102,11 +111,15 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Static View's Design Class Diagram (Server):
 
+<img width="1364" height="606" alt="image" src="https://github.com/user-attachments/assets/02d0da8f-e5b1-4211-a160-72ceec7d2d0e" />
+
 
 ### Dynamic View's Sequence Diagram (Client):
 
 
 ### Dynamic View's Sequence Diagram (Server):
+
+<img width="1305" height="784" alt="image" src="https://github.com/user-attachments/assets/95da6918-bb3b-419c-9e68-c4f0fbce0df8" />
 
 
 ---
