@@ -69,6 +69,7 @@ The system must ensure that all space reservation operations are stored consiste
 
 ### Client:
 
+<img width="1576" height="653" alt="image" src="https://github.com/user-attachments/assets/5d68f9f3-3547-4f62-a557-6562bdd42efa" />
 
 
 ### Server:
@@ -80,6 +81,7 @@ The system must ensure that all space reservation operations are stored consiste
 
 ### Client Use Case Diagram:
 
+<img width="875" height="556" alt="image" src="https://github.com/user-attachments/assets/f10887bb-f5dd-466b-800b-84ec77d827c1" />
 
 
 ### Server Use Case Diagram:
@@ -89,6 +91,8 @@ The system must ensure that all space reservation operations are stored consiste
 ### Basic Workflow
 
 ### Client side:
+
+<img width="917" height="196" alt="image" src="https://github.com/user-attachments/assets/ff65d10a-abb2-4c63-9948-527e61b93e02" />
 
 
 ### Server side:
@@ -106,12 +110,16 @@ The system must ensure that all space reservation operations are stored consiste
 
 ### Static View - Client Diagram
 
+<img width="1177" height="252" alt="image" src="https://github.com/user-attachments/assets/2f1f3803-01e3-48bf-8939-7019b7d7eb68" />
+
 
 ### Static View - Server Diagram
 
 ![WhatsApp Image 2025-11-26 at 10 22 16_b87d6825](https://github.com/user-attachments/assets/47715643-03e4-4927-ba3c-1319d6ea8e53)
 
 ### Dynamic View - Client Communication Diagram
+
+<img width="1049" height="428" alt="image" src="https://github.com/user-attachments/assets/276f9fc9-ece0-440d-b8c7-5d26b5327a16" />
 
 
 ### Dynamic View - Server Communication Diagram
@@ -137,6 +145,7 @@ The system must ensure that all space reservation operations are stored consiste
 
 ### Client Class Diagram
 
+<img width="1556" height="526" alt="image" src="https://github.com/user-attachments/assets/7c1d48f8-6ea2-479a-b13f-c78bb60bae3b" />
 
 
 ### Server Class Diagram
@@ -144,6 +153,8 @@ The system must ensure that all space reservation operations are stored consiste
 
 
 ### Client Sequence Diagram:
+
+<img width="1057" height="614" alt="image" src="https://github.com/user-attachments/assets/e2cce1dc-628c-44f6-bffa-1143bede6eb8" />
 
 
 ### Server Sequence Diagram:
