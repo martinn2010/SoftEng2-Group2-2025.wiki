@@ -111,7 +111,7 @@ A user cannot reserve the same material multiple times simultaneously.
 
 
 ### Static View - Server Diagram
-<img width="1135" height="548" alt="image" src="https://github.com/user-attachments/assets/fe4c633d-eaa3-4028-acf7-4cbbb95883b2" />
+<img width="879" height="228" alt="image" src="https://github.com/user-attachments/assets/914f6feb-bb1b-4d42-a043-32843b67238b" />
 
 
 ### Dynamic View - Client Communication Diagram
