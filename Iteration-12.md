@@ -119,28 +119,26 @@ The system must ensure that all operations related to bibliographic resources (c
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Francisco Javier Yébenes Cazallas |  |  |  |  | Analysis |
-| Inci Öcal                         |  |  |  |  | Analysis |
-| Ece Mina Örenler                  |  |  |  |  | Analysis |
+| Francisco Javier Yébenes Cazallas | 28/11/2025 | 12:00 | 13:00 | 1h | Analysis |
+| Inci Öcal                         | 28/11/2025 | 12:00 | 13:00 | 1h | Analysis |
+| Ece Mina Örenler                  | 28/11/2025 | 12:00 | 13:00 | 1h | Analysis |
 
 ---
 
 ### Client Class Diagram
-
-
-
+<img width="1461" height="443" alt="image" src="https://github.com/user-attachments/assets/efa99d04-b1cc-4231-a433-4c1a3d582ab8" />
 
 ---
 
 ### Server Class Diagram
-
+<img width="1364" height="414" alt="image" src="https://github.com/user-attachments/assets/c4b621de-eb84-42fa-9b89-1940f742c3bd" />
 
 
 ### Client Sequence Diagram:
-
+<img width="1525" height="551" alt="image" src="https://github.com/user-attachments/assets/2883196a-a358-42a8-b3d2-4158651698fb" />
 
 ### Server Sequence Diagram:
-
+<img width="1548" height="543" alt="image" src="https://github.com/user-attachments/assets/01892560-ab10-43a8-9af0-4bf36952bca3" />
 
 
 ## 💻 Implementation
