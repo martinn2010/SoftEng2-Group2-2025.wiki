@@ -147,17 +147,17 @@ The system must ensure that all operations related to bibliographic resources (c
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Francisco Javier Yébenes Cazallas |  |  |  |  | Implementation |
-| Inci Öcal                         |  |  |  |  | Implementation |
-| Ece Mina Örenler                  |  |  |  |  | Implementation |
+| Francisco Javier Yébenes Cazallas | 01/12/2025 | 10:00 | 13:30 | 3h 30' | Implementation |
+| Inci Öcal                         | 01/12/2025 | 10:00 | 13:30 | 3h 30' | Implementation |
+| Ece Mina Örenler                  | 01/12/2025 | 10:00 | 13:00 | 3h | Implementation |
 
 On this phase the diagram's methods and classes will be generated in Eclipse by applying Forwarding Engineering:
 
 - Client Application:
-
+<img width="511" height="338" alt="image" src="https://github.com/user-attachments/assets/649db058-b92d-4c72-8808-501f682cb8cb" />
 
 - Server Application:
-
+<img width="346" height="331" alt="image" src="https://github.com/user-attachments/assets/59594cb5-adcc-4841-9d90-4dc00fa44466" />
 
 ---
 ## 🧪 Testing
@@ -166,9 +166,9 @@ On this phase the diagram's methods and classes will be generated in Eclipse by 
 
 | Name | Date | Start Time | End Time | Duration | Phase |
 |------|------|------------|----------|----------|-------|
-| Francisco Javier Yébenes Cazallas |  |  |  |  | Testing |
-| Inci Öcal                         |  |  |  |  | Testing |
-| Ece Mina Örenler                  |  |  |  |  | Testing |
+| Francisco Javier Yébenes Cazallas | 02/12/2025 |  |  | 2h | Testing |
+| Inci Öcal                         | 02/12/2025 |  |  | 2h | Testing |
+| Ece Mina Örenler                  | 02/12/2025 |  |  | 3h | Testing |
 
 On this phase the implemented code will be tested making use of unitary tests:
 
