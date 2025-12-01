@@ -38,6 +38,8 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Textual Analysis Server
 
+<img width="1841" height="648" alt="image" src="https://github.com/user-attachments/assets/bad68e65-e419-4950-af1d-91ceca51bd35" />
+
 
 ### <u>Use Case Diagrams</u>
 
@@ -48,6 +50,8 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Use Case Diagram (Server):
 
+<img width="851" height="525" alt="image" src="https://github.com/user-attachments/assets/77c95fc6-70bf-46e7-9adb-e6bd52298c56" />
+
 
 **Description:** The server-side diagram illustrates database query processing and result retrieval logic.
 
@@ -57,6 +61,8 @@ This phase includes the development of the following tasks on our .vpp:
 
 
 ### Basic Workflow (Server)
+
+<img width="1085" height="292" alt="image" src="https://github.com/user-attachments/assets/90f0b440-87c2-41e9-b7d8-a967d57ab2f3" />
 
 ---
 
@@ -80,8 +86,12 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Static View Diagram (Server):
 
+<img width="936" height="460" alt="image" src="https://github.com/user-attachments/assets/3bcb605f-353b-47b1-995d-bc6ac6eecfa6" />
+
 
 ### Dynamic View Diagram (Server):
+
+<img width="1457" height="466" alt="image" src="https://github.com/user-attachments/assets/b7bfc5e5-d7e0-4fe9-89b2-e2d54ff9c0aa" />
 
 
 ---
