@@ -251,8 +251,8 @@ We are mapping both Client System Use Case (CUC#) and Server System Use Case (SU
 
 | It7 | It8 | It9 | It10 | It11 | It12 | It13 | It14 |
 |-----|-----|-----|------|------|------|------|------|
-| CUC2 | CUC3 | CUC5 | CUC9 | CUC10 | CUC13 | CUC14 | CUC17 |
-| SUC2 | SUC3 | SUC5 | SUC9 | SUC10 | SUC13 | SUC14 | SUC17 |
+| CUC2 | CUC3 | CUC5 | CUC9 | CUC10 | CUC13 | CUC17 | CUC21 |
+| SUC2 | SUC3 | SUC5 | SUC9 | SUC10 | SUC13 | SUC17 | SUC21 |
 
 
 
