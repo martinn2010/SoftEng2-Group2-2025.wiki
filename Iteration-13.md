@@ -17,7 +17,7 @@
 
 ### **Iteration 13 – UC17: Control Reservations and Renewals**
 
-In this iteration, we implement the Use Case **Control Reservations and Renewals**, which corresponds to the functional requirement **FR-LIB-XX**, defined in Iteration #0.
+In this iteration, we implement the Use Case **Control Reservations and Renewals**, which corresponds to the functional requirement **FR-LIB-01:**, defined in Iteration #0.
 
 ### **Objective**
 
