@@ -86,8 +86,12 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Static View Diagram (Client):
 
+<img width="915" height="400" alt="image" src="https://github.com/user-attachments/assets/17a11552-5ca6-49a1-806b-c1e7407ff2ad" />
+
 
 ### Dynamic View Diagram (Client):
+
+<img width="1267" height="547" alt="image" src="https://github.com/user-attachments/assets/852ff1df-feba-469e-a78b-cd29ca2af798" />
 
 
 ### Static View Diagram (Server):
