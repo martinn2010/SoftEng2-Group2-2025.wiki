@@ -161,3 +161,51 @@ The system must ensure that all space reservation operations are stored consiste
 ![WhatsApp Image 2025-11-26 at 10 55 56_3ec036ef](https://github.com/user-attachments/assets/0acd748d-3c35-4acb-94c2-33f2ed26ec21)
 
 ---
+
+## Implementation
+
+### Work Log
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| Mohamed Amin El Harradji Aoury | 29/11/2025 | 14:30 | 16:30 | 2h | Implementation|
+| Martín García Nieto Rodríguez | 29/11/2025 | 14:30 | 16:30 | 2h | Implementation|
+| Mohamed Amin El Harradji Aoury | 30/11/2025 | 10:00 | 12:00 | 2h | Implementation|
+| Martín García Nieto Rodríguez | 30/11/2025 | 10:00 | 12:00 | 2h | Implementation|
+
+On this phase the diagram's methods and classes will be generated in Eclipse by applying Forwarding Engineering:
+
+Client Application:
+
+
+Server Application:
+
+
+![WhatsApp Image 2025-11-28 at 14 36 17_b0f3736e](https://github.com/user-attachments/assets/e7eacfae-71f8-4cbe-9b66-63299161d143)
+
+
+---
+## Testing 
+
+### Work Log
+
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| Mohamed Amin El Harradji Aoury | 30/11/2025 | 17:30 | 18:30 | 1h | Testing |
+| Martín García Nieto Rodríguez | 30/11/2025 | 17:00 | 18:30 | 1h | Testing |
+| Mohamed Amin El Harradji Aoury | 01/12/2025 | 10:00 | 12:00 | 2h | Testing |
+| Martín García Nieto Rodríguez | 01/12/2025 | 10:00 | 12:00 | 2h | Testing |
+
+On this phase the implemented code will be tested making use of unitary tests:
+
+Client Application:
+
+
+
+Server Application:
+
+
+![WhatsApp Image 2025-11-28 at 14 38 03_c616bf81](https://github.com/user-attachments/assets/cce44ad3-b9ff-4847-9056-e43f70a142cb)
+
+
