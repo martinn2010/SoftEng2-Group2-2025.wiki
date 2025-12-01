@@ -175,10 +175,10 @@ The system must ensure that all space reservation operations are stored consiste
 
 On this phase the diagram's methods and classes will be generated in Eclipse by applying Forwarding Engineering:
 
-Client Application:
+### Client Application:
 
 
-Server Application:
+### Server Application:
 
 
 ![WhatsApp Image 2025-11-28 at 14 36 17_b0f3736e](https://github.com/user-attachments/assets/e7eacfae-71f8-4cbe-9b66-63299161d143)
@@ -199,11 +199,11 @@ Server Application:
 
 On this phase the implemented code will be tested making use of unitary tests:
 
-Client Application:
+### Client Application:
 
 
 
-Server Application:
+### Server Application:
 
 
 ![WhatsApp Image 2025-11-28 at 14 38 03_c616bf81](https://github.com/user-attachments/assets/cce44ad3-b9ff-4847-9056-e43f70a142cb)
