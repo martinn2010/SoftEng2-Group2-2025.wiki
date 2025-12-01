@@ -35,6 +35,8 @@ This iteration is part of the Construction Phase.
 This phase includes the development of the following tasks on our .vpp:
 ### Textual Analysis Client
 
+<img width="1843" height="690" alt="image" src="https://github.com/user-attachments/assets/d63b8903-2360-4803-a17e-d5edaf928158" />
+
 
 ### Textual Analysis Server
 
@@ -45,8 +47,10 @@ This phase includes the development of the following tasks on our .vpp:
 
 ### Use Case Diagram (Client):
 
+<img width="756" height="487" alt="image" src="https://github.com/user-attachments/assets/030fa924-8098-479e-af9e-e3429159c78e" />
 
-**Description:** The client-side diagram shows the user interaction with the interface of acceding to the avaliable study groups
+
+**Description:** The client-side diagram shows the user interaction with the interface for managing the loans and returns of a material
 
 ### Use Case Diagram (Server):
 
@@ -58,6 +62,8 @@ This phase includes the development of the following tasks on our .vpp:
 ---
 
 ### Basic Workflow (Client)
+
+<img width="1588" height="543" alt="image" src="https://github.com/user-attachments/assets/4ab029c7-6abb-4cc0-9861-65797d5fa181" />
 
 
 ### Basic Workflow (Server)
