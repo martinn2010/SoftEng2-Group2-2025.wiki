@@ -1,0 +1,115 @@
+## **WORK DONE BY :** ***Martin AND Amin*** 💪  
+
+---
+
+## **📋 Index**
+
+- [Goal of the Iteration](#goal-of-the-iteration)
+- [Requirements](#requirements)
+- [Analysis](#analysis)
+- [Design](#design)
+- [Implementation](#implementation)
+- [Testing](#testing)
+
+---
+
+## **Goal of the Iteration**
+
+### **Iteration 13 – UC17: Control Reservations and Renewals**
+
+In this iteration, we implement the Use Case **Control Reservations and Renewals**, which corresponds to the functional requirement **FR-LIB-XX**, defined in Iteration #0.
+
+### **Objective**
+
+Provide library users and the library system with the ability to:
+
+### **Reservation Control**
+- Request a reservation for unavailable or loaned-out materials  
+- Check reservation status  
+- Cancel existing reservations  
+- Prevent duplicate reservations  
+- Manage reservation queues
+
+### **Renewal Control**
+- Request the renewal of borrowed materials  
+- Validate user eligibility (no unpaid fines, not inactive)  
+- Deny renewal when active reservations exist  
+- Automatically update due dates upon renewal approval  
+
+### **System Requirements**
+
+The system must ensure:
+
+- All reservation and renewal operations remain synchronized across the **Desktop Client** and the **Server Application**  
+- Reservation queues are managed in a consistent and centralized database  
+- Renewal requests are denied if pending reservations exist  
+- Duplicate reservations for the same material by the same user are prevented  
+- Status updates (reserved, available, renewed) are reflected in real time  
+- Users receive confirmation or error feedback instantly  
+
+---
+
+
+## Requirements
+
+### Work Log
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| Mohamed Amin El Harradji Aoury | 30/11/2025 | 16:00 | 18:00 | 2h | Requirements |
+| Martín García Nieto Rodríguez | 30/11/2025 | 16:00 | 18:00 | 2h | Requirements |
+
+### Textual Analysis of the Use Case:
+
+### Client:
+
+
+### Server:
+
+![WhatsApp Image 2025-11-30 at 18 01 35_8d458ebf](https://github.com/user-attachments/assets/4fa74ae0-f5e1-487a-861b-b914babfb169)
+
+
+## Use case Diagrams
+
+### Client Use Case Diagram:
+
+
+### Server Use Case Diagram:
+![WhatsApp Image 2025-11-30 at 18 07 24_c768fd4c](https://github.com/user-attachments/assets/07f298cd-d07d-4ae2-a19c-e8e275cc1381)
+
+
+### Basic Workflow
+
+### Client side:
+
+
+### Server side:
+
+![WhatsApp Image 2025-11-30 at 18 13 45_af401930](https://github.com/user-attachments/assets/97a60061-2db8-47f6-9b6d-5679f273e573)
+
+## Analysis
+
+### Work Log
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| Mohamed Amin El Harradji Aoury | 01/12/2025 | 18:30 | 20:30 | 2h | Analysis |
+| Martín García Nieto Rodríguez | 01/12/2025 | 18:30 | 20:30 | 2h | Analysis |
+
+### Static View - Client Diagram
+
+
+### Static View - Server Diagram
+![WhatsApp Image 2025-11-30 at 18 16 38_841c43c0](https://github.com/user-attachments/assets/a2f13c51-d880-43ed-80b7-db39fef24ef3)
+
+
+### Dynamic View - Client Communication Diagram
+
+
+
+### Dynamic View - Server Communication Diagram
+
+![WhatsApp Image 2025-11-30 at 18 17 29_74405643](https://github.com/user-attachments/assets/829ce3cc-1773-4752-98e6-5d3634900b28)
+
+---
+
