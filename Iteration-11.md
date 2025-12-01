@@ -151,6 +151,9 @@ On this phase the diagram's methods and classes will be generated in Eclipse by 
 
 ### Client Application:
 
+<img width="358" height="420" alt="image" src="https://github.com/user-attachments/assets/454f08fe-cf9f-4cce-8889-7108ecc10467" />
+
+
 ### Server Application:
 
 <img width="294" height="477" alt="image" src="https://github.com/user-attachments/assets/9b009ace-bdc5-42b8-aaab-59e7104f4839" />
