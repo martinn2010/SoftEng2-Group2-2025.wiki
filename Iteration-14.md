@@ -119,6 +119,8 @@ This phase includes the development of the following tasks on our .vpp:
 This phase includes the development of the following tasks on our .vpp:
 ### Static View's Design Class Diagram (Client):
 
+<img width="1605" height="736" alt="image" src="https://github.com/user-attachments/assets/04d0417b-6c7a-4fb6-b7dd-1e69b35459bc" />
+
 
 ### Static View's Design Class Diagram (Server):
 
@@ -126,6 +128,8 @@ This phase includes the development of the following tasks on our .vpp:
 
 
 ### Dynamic View's Sequence Diagram (Client):
+
+<img width="1490" height="495" alt="image" src="https://github.com/user-attachments/assets/c6668dff-35f1-47b9-baed-f361b5ac4175" />
 
 
 ### Dynamic View's Sequence Diagram (Server):
