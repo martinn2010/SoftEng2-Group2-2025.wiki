@@ -173,6 +173,9 @@ On this phase the implemented code will be tested making use of unitary tests:
 
 ### Client Application:
 
+<img width="357" height="417" alt="image" src="https://github.com/user-attachments/assets/94727524-125e-48ad-bd8c-9aaf5ba43c76" />
+
+
 ### Server Application:
 
 <img width="289" height="475" alt="image" src="https://github.com/user-attachments/assets/d02d5b29-4187-4b57-aa15-bba3492be585" />
