@@ -63,6 +63,8 @@ The system must ensure:
 
 ### Client:
 
+<img width="1533" height="791" alt="image" src="https://github.com/user-attachments/assets/1576b8c6-bdbf-4f13-b752-c812fa8fc8b2" />
+
 
 ### Server:
 
@@ -73,6 +75,8 @@ The system must ensure:
 
 ### Client Use Case Diagram:
 
+<img width="924" height="515" alt="image" src="https://github.com/user-attachments/assets/3d477cd7-bb57-4074-9606-c0b7fc605bad" />
+
 
 ### Server Use Case Diagram:
 ![WhatsApp Image 2025-11-30 at 18 07 24_c768fd4c](https://github.com/user-attachments/assets/07f298cd-d07d-4ae2-a19c-e8e275cc1381)
@@ -81,6 +85,8 @@ The system must ensure:
 ### Basic Workflow
 
 ### Client side:
+
+<img width="926" height="238" alt="image" src="https://github.com/user-attachments/assets/d6a321a8-d8b8-43e5-b3f1-dc253b901bb9" />
 
 
 ### Server side:
@@ -98,6 +104,8 @@ The system must ensure:
 
 ### Static View - Client Diagram
 
+<img width="1062" height="437" alt="image" src="https://github.com/user-attachments/assets/26d1e9dd-3dd3-4d9d-8070-df134c73c771" />
+
 
 ### Static View - Server Diagram
 ![WhatsApp Image 2025-11-30 at 18 16 38_841c43c0](https://github.com/user-attachments/assets/a2f13c51-d880-43ed-80b7-db39fef24ef3)
@@ -105,6 +113,7 @@ The system must ensure:
 
 ### Dynamic View - Client Communication Diagram
 
+<img width="1139" height="547" alt="image" src="https://github.com/user-attachments/assets/9737dfee-5526-4d64-b50c-f048d829fc8c" />
 
 
 ### Dynamic View - Server Communication Diagram
