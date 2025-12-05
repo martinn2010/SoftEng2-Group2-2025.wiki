@@ -122,3 +122,78 @@ The system must ensure:
 
 ---
 
+## Design
+
+### Work Log
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| Mohamed Amin El Harradji Aoury | 02/12/2025 | 16:00 | 18:00 | 2h | Design |
+| Martín García Nieto Rodríguez | 02/12/2025 | 16:00 | 18:00 | 2h | Design |
+| Mohamed Amin El Harradji Aoury | 03/12/2025 | 10:00 | 12:00 | 2h | Design |
+| Martín García Nieto Rodríguez | 03/12/2025 | 10:00 | 12:00 | 2h | Design |
+
+**Total Design Hours:** 8 hours
+
+---
+
+### Client Class Diagram
+
+
+### Server Class Diagram
+
+
+### Client Sequence Diagram:
+
+
+
+### Server Sequence Diagram:
+
+---
+
+## Implementation
+
+### Work Log
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| Mohamed Amin El Harradji Aoury | 03/12/2025 | 14:30 | 16:30 | 2h | Implementation|
+| Martín García Nieto Rodríguez | 03/12/2025 | 14:30 | 16:30 | 2h | Implementation|
+| Mohamed Amin El Harradji Aoury | 04/12/2025 | 10:00 | 12:00 | 2h | Implementation|
+| Martín García Nieto Rodríguez | 04/12/2025 | 10:00 | 12:00 | 2h | Implementation|
+
+On this phase the diagram's methods and classes will be generated in Eclipse by applying Forwarding Engineering:
+
+### Client Application:
+
+
+### Server Application:
+
+
+
+
+---
+## Testing 
+
+### Work Log
+
+
+| Name | Date | Start Time | End Time | Duration | Phase |
+|------|------|------------|----------|----------|-------|
+| Mohamed Amin El Harradji Aoury | 04/11/2025 | 17:30 | 18:30 | 1h | Testing |
+| Martín García Nieto Rodríguez | 04/11/2025 | 17:00 | 18:30 | 1h | Testing |
+| Mohamed Amin El Harradji Aoury | 05/12/2025 | 10:00 | 12:00 | 2h | Testing |
+| Martín García Nieto Rodríguez | 05/12/2025 | 10:00 | 12:00 | 2h | Testing |
+
+On this phase the implemented code will be tested making use of unitary tests:
+
+### Client Application:
+
+
+### Server Application:
+
+
+
+
+
+
