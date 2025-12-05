@@ -139,6 +139,8 @@ The system must ensure:
 
 ### Client Class Diagram:
 
+<img width="1598" height="501" alt="image" src="https://github.com/user-attachments/assets/0e30641b-87e1-4779-86a6-86976f036c45" />
+
 
 ### Server Class Diagram:
 ![WhatsApp Image 2025-11-30 at 23 43 05_30b14124](https://github.com/user-attachments/assets/4f18e1f8-4498-459f-a0eb-fd61a3a1a5c0)
@@ -146,6 +148,7 @@ The system must ensure:
 
 ### Client Sequence Diagram:
 
+<img width="1292" height="652" alt="image" src="https://github.com/user-attachments/assets/539035cc-b131-4b2f-8915-7ad56a812569" />
 
 
 ### Server Sequence Diagram:
@@ -167,6 +170,8 @@ The system must ensure:
 On this phase the diagram's methods and classes will be generated in Eclipse by applying Forwarding Engineering:
 
 ### Client Application:
+
+<img width="457" height="470" alt="image" src="https://github.com/user-attachments/assets/4eda40d4-dc42-4b1e-85ed-89ff8424ae4b" />
 
 
 ### Server Application:
@@ -190,6 +195,8 @@ On this phase the diagram's methods and classes will be generated in Eclipse by 
 On this phase the implemented code will be tested making use of unitary tests:
 
 ### Client Application:
+
+<img width="483" height="470" alt="image" src="https://github.com/user-attachments/assets/ff4e54ee-05b6-4c26-a8e2-7533d84148bd" />
 
 
 ### Server Application:
