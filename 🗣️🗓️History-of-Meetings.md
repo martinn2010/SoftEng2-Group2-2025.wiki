@@ -522,3 +522,99 @@ The team completed a thorough revision of **Iteration 4**, **Iteration 5**, and 
 **Purpose:** Mid-iteration review and progress check for iteration 7, 8 and 9 and also for Second Theoretical Work.
 
 
+## Meeting 8: Progress Review & Theoretical Work II Continuation
+
+## Date
+November 27, 2025
+
+## Time
+16:00 – 20:00
+
+## Location
+Presential (Alu of ESI)
+
+**Attendees:** 
+- Francisco Javier Yébenes Cazallas 
+- Mohamed Amin El Harradji Aoury 
+- Alejandro Ortega Moreno 
+- Inci Öcal 
+- Ece Mina Örenler 
+- Martín García Nieto Rodríguez 
+
+---
+
+## Objectives
+- Review completion of **Iterations 7, 8, and 9**
+- Begin work on **Iterations 10, 11, and 12**
+- Continue progress on **Second Theoretical Work**
+
+---
+
+## Meeting Summary
+The team reviewed the successful completion of **Iterations 7, 8, and 9**. Following this review, work commenced on **Iterations 10, 11, and 12**. The pairs continued making progress on the **Second Theoretical Work**, maintaining the collaborative workflow established in previous meetings.
+
+---
+
+## Completed Activities
+- Completed **Iterations 7, 8, and 9**
+- Started **Iterations 10, 11, and 12**
+- Made progress on **Second Theoretical Work**
+
+---
+
+### Next Meeting
+**Date:** December 4, 2025 at 17:00  
+**Purpose:** Review iterations 10, 11, and 12, discuss iterations 13 and 14, and continue Step 2 of Second Theoretical Work.
+
+---
+
+## Meeting 9: Iterations Completion & Step 2 Theoretical Work
+
+## Date
+December 4, 2025
+
+## Time
+16:30 – 20:00
+
+
+**Attendees:** 
+- Francisco Javier Yébenes Cazallas 
+- Mohamed Amin El Harradji Aoury 
+- Martín García Nieto Rodríguez 
+- Javier Sobrino Ocaña 
+- Inci Öcal 
+
+
+---
+
+## Objectives
+- Review completion of **Iterations 10, 11, and 12**
+- Discuss final **Iterations 13 and 14**
+- Progress on **Step 2 of Second Theoretical Work**
+- Create wikis in repositories for documentation
+
+---
+
+## Meeting Summary
+The team completed **Iterations 10, 11, and 12** and discussed the approach for the final **Iterations 13 and 14**. Each pair worked on **Step 2 of the Second Theoretical Work**, following the assigned distribution. All pairs created comprehensive wikis in their respective repositories to document their work and progress.
+
+---
+
+## Completed Activities
+- Completed **Iterations 10, 11, and 12**
+- Discussed **Iterations 13 and 14**
+- Each pair worked on **Step 2 of Second Theoretical Work**
+- Created wikis in all testing repositories
+
+---
+
+## Testing Repositories
+| Repository P1 | Repository P2 | Repository P3 |
+|:-------------:|:-------------:|:-------------:|
+| [![GitHub](https://img.icons8.com/ios-filled/100/github.png)](https://github.com/martinn2010/ISO2_2025-Group1.2-Testing-P1.git) | [![GitHub](https://img.icons8.com/ios-filled/100/github.png)](https://github.com/martinn2010/ISO2_2025-Group1.2-Testing-P2.git) | [![GitHub](https://img.icons8.com/ios-filled/100/github.png)](https://github.com/martinn2010/ISO2_2025-Group1.2-Testing-P3.git) |
+
+---
+
+### Next Meeting
+**Date:** December 11, 2025 at 17:00  
+**Purpose:** Discuss final steps for Second Theoretical Work, close lab parts, and conduct self-evaluation.
