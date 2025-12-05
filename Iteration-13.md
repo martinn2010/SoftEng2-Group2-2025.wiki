@@ -137,10 +137,11 @@ The system must ensure:
 
 ---
 
-### Client Class Diagram
+### Client Class Diagram:
 
 
-### Server Class Diagram
+### Server Class Diagram:
+![WhatsApp Image 2025-11-30 at 23 43 05_30b14124](https://github.com/user-attachments/assets/4f18e1f8-4498-459f-a0eb-fd61a3a1a5c0)
 
 
 ### Client Sequence Diagram:
@@ -148,6 +149,7 @@ The system must ensure:
 
 
 ### Server Sequence Diagram:
+![WhatsApp Image 2025-11-30 at 23 50 32_d3c053c9](https://github.com/user-attachments/assets/c1693d4a-559f-41bc-9c3e-1218b9ae6bce)
 
 ---
 
