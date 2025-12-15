@@ -5,7 +5,7 @@
 
 ## `MOHAMED AMIN EL HARRADJI AOURY`
 
-My name is **Amin**, and I participated in this laboratory project as the secretary of the team **GA.1.2**. This lab project has been one of those experiences that every software engineering student needs to face at least once during their academic life. It is a demanding and intense project, especially when the team is large, as in our case, with seven members, and when coordination and collaboration are essential for success.
+My name is **Amin**, and I participated in this laboratory project as the **secretary** of the team **GA.1.2**. This lab project has been one of those experiences that every software engineering student needs to face at least once during their academic life. It is a demanding and intense project, especially when the team is large, as in our case, with seven members, and when coordination and collaboration are essential for success.
 
 From my point of view, this project clearly showed that success does not only depend on technical skills, but mainly on teamwork, communication, and commitment. If the group is not well organized or if members do not work together, the workload quickly becomes overwhelming. Fortunately, I feel very proud of my team.  we were not just just teammates; we were friends. Our group, led by **Francisco Javier,** he worked with great responsibility and motivation as a true leader so as the rest of the team members that show perfectly how a team members should be **Javier, Alejandro, Martín,** and our two Erasmus teammates, **İnci and Ece** contributed to creating a very positive working environment.
 
