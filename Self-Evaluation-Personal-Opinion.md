@@ -1,6 +1,17 @@
 ## `FRANCISCO JAVIER YÉBENES CAZALLAS`
 
-**Expected Mark Achieved: `xx`**
+For me, this project has been both a test and a dose of reality, as it's the first project in my entire career that realistically simulates the workings of a large-scale project. I think the project's complexity lies not only in the individual tasks, but also in the initial chaos, the mental exhaustion and overwhelm you feel when you're lost and don't know where to begin, and the accumulation of maintaining consistent decision-making for weeks: upholding technical criteria, ensuring proper documentation, coordinating deliverables, and, at the same time, adapting when something doesn't go as planned. You realize the immense importance of constant work and coordination. Personally, I consider myself a consistent person, yet I still felt like I fell short in some situations or was overwhelmed by the workload.
+
+As project coordinator, I have to say I approached it with great enthusiasm and the responsibility and importance I knew I held within the project. I admit that the first few weeks were a real shock; I felt lost and didn't know where to turn. I'm so grateful to have such a great secretary. I was the one who wrote to Amin, asking him to be the secretary, knowing he was the best person in the group for the job, and he didn't disappoint at all. He was the one who knew how to get things started, making my role as coordinator much easier. Once we got the project underway and got the schedule in order, I felt completely comfortable in my role as coordinator, feeling that things were working and that I had the support and trust of my team. I have to say that despite how tough the first few weeks as coordinator were, I'm glad I was brave enough to take on the responsibility. My work hasn't been perfect, but I know I've learned a lot, and without a doubt, I would do it again as coordinator, and that's what I aspire to in the future.
+
+As a group, I have to say I'm very happy and proud of each and every one of them. We're a group of friends who tackled the project with great enthusiasm, and despite the initial difficulties, we all followed the plan to the letter, coordinating as effectively as possible and adhering to the schedule precisely. I think our main strength was our consistency and how well we understood each other, how we divided the work effectively, and how we all collaborated when necessary. The constant meetings and conversations were invaluable; we worked together and also enjoyed working as a group, especially the in-person meetings, which is when we really started to understand each other and enjoy ourselves as a team.
+
+Taking everything into account, I think our grade for the practical component should be a 9.5, especially considering our strengths: consistency and teamwork. We adapted to a demanding and consistent work schedule, adhering to it meticulously at all times.
+
+As a recommendation for future students, I would say that the most important thing is teamwork. Everyone should stay together and work consistently. You might feel lost or overwhelmed at times, but by collaborating, you'll know how to move forward. Once you find your footing in the practical component, the most important thing is not to stop and to enjoy it, as it's the most comprehensive simulation of a real-world project to date.
+
+
+**Expected Mark Achieved: 9.5**
 ***
 
 ## `MOHAMED AMIN EL HARRADJI AOURY`
