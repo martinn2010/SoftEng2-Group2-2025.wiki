@@ -3,7 +3,7 @@
 **Expected Mark Achieved: `xx`**
 ***
 
-## `MOHAMED AMIN EL HARRADJI AOURY y CHATGPT`
+## `MOHAMED AMIN EL HARRADJI AOURY`
 
 My name is **Amin**, and I participated in this laboratory project as the secretary of the team **GA.1.2**. This lab project has been one of those experiences that every software engineering student needs to face at least once during their academic life. It is a demanding and intense project, especially when the team is large, as in our case, with seven members, and when coordination and collaboration are essential for success.
 
