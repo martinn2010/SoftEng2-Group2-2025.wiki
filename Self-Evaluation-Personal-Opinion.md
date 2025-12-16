@@ -40,7 +40,13 @@ In conclusion, I believe we have done a very good job, and I am genuinely proud 
 
 ## `MARTÍN GARCÍA NIETO RODRÍGUEZ`
 
-**Expected Mark Achieved: `xx`**
+At the beginning of this laboratory, we did not really know how to approach everything that was required from us. It took us some time to understand how things were supposed to be done, especially the use of GitHub, a proper gitflow, and Maven, which was probably one of the most difficult tools to understand during the whole project. Because of this, the start was slow and we struggled to get going at first. However, once we understood the workflow and the general structure of the project, the work became much smoother and we were able to progress at a good pace and meet the deadlines.
+
+This project clearly showed that it was the first time we were facing something of this size and complexity. Even so, I think that is precisely what made it so valuable. It is one of the experiences at university that has felt closest to what we may face in real professional environments. Throughout the laboratory, we had to deal with mistakes, misunderstandings and coordination problems, but these situations helped us improve as a team and learn how to react when things did not go as planned.
+
+On a personal level, this laboratory helped me realize how important it is to understand the tools and workflows used in team projects. There were moments of frustration, and some errors could have been avoided with better communication or organization, but those mistakes were part of the learning process. In conclusion, it has been a challenging project, sometimes chaotic, but very rewarding, and one that makes much more sense once it is finished.
+
+**Expected Mark Achieved: `9.5`**
 ***
 
 ## `JAVIER SOBRINO OCAÑA`
