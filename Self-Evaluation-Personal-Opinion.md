@@ -35,7 +35,13 @@ In conclusion, I believe we have done a very good job, and I am genuinely proud 
 
 ## `ALEJANDO ORTEGA MORENO`
 
-**Expected Mark Achieved: `xx`**
+From my point of view, this project has been a challenging but very valuable experience. At the beginning, I felt quite lost and unsure about whether the project would turn out well. The workload, the organization required, and the responsibility of keeping a consistent pace over several weeks made the first stages particularly difficult. There were moments when it was hard to know how to approach the tasks or how everything fit together, which created some uncertainty and stress.
+
+As the project progressed, things gradually started to improve. Through constant collaboration and helping each other, we were able to organize ourselves better and move forward with more confidence. Little by little, the work became clearer, the objectives more achievable, and the overall process more structured. This progression made a big difference, and by the end of the project, I felt that we had achieved a very solid result. I am genuinely proud of the final outcome and of how much we improved along the way.
+
+In the end, I believe that one of the most important aspects of this project has been teamwork. The support, communication, and commitment within the group played a key role in overcoming the initial difficulties. I would like to highlight and thank my teammates for their effort, dedication, and willingness to help each other throughout the project. Working with them has been a very positive experience, and I am proud of the work we have accomplished together.
+
+**Expected Mark Achieved: `9.5`**
 ***
 
 ## `MARTÍN GARCÍA NIETO RODRÍGUEZ`
