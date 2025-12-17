@@ -57,3 +57,6 @@ Despite this difficult beginning, once we managed to understand the general work
 On a personal level, this project helped me understand the importance of knowing not only how to work individually, but also how to integrate my work within a team using shared tools and workflows. There were moments of frustration, especially when errors appeared that could have been avoided with better communication or planning. However, these moments helped me become more patient and more aware of how my work affects the rest of the team. I also learned the value of explaining things clearly to others and making sure everyone is aligned before moving forward.
 
 In conclusion, this laboratory has been a demanding and sometimes chaotic experience, especially at the beginning, but also a very valuable one. It required effort, adaptation, and teamwork, and although the learning process was not always smooth, it was definitely meaningful. By the end of the project, everything we had struggled with at the start finally made sense, and the experience provided a much more realistic view of how complex projects are developed in real-world scenarios.
+
+**Expected Mark Achieved: `9.5`**
+***
