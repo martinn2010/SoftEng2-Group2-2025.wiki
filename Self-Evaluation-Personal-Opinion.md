@@ -50,26 +50,10 @@ In the end, I believe that teamwork has been the most important element of this 
 
 ## `MARTÍN GARCÍA NIETO RODRÍGUEZ`
 
-At the beginning of this laboratory, we did not really know how to approach everything that was required from us. It took us some time to understand how things were supposed to be done, especially the use of GitHub, a proper gitflow, and Maven, which was probably one of the most difficult tools to understand during the whole project. Because of this, the start was slow and we struggled to get going at first. However, once we understood the workflow and the general structure of the project, the work became much smoother and we were able to progress at a good pace and meet the deadlines.
+At the beginning of this laboratory, we honestly did not know how to aproach everything that was required from us. The instructions were not easy to interpret at first, and understanding how the different parts of the project fit together took more time than expected. Learning how to properly use GitHub, follow a correct gitflow, and work with Maven represented a significant challenge, especially because most of us had little or no previous experience with these tools. Maven, in particular, was one of the hardest parts to understand, and this caused the initial progress to be quite slow. As a result, the start of the project was somewhat frustrating, and it felt like we were not moving forward as fast as we should have.
 
-This project clearly showed that it was the first time we were facing something of this size and complexity. Even so, I think that is precisely what made it so valuable. It is one of the experiences at university that has felt closest to what we may face in real professional environments. Throughout the laboratory, we had to deal with mistakes, misunderstandings and coordination problems, but these situations helped us improve as a team and learn how to react when things did not go as planned.
+Despite this difficult beginning, once we managed to understand the general workflow and how the project was structured, everything started to make more sense. The coordination within the team improved, tasks became clearer, and the work started to flow more naturally. From that point on, we were able to organize ourselves better, distribute responsibilities more efficiently, and advance at a much more consistent pace. This change showed how important it is to have a clear methodology from the beginning, especially when working on a project of this size.
 
-On a personal level, this laboratory helped me realize how important it is to understand the tools and workflows used in team projects. There were moments of frustration, and some errors could have been avoided with better communication or organization, but those mistakes were part of the learning process. In conclusion, it has been a challenging project, sometimes chaotic, but very rewarding, and one that makes much more sense once it is finished.
+On a personal level, this project helped me understand the importance of knowing not only how to work individually, but also how to integrate my work within a team using shared tools and workflows. There were moments of frustration, especially when errors appeared that could have been avoided with better communication or planning. However, these moments helped me become more patient and more aware of how my work affects the rest of the team. I also learned the value of explaining things clearly to others and making sure everyone is aligned before moving forward.
 
-**Expected Mark Achieved: `9.5`**
-***
-
-## `JAVIER SOBRINO OCAÑA`
-
-**Expected Mark Achieved: `xx`**
-***
-
-## `INCI ÖCAL`
-
-**Expected Mark Achieved: `xx`**
-***
-
-## `ECE MINA ÖRENLER`
-
-**Expected Mark Achieved: `xx`**
-***
+In conclusion, this laboratory has been a demanding and sometimes chaotic experience, especially at the beginning, but also a very valuable one. It required effort, adaptation, and teamwork, and although the learning process was not always smooth, it was definitely meaningful. By the end of the project, everything we had struggled with at the start finally made sense, and the experience provided a much more realistic view of how complex projects are developed in real-world scenarios.
