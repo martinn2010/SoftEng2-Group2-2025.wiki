@@ -63,7 +63,13 @@ In conclusion, this laboratory has been a demanding and sometimes chaotic experi
 
 ## `JAVIER SOBRINO OCAÑA`
 
-At .
+From my perspective on the project's development, I've found that initially we had no idea what to expect, as we hadn't had these types of labs throughout the course. We were starting from scratch, but something that proved very helpful and allowed us to get started was accessing the reference repositories from previous years that Ismael provided on Moodle.
+
+Although we didn't fully utilize the labs, firstly because there was a lot of new content presented very quickly, and secondly because we didn't start as intensely as expected, we were already unbalanced and the labs didn't make sense until we reached the actual lab work. It was there that we consulted the slides, which proved very helpful.
+
+Regarding the workload, I think it was quite high, largely due to not knowing what we were supposed to do and not knowing when the work would be finished. I also understand that facing these kinds of challenges is part of the learning process, and it has certainly helped us a lot.
+
+Finally, I think the team's work has met expectations, and we've worked well as a team, distributing the work and responsibilities appropriately. Taking all of this into account, I truly believe the lab has been very helpful in putting us in the shoes of how we'll work in the future and making us feel more confident about the work we'll have to do when we enter the workforce. So, I'm happy with the course and the professor.
 
 **Expected Mark Achieved: `10`**
 ***
