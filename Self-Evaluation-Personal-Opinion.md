@@ -4,14 +4,14 @@ For me, this project has been both a test and a dose of reality, as it's the fir
 
 As project coordinator, I have to say I approached it with great enthusiasm and the responsibility and importance I knew I held within the project. I admit that the first few weeks were a real shock; I felt lost and didn't know where to turn. I'm so grateful to have such a great secretary. I was the one who wrote to Amin, asking him to be the secretary, knowing he was the best person in the group for the job, and he didn't disappoint at all. He was the one who knew how to get things started, making my role as coordinator much easier. Once we got the project underway and got the schedule in order, I felt completely comfortable in my role as coordinator, feeling that things were working and that I had the support and trust of my team. I have to say that despite how tough the first few weeks as coordinator were, I'm glad I was brave enough to take on the responsibility. My work hasn't been perfect, but I know I've learned a lot, and without a doubt, I would do it again as coordinator, and that's what I aspire to in the future.
 
-As a group, I have to say I'm very happy and proud of each and every one of them. We're a group of friends who tackled the project with great enthusiasm, and despite the initial difficulties, we all followed the plan to the letter, coordinating as effectively as possible and adhering to the schedule precisely. I think our main strength was our consistency and how well we understood each other, how we divided the work effectively, and how we all collaborated when necessary. The constant meetings and conversations were invaluable; we worked together and also enjoyed working as a group, especially the in-person meetings, which is when we really started to understand each other and enjoy ourselves as a team.
+As a group, I have to say I'm very happy and proud of each and every one of them. We're a group of friends who tackled the project with great enthusiasm, and despite the initial difficulties, we all followed the plan to the letter, coordinating as effectively as possible and adhering to the schedule precisely. I think our main strength was our consistency and how well we understood each other, how we divided the work effectively, and how we all collaborated when necessary. The constant meetings and conversations were invaluable; we worked together and also enjoyed working as a group, especially the in person meetings, which is when we really started to understand each other and enjoy ourselves as a team.
 
 Taking everything into account, I think our grade for the practical component should be a 9.5, especially considering our strengths: consistency and teamwork. We adapted to a demanding and consistent work schedule, adhering to it meticulously at all times.
 
-As a recommendation for future students, I would say that the most important thing is teamwork. Everyone should stay together and work consistently. You might feel lost or overwhelmed at times, but by collaborating, you'll know how to move forward. Once you find your footing in the practical component, the most important thing is not to stop and to enjoy it, as it's the most comprehensive simulation of a real-world project to date.
+As a recommendation for future students, I would say that the most important thing is teamwork. Everyone should stay together and work consistently. You might feel lost or overwhelmed at times, but by collaborating, you'll know how to move forward. Once you find your footing in the practical component, the most important thing is not to stop and to enjoy it, as it's the most comprehensive simulation of a real world project to date.
 
 
-**Expected Mark Achieved: 9.5**
+**Expected Mark Achieved: `9.5`**
 ***
 
 ## `MOHAMED AMIN EL HARRADJI AOURY`
@@ -30,7 +30,7 @@ This lab helped me develop skills related to project organization, documentation
 In conclusion, I believe we have done a very good job, and I am genuinely proud of the work we delivered. I am sure that the knowledge and experience gained during this lab will be useful in my future academic and professional career. This project is one that I will remember for a long time, both for the challenges we faced and for the strong teamwork we built. I am very grateful to my teammates, not only as collaborators but also as people, and I am confident they will become excellent professionals in the future.
 
 
-**Expected Mark Achieved: 9.5**
+**Expected Mark Achieved: `9.5`**
 ***
 
 ## `ALEJANDO ORTEGA MORENO`
@@ -56,7 +56,28 @@ Despite this difficult beginning, once we managed to understand the general work
 
 On a personal level, this project helped me understand the importance of knowing not only how to work individually, but also how to integrate my work within a team using shared tools and workflows. There were moments of frustration, especially when errors appeared that could have been avoided with better communication or planning. However, these moments helped me become more patient and more aware of how my work affects the rest of the team. I also learned the value of explaining things clearly to others and making sure everyone is aligned before moving forward.
 
-In conclusion, this laboratory has been a demanding and sometimes chaotic experience, especially at the beginning, but also a very valuable one. It required effort, adaptation, and teamwork, and although the learning process was not always smooth, it was definitely meaningful. By the end of the project, everything we had struggled with at the start finally made sense, and the experience provided a much more realistic view of how complex projects are developed in real-world scenarios.
+In conclusion, this laboratory has been a demanding and sometimes chaotic experience, especially at the beginning, but also a very valuable one. It required effort, adaptation, and teamwork, and although the learning process was not always smooth, it was definitely meaningful. By the end of the project, everything we had struggled with at the start finally made sense, and the experience provided a much more realistic view of how complex projects are developed in real world scenarios.
 
 **Expected Mark Achieved: `9.5`**
+***
+
+## `JAVIER SOBRINO OCAÑA`
+
+At .
+
+**Expected Mark Achieved: `10`**
+***
+
+## `ECE`
+
+At .
+
+**Expected Mark Achieved: ``**
+***
+
+## `INCI`
+
+At .
+
+**Expected Mark Achieved: ``**
 ***
