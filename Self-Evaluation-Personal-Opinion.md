@@ -81,9 +81,17 @@ At .
 **Expected Mark Achieved: ``**
 ***
 
-## `INCI`
+## `INCI ÖCAL`
 
-At .
+At the beginning of this Software Engineering project, I was worried about my ability to fully understand the course and meet the project requirements. Coming from a different academic system as an Erasmus student, I initially felt underqualified and unsure whether I would be able to contribute at the same level as my teammates.
 
-**Expected Mark Achieved: ``**
+However, this feeling quickly changed thanks to the incredible support of my teammates. From the very beginning, they made a conscious effort to guide us Erasmus students, explain the process, and ensure that we felt included and supported. They were patient, encouraging, and always willing to help, whether it was clarifying project requirements, explaining workflows, or working together in person. This supportive environment allowed me to gain confidence, understand the structure of the project, and gradually feel more comfortable with my role within the team.
+
+Working closely with such a well-organized and committed group helped me realize that software engineering is not only about technical skills, but also about communication, collaboration, and mutual support. As highlighted by my teammates, the project realistically simulated a real-world software development environment, where uncertainty, workload, and coordination challenges are inevitable. Being part of this process helped me develop a clearer understanding of how large projects are managed and how essential teamwork is to overcome initial confusion and pressure.
+
+I especially appreciated the effort made to organize face-to-face meetings, which were extremely beneficial for both technical progress and team integration. These meetings helped strengthen communication, allowed us to solve problems more efficiently, and made me feel truly welcomed as part of the group.
+
+In conclusion, this Software Engineering project was a highly valuable and positive learning experience for me. Despite the challenges we faced in understanding the project workflow, applying the methodology, and dealing with technical and documentation related tasks, we successfully overcame these difficulties through effective teamwork and coordination. I am truly grateful to all of my teammates for their support, patience, and teamwork. This experience has helped me feel more confident in my abilities and better prepared for future academic and professional challenges, and it is one I will remember very positively.
+
+**Expected Mark Achieved: `9.5`**
 ***
