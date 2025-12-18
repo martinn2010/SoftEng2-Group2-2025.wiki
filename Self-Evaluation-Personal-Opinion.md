@@ -76,9 +76,16 @@ Finally, I think the team's work has met expectations, and we've worked well as 
 
 ## `ECE`
 
-At .
+Initially, I found it very challenging to adapt to such a detailed and systematic workflow since I never worked on a project of this scale before. I struggled to understand the expectations and felt unsure whether I could contribute effectively. Also, it was even harder for me because I was experiencing a different academic system in a different country as an Erasmus student.
 
-**Expected Mark Achieved: ``**
+Throughout the project, I made significant progress in planning, communication, and adapting to real-life software project workflows because this project provided a highlt practical experience in software engineering. I learned how to approach tasks methodically, coordinate with teammates, and adapt to new challenges.
+
+What really made a difference was the support from my team. They were always patient, ready to help, and made sure I never felt lost or left out. The face-to-face meetings were especially helpful because they made everything feel much easier and less stressful. Their friendly, hardworking, and welcoming attitude created a really positive atmosphere that helped me learn and adapt throughout the project.
+
+I want to specifically address the Erasmus students for my recommendation. If there are Erasmus students who will take part in this project in the future, my main advice would be not to hesitate to take initiative, especially when it comes to communication.Don’t be afraid to ask questions or propose alternative ways of working. As long as there is a sense of teamwork, solutions can always be found.
+
+
+**Expected Mark Achieved: `9.5`**
 ***
 
 ## `INCI ÖCAL`
