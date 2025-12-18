@@ -74,7 +74,7 @@ Finally, I think the team's work has met expectations, and we've worked well as 
 **Expected Mark Achieved: `10`**
 ***
 
-## `ECE`
+## `ECE MİNA ÖRENLER`
 
 Initially, I found it very challenging to adapt to such a detailed and systematic workflow since I never worked on a project of this scale before. I struggled to understand the expectations and felt unsure whether I could contribute effectively. Also, it was even harder for me because I was experiencing a different academic system in a different country as an Erasmus student.
 
