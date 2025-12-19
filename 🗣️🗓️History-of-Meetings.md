@@ -631,6 +631,7 @@ December 18, 2025
 **Attendees:** 
 - Francisco Javier Yébenes Cazallas  
 - Martín García Nieto Rodríguez 
+- Mohamed Amin El Harradji Aoury 
 - Alejandro Ortega Moreno 
 - Javier Sobrino Ocaña 
 - Inci Öcal 
