@@ -1,3 +1,15 @@
+## `GROUP SELF-ASSESSMENT`
+
+As a group, we are generally very happy with the work done and proud of it. The group dynamic has been especially good and positive. The intercultural meetings we held during the project strengthened our camaraderie as a team and also helped us get to know each other much better.
+
+Within the organization of the work, there were some more complicated and difficult moments, especially at the beginning. We struggled to understand and organize the work correctly, which led to times when the group felt a bit lost. At that point, we decided that the best approach was to hold in-person meetings where we could all work together simultaneously, significantly improving communication. This allowed us to get the project off to a strong start, although somewhat delayed due to the initial problems. We realized that one of our strengths was in-person meetings, and so we agreed to hold a weekly meeting.
+
+Furthermore, during the course of the project, we identified mistakes made in past iterations that were causing problems in subsequent ones. Due to time constraints and our tight schedule, the errors in our initial plan were not corrected but rather incorporated into subsequent components.
+
+During the internship, we developed the expected skills, particularly in teamwork, coordination, and project management. We improved our ability to plan and adjust tasks, communicate decisions more clearly, and react to unforeseen events without jeopardizing the delivery. Furthermore, continuous revision and documentation (wiki) helped us solidify a more professional work method, tracking changes, learning from mistakes, and progressively improving the final product.
+
+Finally, considering the above, we firmly believe that all the expected skills for this internship were developed, resulting in very positive personal and group learning experiences. Therefore, our group expects to achieve a grade of around 9.5.
+
 ## `FRANCISCO JAVIER YÉBENES CAZALLAS`
 
 For me, this project has been both a test and a dose of reality, as it's the first project in my entire career that realistically simulates the workings of a large-scale project. I think the project's complexity lies not only in the individual tasks, but also in the initial chaos, the mental exhaustion and overwhelm you feel when you're lost and don't know where to begin, and the accumulation of maintaining consistent decision-making for weeks: upholding technical criteria, ensuring proper documentation, coordinating deliverables, and, at the same time, adapting when something doesn't go as planned. You realize the immense importance of constant work and coordination. Personally, I consider myself a consistent person, yet I still felt like I fell short in some situations or was overwhelmed by the workload.
