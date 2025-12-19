@@ -616,5 +616,109 @@ The team completed **Iterations 10, 11, and 12** and discussed the approach for 
 ---
 
 ### Next Meeting
-**Date:** December 11, 2025 at 17:00  
+**Date:** December 18, 2025 at 17:00  
 **Purpose:** Discuss final steps for Second Theoretical Work, close lab parts, and conduct self-evaluation.
+
+## Meeting 10: Theoretical Work Revision & PDF Implementation
+
+## Date
+December 18, 2025
+
+## Time
+11:30 – 12:30
+
+
+**Attendees:** 
+- Francisco Javier Yébenes Cazallas  
+- Martín García Nieto Rodríguez 
+- Alejandro Ortega Moreno 
+- Javier Sobrino Ocaña 
+- Inci Öcal 
+- Ece Mina Örenler 
+
+---
+
+## Objectives
+- Revise **Second Theoretical Work**
+- Implement PDF documentation for each problem
+- Create comprehensive wikis for each problem repository
+- Final review of all deliverables
+
+---
+
+## Meeting Summary
+The team conducted a thorough revision of the **Second Theoretical Work** and successfully implemented PDF documentation for all three problems. Comprehensive wikis were created in each problem repository to document all work completed throughout the project. All testing repositories were updated with complete documentation.
+
+---
+
+## Completed Activities
+- Revised **Second Theoretical Work**
+- Created **3 PDF documents** (one for each problem)
+- Developed comprehensive wikis in all problem repositories
+- Updated all testing repositories with final documentation
+
+---
+
+## Testing Repositories
+| Repository P1 | Repository P2 | Repository P3 |
+|:-------------:|:-------------:|:-------------:|
+| [![GitHub](https://img.icons8.com/ios-filled/100/github.png)](https://github.com/martinn2010/ISO2_2025-Group1.2-Testing-P1.git) | [![GitHub](https://img.icons8.com/ios-filled/100/github.png)](https://github.com/martinn2010/ISO2_2025-Group1.2-Testing-P2.git) | [![GitHub](https://img.icons8.com/ios-filled/100/github.png)](https://github.com/martinn2010/ISO2_2025-Group1.2-Testing-P3.git) |
+
+---
+
+### Next Meeting
+**Date:** December 19, 2025 at 17:00  
+**Purpose:** Final meeting to verify delivery readiness and conduct self-evaluation.
+
+---
+
+## Meeting 11: Final Review & Self-Evaluation
+
+## Date
+December 19, 2025
+
+## Time
+12:00 – 13:00
+
+
+
+**Attendees:** 
+- Francisco Javier Yébenes Cazallas 
+- Martín García Nieto Rodríguez 
+- Alejandro Ortega Moreno 
+- Javier Sobrino Ocaña 
+- Inci Öcal 
+- Ece Mina Örenler 
+
+---
+
+## Objectives
+- Verify all deliverables are complete and ready for submission
+- Conduct individual and group self-evaluation
+- Share recommendations for future students
+- Create final pull request
+
+---
+
+## Meeting Summary
+The team held a quick final meeting to verify that all project deliverables were complete and ready for submission. Each team member conducted their self-evaluation, sharing personal points of view and general opinions about the project experience. The team also compiled recommendations for future students undertaking similar projects. A final pull request was created to consolidate all self-evaluation documentation.
+
+---
+
+## Completed Activities
+- Verified all deliverables are complete for submission
+- Conducted individual **self-evaluations**
+- Shared **general opinions** and project reflections
+- Compiled **recommendations for future students**
+- Created final pull request with self-evaluation documentation
+
+---
+
+## Self-Evaluation Documentation
+For detailed self-evaluation and personal opinions from each team member, visit:  
+**[Self-Evaluation Personal Opinion Wiki Page](https://github.com/martinn2010/SoftEng2-Group2-2025/wiki/Self-Evaluation-Personal-Opinion)**
+
+---
+
+### Project Completion
+**All deliverables completed and ready for submission on December 20, 2025**
