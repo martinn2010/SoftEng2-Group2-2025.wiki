@@ -6,9 +6,12 @@ Within the organization of the work, there were some more complicated and diffic
 
 Furthermore, during the course of the project, we identified mistakes made in past iterations that were causing problems in subsequent ones. Due to time constraints and our tight schedule, the errors in our initial plan were not corrected but rather incorporated into subsequent components.
 
-During the internship, we developed the expected skills, particularly in teamwork, coordination, and project management. We improved our ability to plan and adjust tasks, communicate decisions more clearly, and react to unforeseen events without jeopardizing the delivery. Furthermore, continuous revision and documentation (wiki) helped us solidify a more professional work method, tracking changes, learning from mistakes, and progressively improving the final product.
+What we believe were our strengths as a group was our consistency in our work, despite feeling lost at the beginning. We organized ourselves as a team and worked together to find the best possible schedule and division of labor. Once this work and schedule were in place, we followed it rigorously, with each of us fulfilling our expected tasks and supporting each other when someone encountered a problem. In this way, we managed to meet all the expected deadlines.
+
+With this in mind, during the internship, we developed the expected skills, especially in teamwork, coordination, and project management. We improved our ability to plan and adjust tasks, communicate decisions more clearly, and react to unforeseen events without jeopardizing the delivery. Furthermore, continuous review and documentation (wiki) helped us consolidate a more professional work method, monitoring changes, learning from mistakes, and progressively improving the final product.
 
 Finally, considering the above, we firmly believe that all the expected skills for this internship were developed, resulting in very positive personal and group learning experiences. Therefore, our group expects to achieve a grade of around 9.5.
+
 ***
 
 ## `FRANCISCO JAVIER YÉBENES CAZALLAS`
@@ -114,4 +117,11 @@ I especially appreciated the effort made to organize face-to-face meetings, whic
 In conclusion, this Software Engineering project was a highly valuable and positive learning experience for me. Despite the challenges we faced in understanding the project workflow, applying the methodology, and dealing with technical and documentation related tasks, we successfully overcame these difficulties through effective teamwork and coordination. I am truly grateful to all of my teammates for their support, patience, and teamwork. This experience has helped me feel more confident in my abilities and better prepared for future academic and professional challenges, and it is one I will remember very positively.
 
 **Expected Mark Achieved: `9.5`**
+
+***
+
+## `RECOMENDATION LIST FOR NEXT YEAR'S STUDENTS`
+
+For students in the coming years, we would recommend consistent work and starting as early as possible. We believe that the most important and challenging aspect is organization at the beginning of the project. It's crucial not to give up during difficult times, but to support each other and work as a team; this way, you're sure to succeed. We also believe that meetings are very important, ideally weekly, as they allow for much better coordination and a more organized approach. We encourage you to work and strive to the fullest extent possible in the practical application, as it's not easy and you might feel lost, but this leads to very positive learning that will undoubtedly be of great help in the professional world.
+
 ***
