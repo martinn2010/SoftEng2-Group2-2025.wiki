@@ -124,9 +124,10 @@ In conclusion, this Software Engineering project was a highly valuable and posit
 
 For students in the coming years, we would recommend consistent work and starting as early as possible. We believe that the most important and challenging aspect is organization at the beginning of the project. It's crucial not to give up during difficult times, but to support each other and work as a team; this way, you're sure to succeed. We also believe that meetings are very important, ideally weekly, as they allow for much better coordination and a more organized approach. We encourage you to work and strive to the fullest extent possible in the practical application, as it's not easy and you might feel lost, but this leads to very positive learning that will undoubtedly be of great help in the professional world.
 
-***
 **Remember:** Success in software engineering is not a solo journey—it's about building a high-performance team where everyone supports each other, celebrates victories together, and grows through challenges. Work hard, stay organized, communicate constantly, and never hesitate to lift each other up. The summit is always reachable when you climb together! 🚀
 
 ---
-<img width="995" height="462" alt="image" src="https://github.com/user-attachments/assets/465a668e-13ee-4cad-96e3-de45925b8d76" />
 
+<img width="600" alt="Building A High Performance Team" src="https://github.com/user-attachments/assets/465a668e-13ee-4cad-96e3-de45925b8d76" />
+
+---
