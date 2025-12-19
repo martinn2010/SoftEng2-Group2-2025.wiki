@@ -9,6 +9,7 @@ Furthermore, during the course of the project, we identified mistakes made in pa
 During the internship, we developed the expected skills, particularly in teamwork, coordination, and project management. We improved our ability to plan and adjust tasks, communicate decisions more clearly, and react to unforeseen events without jeopardizing the delivery. Furthermore, continuous revision and documentation (wiki) helped us solidify a more professional work method, tracking changes, learning from mistakes, and progressively improving the final product.
 
 Finally, considering the above, we firmly believe that all the expected skills for this internship were developed, resulting in very positive personal and group learning experiences. Therefore, our group expects to achieve a grade of around 9.5.
+***
 
 ## `FRANCISCO JAVIER YÉBENES CAZALLAS`
 
